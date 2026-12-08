@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 04:54:06 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 04:54:11 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>The Fuentes Reading List, Part 3: Israel, the Jewish Question and the War</title>
+      <description>The most contested shelf: Mearsheimer and Walt, Weir and Bamford on Israel, plus Shahak, Toaff, Schaefer, MacDonald, Solzhenitsyn, Buchanan's Unnecessary War and Unz, checked against what the authors actually wrote and against the documentary record.</description>
+      <itunes:summary>The most contested shelf: Mearsheimer and Walt, Weir and Bamford on Israel, plus Shahak, Toaff, Schaefer, MacDonald, Solzhenitsyn, Buchanan's Unnecessary War and Unz, checked against what the authors actually wrote and against the documentary record.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-08-fuentes-reading-list-part3.mp3" length="4103280" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-08-fuentes-reading-list-part3</guid>
+      <pubDate>Tue, 08 Dec 2026 04:54:11 -0500</pubDate>
+      <itunes:duration>11:24</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>The Fuentes Reading List, Part 2: Buchanan, Sam Francis and the Doom Shelf</title>
       <description>The paleoconservative core of Nick Fuentes's library, from Buchanan's Death of the West, Sam Francis, Burnham, Borjas and the immigration books, to the doom shelf of Spengler, Evola, Nietzsche and Kaczynski: what he takes from each, and what he leaves out.</description>
