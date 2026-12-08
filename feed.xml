@@ -2,24 +2,24 @@
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Ideas into Podcast</title>
-    <link>https://PENDING-HOST.example/ideas-pod-PLACEHOLDER/</link>
-    <atom:link href="https://PENDING-HOST.example/ideas-pod-PLACEHOLDER/feed.xml" rel="self" type="application/rss+xml"/>
+    <link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link>
+    <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 00:42:57 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 00:56:22 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>yes</itunes:block>
     <itunes:category text="News"/>
-    <itunes:image href="https://PENDING-HOST.example/ideas-pod-PLACEHOLDER/cover.png"/>
-    <image><url>https://PENDING-HOST.example/ideas-pod-PLACEHOLDER/cover.png</url><title>Ideas into Podcast</title><link>https://PENDING-HOST.example/ideas-pod-PLACEHOLDER/</link></image>
+    <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
+    <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
     <item>
       <title>Fuentes's Week: Netanyahu's Clip, the AR-15 Backlash and 2028</title>
       <description>Nick Fuentes's most important monologues of the week of Nov 30, 2026: Netanyahu's clip of him, his AR-15 argument and the backlash, and his 2028 talk, drawn from his streams and clipper accounts on X.</description>
       <itunes:summary>Nick Fuentes's most important monologues of the week of Nov 30, 2026: Netanyahu's clip of him, his AR-15 argument and the backlash, and his 2028 talk, drawn from his streams and clipper accounts on X.</itunes:summary>
-      <enclosure url="https://PENDING-HOST.example/ideas-pod-PLACEHOLDER/episodes/2026-12-07-fuentes-week.mp3" length="1567440" type="audio/mpeg"/>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-07-fuentes-week.mp3" length="1567440" type="audio/mpeg"/>
       <guid isPermaLink="false">ideas-into-podcast-2026-12-07-fuentes-week</guid>
       <pubDate>Mon, 07 Dec 2026 07:00:00 -0500</pubDate>
       <itunes:duration>4:21</itunes:duration>
