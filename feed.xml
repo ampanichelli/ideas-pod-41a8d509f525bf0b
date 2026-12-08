@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 05:12:54 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 05:53:05 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,37 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>The Fuentes Reading List, Bonus: In His Own Words</title>
+      <description>Experimental format: this episode splices short audio clips (each under 29.5 seconds) from Nick Fuentes's streams and interviews, used for commentary and criticism under fair use, for private listening. Companion to the four-part Fuentes Reading List: each clip is introduced with its date and venue, then tested against what the series said. The audio corrects the series in three places (Mahan, Bamford, Carnegie).
+
+Clip sources:
+1. America First, Dec 11, 2025 (4:48:23): Free to Choose origin story, 26.5s
+2. America First, Apr 8, 2025 (4:54:46): Sowell to Fletcher, Adams, Mahan, List, 28.3s
+3. America First, Oct 1, 2024 (2:40:28): "Friedrich List will be our credo", 20.6s
+4. The Tucker Carlson Show, Oct 27, 2025 (27:20): Mearsheimer and Walt, The Israel Lobby, 25.3s
+5. America First, Apr 10, 2026 (1:00:46): Bamford's Spy Fail and 2016, 29.45s
+6. America First, Oct 8, 2026 (3:52:34): Leo Strauss's esotericism, 26.4s
+7. America First, Jan 31, 2026 (3:17:37): Popper's Open Society, 28.0s
+8. America First, Nov 25, 2026 (3:06:14): Carnegie's How to Win Friends and Influence People, 24.5s (contains a slur)</description>
+      <itunes:summary>Experimental format: this episode splices short audio clips (each under 29.5 seconds) from Nick Fuentes's streams and interviews, used for commentary and criticism under fair use, for private listening. Companion to the four-part Fuentes Reading List: each clip is introduced with its date and venue, then tested against what the series said. The audio corrects the series in three places (Mahan, Bamford, Carnegie).
+
+Clip sources:
+1. America First, Dec 11, 2025 (4:48:23): Free to Choose origin story, 26.5s
+2. America First, Apr 8, 2025 (4:54:46): Sowell to Fletcher, Adams, Mahan, List, 28.3s
+3. America First, Oct 1, 2024 (2:40:28): "Friedrich List will be our credo", 20.6s
+4. The Tucker Carlson Show, Oct 27, 2025 (27:20): Mearsheimer and Walt, The Israel Lobby, 25.3s
+5. America First, Apr 10, 2026 (1:00:46): Bamford's Spy Fail and 2016, 29.45s
+6. America First, Oct 8, 2026 (3:52:34): Leo Strauss's esotericism, 26.4s
+7. America First, Jan 31, 2026 (3:17:37): Popper's Open Society, 28.0s
+8. America First, Nov 25, 2026 (3:06:14): Carnegie's How to Win Friends and Influence People, 24.5s (contains a slur)</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-08-fuentes-reading-list-in-his-own-words.mp3" length="11624323" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-08-fuentes-reading-list-in-his-own-words</guid>
+      <pubDate>Tue, 08 Dec 2026 05:53:05 -0500</pubDate>
+      <itunes:duration>12:06</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>How Your Sales Manager Bot Is Built, and Whether It Passes Your Test</title>
       <description>A builder's audit of how AP's Sales Manager bot is structured, from plain-text files to safety gates, and an honest score against his test, weak spots included.</description>
