@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 06:06:29 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 09:21:42 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>Interview: What Actually Drives Peter Thiel (Pilot)</title>
+      <description>Pilot of the new two-voice Interview format: a host asking your questions and pushing back, and an expert voice that is an AI composite synthesizing the published record on Thiel (not a real person; every claim is sourced in the transcript). The question: what truly drives Peter Thiel, and is there real depth? Girard and the fear of the crowd, the ledger from SpaceX to Clarium, the Echelon essay, stagnation and AI, the Antichrist lectures, and a verdict, with genuine disagreement along the way. Compare it with the four-part Talking to Me series. Includes four short fair-use clips, each under 29.5 seconds, for commentary and private listening: Peter Thiel, 'Competition is for Losers', Y Combinator's How to Start a Startup, Stanford, Oct 7, 2014 (18 sec); and three from Interesting Times with Ross Douthat, The New York Times, June 26, 2025, on AI and stagnation (24 sec), the Antichrist (27 sec), and the 'human race' exchange (27 sec).</description>
+      <itunes:summary>Pilot of the new two-voice Interview format: a host asking your questions and pushing back, and an expert voice that is an AI composite synthesizing the published record on Thiel (not a real person; every claim is sourced in the transcript). The question: what truly drives Peter Thiel, and is there real depth? Girard and the fear of the crowd, the ledger from SpaceX to Clarium, the Echelon essay, stagnation and AI, the Antichrist lectures, and a verdict, with genuine disagreement along the way. Compare it with the four-part Talking to Me series. Includes four short fair-use clips, each under 29.5 seconds, for commentary and private listening: Peter Thiel, 'Competition is for Losers', Y Combinator's How to Start a Startup, Stanford, Oct 7, 2014 (18 sec); and three from Interesting Times with Ross Douthat, The New York Times, June 26, 2025, on AI and stagnation (24 sec), the Antichrist (27 sec), and the 'human race' exchange (27 sec).</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-08-interview-thiel-pilot.mp3" length="13018635" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-08-interview-thiel-pilot</guid>
+      <pubDate>Tue, 08 Dec 2026 09:21:42 -0500</pubDate>
+      <itunes:duration>13:34</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Inside Peter Thiel's Mind, Part 4: The Verdict</title>
       <description>Anthony, the predictions scored against outcomes, the strongest case for depth and for shallowness, your news method applied to Thiel and his critics, and Girard turned on Girard's most famous student. Part 4 of 4.</description>
