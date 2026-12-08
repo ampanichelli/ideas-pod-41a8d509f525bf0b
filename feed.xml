@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 00:56:22 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 01:50:19 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>Iran's War of Attrition, Part 1: The Board and the Players</title>
+      <description>Where the US-Iran war stands on Dec 8, 2026: the blockade, Hormuz, oil, casualties, the nuclear file, and what each actor wants and fears.</description>
+      <itunes:summary>Where the US-Iran war stands on Dec 8, 2026: the blockade, Hormuz, oil, casualties, the nuclear file, and what each actor wants and fears.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-08-iran-game-theory-part1.mp3" length="2667744" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-08-iran-game-theory-part1</guid>
+      <pubDate>Tue, 08 Dec 2026 01:50:19 -0500</pubDate>
+      <itunes:duration>7:25</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Fuentes's Week: Netanyahu's Clip, the AR-15 Backlash and 2028</title>
       <description>Nick Fuentes's most important monologues of the week of Nov 30, 2026: Netanyahu's clip of him, his AR-15 argument and the backlash, and his 2028 talk, drawn from his streams and clipper accounts on X.</description>
