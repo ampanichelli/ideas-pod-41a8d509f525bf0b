@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 05:59:21 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 06:02:41 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>Inside Peter Thiel's Mind, Part 2: The Ledger</title>
+      <description>Anthony, the numbers: PayPal, Facebook, Palantir, SpaceX, the hedge fund that shrank about 90 percent, selling crypto while cheering it, Vance and Masters, the Iran break, and the escape hatches from New Zealand to Buenos Aires. Part 2 of 4.</description>
+      <itunes:summary>Anthony, the numbers: PayPal, Facebook, Palantir, SpaceX, the hedge fund that shrank about 90 percent, selling crypto while cheering it, Vance and Masters, the Iran break, and the escape hatches from New Zealand to Buenos Aires. Part 2 of 4.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-08-thiel-mind-part2.mp3" length="3672000" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-08-thiel-mind-part2</guid>
+      <pubDate>Tue, 08 Dec 2026 06:02:41 -0500</pubDate>
+      <itunes:duration>10:12</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Inside Peter Thiel's Mind, Part 1: The Master Key</title>
       <description>Anthony, the key to Thiel is René Girard: mimetic desire and the scapegoat, and how one French critic explains the Facebook check, 'competition is for losers,' the Gawker feud and the contrarian persona. Part 1 of 4.</description>
