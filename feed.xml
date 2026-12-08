@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 04:37:44 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 04:54:06 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>The Fuentes Reading List, Part 2: Buchanan, Sam Francis and the Doom Shelf</title>
+      <description>The paleoconservative core of Nick Fuentes's library, from Buchanan's Death of the West, Sam Francis, Burnham, Borjas and the immigration books, to the doom shelf of Spengler, Evola, Nietzsche and Kaczynski: what he takes from each, and what he leaves out.</description>
+      <itunes:summary>The paleoconservative core of Nick Fuentes's library, from Buchanan's Death of the West, Sam Francis, Burnham, Borjas and the immigration books, to the doom shelf of Spengler, Evola, Nietzsche and Kaczynski: what he takes from each, and what he leaves out.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-08-fuentes-reading-list-part2.mp3" length="4033296" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-08-fuentes-reading-list-part2</guid>
+      <pubDate>Tue, 08 Dec 2026 04:54:06 -0500</pubDate>
+      <itunes:duration>11:12</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>The Fuentes Reading List, Part 1: The Shelf, the Wink and the Free-Trade Apostasy</title>
       <description>How Nick Fuentes's reading list was built and graded, why his stated recommendations need an incentive check, and his first two shelves: the economics conversion from Friedman and Sowell to Fletcher and Friedrich List, and the grand-strategy books he read as a teenager.</description>
