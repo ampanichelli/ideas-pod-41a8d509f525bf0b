@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 04:54:11 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 04:54:15 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>The Fuentes Reading List, Part 4: City of God, Strauss and Pinheads and Patriots</title>
+      <description>The Catholic shelf and political theology (Sheen, Maistre, Schmitt, the Catechism and a misread Augustine), the books he reads to attack (Strauss, Popper), Carnegie, the Pinheads and Patriots bit, and what the whole library says about where Nick Fuentes goes next.</description>
+      <itunes:summary>The Catholic shelf and political theology (Sheen, Maistre, Schmitt, the Catechism and a misread Augustine), the books he reads to attack (Strauss, Popper), Carnegie, the Pinheads and Patriots bit, and what the whole library says about where Nick Fuentes goes next.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-08-fuentes-reading-list-part4.mp3" length="3698064" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-08-fuentes-reading-list-part4</guid>
+      <pubDate>Tue, 08 Dec 2026 04:54:15 -0500</pubDate>
+      <itunes:duration>10:16</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>The Fuentes Reading List, Part 3: Israel, the Jewish Question and the War</title>
       <description>The most contested shelf: Mearsheimer and Walt, Weir and Bamford on Israel, plus Shahak, Toaff, Schaefer, MacDonald, Solzhenitsyn, Buchanan's Unnecessary War and Unz, checked against what the authors actually wrote and against the documentary record.</description>
