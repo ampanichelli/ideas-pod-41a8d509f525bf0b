@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 04:54:15 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 05:12:54 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>How Your Sales Manager Bot Is Built, and Whether It Passes Your Test</title>
+      <description>A builder's audit of how AP's Sales Manager bot is structured, from plain-text files to safety gates, and an honest score against his test, weak spots included.</description>
+      <itunes:summary>A builder's audit of how AP's Sales Manager bot is structured, from plain-text files to safety gates, and an honest score against his test, weak spots included.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-08-sales-manager-bot-structure.mp3" length="2219472" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-08-sales-manager-bot-structure</guid>
+      <pubDate>Tue, 08 Dec 2026 05:12:54 -0500</pubDate>
+      <itunes:duration>6:10</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>The Fuentes Reading List, Part 4: City of God, Strauss and Pinheads and Patriots</title>
       <description>The Catholic shelf and political theology (Sheen, Maistre, Schmitt, the Catechism and a misread Augustine), the books he reads to attack (Strauss, Popper), Carnegie, the Pinheads and Patriots bit, and what the whole library says about where Nick Fuentes goes next.</description>
