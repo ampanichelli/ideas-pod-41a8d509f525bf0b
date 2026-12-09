@@ -1,5 +1,14 @@
 [
   {
+    "title": "Interview: Palantir's Ontology, Part 2: The semantic layer: objects, links, and the data underneath",
+    "description": "Object types, keys, properties, links, interfaces, object sets and how data gets indexed, each tested against AP's Metro twin. Host plus an AI composite expert. Includes two short fair-use clips from Palantir Developers' \"Deep Dive: Advanced Ontology | DevCon 5\" (YouTube, Mar 11, 2026).",
+    "file": "2026-12-09-palantir-ontology-p2.mp3",
+    "guid": "ideas-into-podcast-2026-12-09-palantir-ontology-p2",
+    "bytes": 11465917,
+    "duration": 717,
+    "pubDate": "Wed, 09 Dec 2026 09:10:06 -0500"
+  },
+  {
     "title": "Interview: Palantir's Ontology, Part 1: Nouns, verbs and decisions",
     "description": "What Palantir's Ontology actually is (a model of the business: nouns, verbs, logic and security), why it beats a warehouse, the strongest critique and whether it holds, traced through AP's Metro twin (v2.2d) and its nine provisional draft actions. Host plus an AI composite expert. Includes two short fair-use clips from Palantir's \"Palantir Ontology Overview\" (YouTube, Nov 17, 2025).",
     "file": "2026-12-09-palantir-ontology-p1.mp3",

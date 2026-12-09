@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 09:09:56 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 09:10:06 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>Interview: Palantir's Ontology, Part 2: The semantic layer: objects, links, and the data underneath</title>
+      <description>Object types, keys, properties, links, interfaces, object sets and how data gets indexed, each tested against AP's Metro twin. Host plus an AI composite expert. Includes two short fair-use clips from Palantir Developers' "Deep Dive: Advanced Ontology | DevCon 5" (YouTube, Mar 11, 2026).</description>
+      <itunes:summary>Object types, keys, properties, links, interfaces, object sets and how data gets indexed, each tested against AP's Metro twin. Host plus an AI composite expert. Includes two short fair-use clips from Palantir Developers' "Deep Dive: Advanced Ontology | DevCon 5" (YouTube, Mar 11, 2026).</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-09-palantir-ontology-p2.mp3" length="11465917" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-09-palantir-ontology-p2</guid>
+      <pubDate>Wed, 09 Dec 2026 09:10:06 -0500</pubDate>
+      <itunes:duration>11:57</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Interview: Palantir's Ontology, Part 1: Nouns, verbs and decisions</title>
       <description>What Palantir's Ontology actually is (a model of the business: nouns, verbs, logic and security), why it beats a warehouse, the strongest critique and whether it holds, traced through AP's Metro twin (v2.2d) and its nine provisional draft actions. Host plus an AI composite expert. Includes two short fair-use clips from Palantir's "Palantir Ontology Overview" (YouTube, Nov 17, 2025).</description>
