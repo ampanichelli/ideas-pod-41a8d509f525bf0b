@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 09:21:42 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 22:14:05 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,33 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>Interview: Drake's Melody, Part 3 — The Mantra Hook (Pilot)</title>
+      <description>Pilot, Interview format. Part 3 of the Drake's Melody series: the mantra hook. Why tiny, speech-shaped phrases repeated past the point of speech become addictive, and the one small twist each hook hides. Featured: Tried Our Best, White Bone, Redemption, Hotline Bling, One Dance, and Rihanna's Work as a contrast.
+
+The expert is an AI composite music-theory and production voice that synthesizes the published record. It is not a real person.
+
+Fair use: this episode includes nine short audio clips, each under 29.5 seconds, used for commentary, criticism and private listening. Clip sources are official uploads on YouTube: Drake, "Tried Our Best" (For All The Dogs, 2023, official audio), 2:27.5 to 2:47.5 and 2:51 to 3:06. Drake, "White Bone" (HABIBTI, 2026, official audio), 1:28.5 to 1:42 and 3:06.5 to 3:27. Drake, "Redemption" (Views, 2016, Young Money upload), 0:35 to 0:57.5. Drake, "Hotline Bling" (Views, 2016, Drake Media official audio), 2:05.6 to 2:27.6. Drake ft. WizKid and Kyla, "One Dance" (Views, 2016, Drake Media official audio), 0:00 to 0:08.2 and 0:29 to 0:39. Rihanna ft. Drake, "Work" (Anti, 2016, Rihanna official video), 0:18 to 0:29.
+
+White Bone production credits are unconfirmed: Genius lists b4u, Eli Brown, Prodkavin, SAUCEboy, xynothing and Young Troy, and Wikipedia says full credits aren't available yet.
+
+Research sources: Real World Music Theory (Hotline Bling), Hooktheory, Jakubowski et al. 2016 earworm study, Diana Deutsch's speech-to-song illusion, Elizabeth Margulis's On Repeat, Pitchfork's HABIBTI review, Genius, Wikipedia, Billboard and Stereogum chart data.</description>
+      <itunes:summary>Pilot, Interview format. Part 3 of the Drake's Melody series: the mantra hook. Why tiny, speech-shaped phrases repeated past the point of speech become addictive, and the one small twist each hook hides. Featured: Tried Our Best, White Bone, Redemption, Hotline Bling, One Dance, and Rihanna's Work as a contrast.
+
+The expert is an AI composite music-theory and production voice that synthesizes the published record. It is not a real person.
+
+Fair use: this episode includes nine short audio clips, each under 29.5 seconds, used for commentary, criticism and private listening. Clip sources are official uploads on YouTube: Drake, "Tried Our Best" (For All The Dogs, 2023, official audio), 2:27.5 to 2:47.5 and 2:51 to 3:06. Drake, "White Bone" (HABIBTI, 2026, official audio), 1:28.5 to 1:42 and 3:06.5 to 3:27. Drake, "Redemption" (Views, 2016, Young Money upload), 0:35 to 0:57.5. Drake, "Hotline Bling" (Views, 2016, Drake Media official audio), 2:05.6 to 2:27.6. Drake ft. WizKid and Kyla, "One Dance" (Views, 2016, Drake Media official audio), 0:00 to 0:08.2 and 0:29 to 0:39. Rihanna ft. Drake, "Work" (Anti, 2016, Rihanna official video), 0:18 to 0:29.
+
+White Bone production credits are unconfirmed: Genius lists b4u, Eli Brown, Prodkavin, SAUCEboy, xynothing and Young Troy, and Wikipedia says full credits aren't available yet.
+
+Research sources: Real World Music Theory (Hotline Bling), Hooktheory, Jakubowski et al. 2016 earworm study, Diana Deutsch's speech-to-song illusion, Elizabeth Margulis's On Repeat, Pitchfork's HABIBTI review, Genius, Wikipedia, Billboard and Stereogum chart data.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-08-drake-melody-ep03-mantra-hook.mp3" length="12176030" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-08-drake-melody-ep03-mantra-hook</guid>
+      <pubDate>Tue, 08 Dec 2026 22:14:05 -0500</pubDate>
+      <itunes:duration>12:41</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Interview: What Actually Drives Peter Thiel (Pilot)</title>
       <description>Pilot of the new two-voice Interview format: a host asking your questions and pushing back, and an expert voice that is an AI composite synthesizing the published record on Thiel (not a real person; every claim is sourced in the transcript). The question: what truly drives Peter Thiel, and is there real depth? Girard and the fear of the crowd, the ledger from SpaceX to Clarium, the Echelon essay, stagnation and AI, the Antichrist lectures, and a verdict, with genuine disagreement along the way. Compare it with the four-part Talking to Me series. Includes four short fair-use clips, each under 29.5 seconds, for commentary and private listening: Peter Thiel, 'Competition is for Losers', Y Combinator's How to Start a Startup, Stanford, Oct 7, 2014 (18 sec); and three from Interesting Times with Ross Douthat, The New York Times, June 26, 2025, on AI and stagnation (24 sec), the Antichrist (27 sec), and the 'human race' exchange (27 sec).</description>
