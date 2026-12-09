@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 08:45:40 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 08:46:00 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>Interview: Drake's Melody, Part 8: Verse and Hook: Same Notes or Different?</title>
+      <description>Anthony, four relationships between verse and hook, measured: octave transposition, quotation, shared floor and destination. Clips: Falling Back (2022); Hotline Bling (2015); White Bone (2026); Marvins Room (2011); Tried Our Best (2023). Interview format: host plus an AI composite music-theory expert (not a real person). Includes short fair-use clips, each under 29.5 seconds, for commentary, criticism and private listening.</description>
+      <itunes:summary>Anthony, four relationships between verse and hook, measured: octave transposition, quotation, shared floor and destination. Clips: Falling Back (2022); Hotline Bling (2015); White Bone (2026); Marvins Room (2011); Tried Our Best (2023). Interview format: host plus an AI composite music-theory expert (not a real person). Includes short fair-use clips, each under 29.5 seconds, for commentary, criticism and private listening.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-09-drake-melody-p8-verse-and-hook.mp3" length="9745179" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-09-drake-melody-p8-verse-and-hook</guid>
+      <pubDate>Wed, 09 Dec 2026 08:46:00 -0500</pubDate>
+      <itunes:duration>10:09</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Interview: Drake's Melody, Part 7: How a Drake Hook Is Built</title>
       <description>Anthony, a taxonomy of hooks, including the wordless ones: repetition, the descending tag and the home note. Clips: Hotline Bling (2015); Tried Our Best (2023); Doing It Wrong (2011); White Bone (2026); Best I Ever Had (2009); Redemption (2016). Interview format: host plus an AI composite music-theory expert (not a real person). Includes short fair-use clips, each under 29.5 seconds, for commentary, criticism and private listening.</description>
