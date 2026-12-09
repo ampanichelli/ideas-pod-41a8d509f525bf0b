@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 22:14:05 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 08:25:37 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>Interview: Drake's Melody, Part 1: How Drake's Melody Grew Up</title>
+      <description>Anthony, the overview: across 2009 to 2026, Drake's sung notes barely moved; what changed is how long he holds them, how he places them and how hooks relate to verses. Measured pitch data, web-sourced release facts, and a list of what we couldn't confirm. Interview format: host plus an AI composite music-theory expert (not a real person). Includes short fair-use clips, each under 29.5 seconds, for commentary, criticism and private listening. Clips: Best I Ever Had (So Far Gone, 2009); Marvins Room (Take Care, 2011); Hotline Bling (2015); Falling Back (Honestly, Nevermind, 2022); White Bone (HABIBTI, 2026).</description>
+      <itunes:summary>Anthony, the overview: across 2009 to 2026, Drake's sung notes barely moved; what changed is how long he holds them, how he places them and how hooks relate to verses. Measured pitch data, web-sourced release facts, and a list of what we couldn't confirm. Interview format: host plus an AI composite music-theory expert (not a real person). Includes short fair-use clips, each under 29.5 seconds, for commentary, criticism and private listening. Clips: Best I Ever Had (So Far Gone, 2009); Marvins Room (Take Care, 2011); Hotline Bling (2015); Falling Back (Honestly, Nevermind, 2022); White Bone (HABIBTI, 2026).</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-09-drake-melody-p1-overview.mp3" length="10123850" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-09-drake-melody-p1-overview</guid>
+      <pubDate>Wed, 09 Dec 2026 08:25:37 -0500</pubDate>
+      <itunes:duration>10:33</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Interview: Drake's Melody, Part 3 — The Mantra Hook (Pilot)</title>
       <description>Pilot, Interview format. Part 3 of the Drake's Melody series: the mantra hook. Why tiny, speech-shaped phrases repeated past the point of speech become addictive, and the one small twist each hook hides. Featured: Tried Our Best, White Bone, Redemption, Hotline Bling, One Dance, and Rihanna's Work as a contrast.
