@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 09:10:09 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 09:10:13 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>Interview: Palantir's Ontology, Part 4: Security, AI, design mistakes, and what you can copy</title>
+      <description>Ontology security, a deliberately short AI section, Palantir's design anti-patterns run against AP's Metro twin, and a ledger of what can be copied in plain files. Host plus an AI composite expert. Includes two short fair-use clips from Palantir Developers: "Product Launch: Ontology-Driven Agents | DevCon 2" (YouTube, Mar 10, 2025) and "Deep Dive: Advanced Ontology | DevCon 5" (YouTube, Mar 11, 2026).</description>
+      <itunes:summary>Ontology security, a deliberately short AI section, Palantir's design anti-patterns run against AP's Metro twin, and a ledger of what can be copied in plain files. Host plus an AI composite expert. Includes two short fair-use clips from Palantir Developers: "Product Launch: Ontology-Driven Agents | DevCon 2" (YouTube, Mar 10, 2025) and "Deep Dive: Advanced Ontology | DevCon 5" (YouTube, Mar 11, 2026).</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-09-palantir-ontology-p4.mp3" length="11333842" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-09-palantir-ontology-p4</guid>
+      <pubDate>Wed, 09 Dec 2026 09:10:13 -0500</pubDate>
+      <itunes:duration>11:48</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Interview: Palantir's Ontology, Part 3: The kinetic layer: actions, functions, writeback and history</title>
       <description>Actions, rules, submission criteria, writeback conflict resolution, the action log, functions and scenarios, run through AP's nine provisional draft actions (close opportunity, reassign ShipTo, distributor switch). Host plus an AI composite expert. Includes two short fair-use clips: Palantir, "From Insight to Action with the Ontology" (YouTube, Dec 16, 2022) and Palantir Developers, "Deep Dive: Advanced Ontology | DevCon 5" (YouTube, Mar 11, 2026).</description>

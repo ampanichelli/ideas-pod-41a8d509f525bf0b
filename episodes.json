@@ -1,5 +1,14 @@
 [
   {
+    "title": "Interview: Palantir's Ontology, Part 4: Security, AI, design mistakes, and what you can copy",
+    "description": "Ontology security, a deliberately short AI section, Palantir's design anti-patterns run against AP's Metro twin, and a ledger of what can be copied in plain files. Host plus an AI composite expert. Includes two short fair-use clips from Palantir Developers: \"Product Launch: Ontology-Driven Agents | DevCon 2\" (YouTube, Mar 10, 2025) and \"Deep Dive: Advanced Ontology | DevCon 5\" (YouTube, Mar 11, 2026).",
+    "file": "2026-12-09-palantir-ontology-p4.mp3",
+    "guid": "ideas-into-podcast-2026-12-09-palantir-ontology-p4",
+    "bytes": 11333842,
+    "duration": 708,
+    "pubDate": "Wed, 09 Dec 2026 09:10:13 -0500"
+  },
+  {
     "title": "Interview: Palantir's Ontology, Part 3: The kinetic layer: actions, functions, writeback and history",
     "description": "Actions, rules, submission criteria, writeback conflict resolution, the action log, functions and scenarios, run through AP's nine provisional draft actions (close opportunity, reassign ShipTo, distributor switch). Host plus an AI composite expert. Includes two short fair-use clips: Palantir, \"From Insight to Action with the Ontology\" (YouTube, Dec 16, 2022) and Palantir Developers, \"Deep Dive: Advanced Ontology | DevCon 5\" (YouTube, Mar 11, 2026).",
     "file": "2026-12-09-palantir-ontology-p3.mp3",
