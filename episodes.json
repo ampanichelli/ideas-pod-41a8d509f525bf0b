@@ -1,5 +1,14 @@
 [
   {
+    "title": "Interview: Palantir's Ontology, Part 3: The kinetic layer: actions, functions, writeback and history",
+    "description": "Actions, rules, submission criteria, writeback conflict resolution, the action log, functions and scenarios, run through AP's nine provisional draft actions (close opportunity, reassign ShipTo, distributor switch). Host plus an AI composite expert. Includes two short fair-use clips: Palantir, \"From Insight to Action with the Ontology\" (YouTube, Dec 16, 2022) and Palantir Developers, \"Deep Dive: Advanced Ontology | DevCon 5\" (YouTube, Mar 11, 2026).",
+    "file": "2026-12-09-palantir-ontology-p3.mp3",
+    "guid": "ideas-into-podcast-2026-12-09-palantir-ontology-p3",
+    "bytes": 11314616,
+    "duration": 707,
+    "pubDate": "Wed, 09 Dec 2026 09:10:09 -0500"
+  },
+  {
     "title": "Interview: Palantir's Ontology, Part 2: The semantic layer: objects, links, and the data underneath",
     "description": "Object types, keys, properties, links, interfaces, object sets and how data gets indexed, each tested against AP's Metro twin. Host plus an AI composite expert. Includes two short fair-use clips from Palantir Developers' \"Deep Dive: Advanced Ontology | DevCon 5\" (YouTube, Mar 11, 2026).",
     "file": "2026-12-09-palantir-ontology-p2.mp3",
