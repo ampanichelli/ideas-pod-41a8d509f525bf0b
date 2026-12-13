@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 13 Dec 2026 10:44:38 -0500</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 11:00:20 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>Interview: Reading the News Like Nick Fuentes, Part 7 — History, Religion and Catholic Political Theology</title>
+      <description>A historian and political theorist (AI composite) unpacks Fuentes's two operating systems: Catholic natural law (Augustine, Aquinas, de Maistre, Sheen) and Carl Schmitt's friend-enemy realism. Case studies: his 'city of God on earth' vision paired with Patrick Deneen on liberalism's separations, and just war theory invoked on Gaza in July 2025 then called an oxymoron after the Venezuela operation in June 2026. Plus Kotkin's Stalin and Buchanan's Unnecessary War. Triangulated with Cooper, Thiel and Girard, Mearsheimer and Zeihan. Steal This / Skip This close. Contains fair-use clips (each under 29.5 s) for commentary.</description>
+      <itunes:summary>A historian and political theorist (AI composite) unpacks Fuentes's two operating systems: Catholic natural law (Augustine, Aquinas, de Maistre, Sheen) and Carl Schmitt's friend-enemy realism. Case studies: his 'city of God on earth' vision paired with Patrick Deneen on liberalism's separations, and just war theory invoked on Gaza in July 2025 then called an oxymoron after the Venezuela operation in June 2026. Plus Kotkin's Stalin and Buchanan's Unnecessary War. Triangulated with Cooper, Thiel and Girard, Mearsheimer and Zeihan. Steal This / Skip This close. Contains fair-use clips (each under 29.5 s) for commentary.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-13-fuentes-deep-p7.mp3" length="13046638" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-13-fuentes-deep-p7</guid>
+      <pubDate>Sun, 13 Dec 2026 11:00:20 -0500</pubDate>
+      <itunes:duration>13:35</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Interview: Reading the News Like Nick Fuentes, Part 6 — The Doom Shelf, Technology and Regime Cycles</title>
       <description>A media and political theorist (AI composite) unpacks Fuentes's technology-first worldview: McLuhan, Ellul, Spengler's Caesarism versus money power, Kaczynski's critique, Burnham, and his walk away from Evola. Tested against Stanford's 2026 AI employment data, the AI capex boom, X and the livestream economy, and Palantir. Triangulated with Thiel, Zeihan, Mearsheimer and Cooper. Steal This / Skip This. Fair-use clips under 29.5 s for commentary.</description>
