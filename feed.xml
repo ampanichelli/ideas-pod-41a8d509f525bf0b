@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 13 Dec 2026 09:30:45 -0500</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 09:44:55 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>Interview: Reading the News Like Nick Fuentes, Part 2: Grand Strategy, Geography and Military Monologues</title>
+      <description>Part 2 of 8 (Interview format; the expert is an AI composite grand-strategy analyst synthesizing the published record). Nick Fuentes's grand-strategy shelf (Mearsheimer, Kaplan, Huntington, Kissinger, Kotkin) against his live war monologues. Scored calls: Ukraine (April 2022 'war effectively over' miss; August 2025 attrition read, right on the pressure but no collapse yet) and Iran (July 2026 'air and sea power alone' won't topple the regime, a hit so far), plus his Taiwan primacy claim tested against CSIS wargames and interceptor stocks. Triangulated with Zeihan, Mearsheimer, Cooper and Thiel; Steal This, Skip This close. Includes five short fair-use clips under 29.5 seconds each, for commentary and private listening: John Mearsheimer, University of Chicago lecture (2015); America First, Apr 28, 2022; Aug 21, 2025; Jul 24, 2026; Oct 6, 2026 (archive dates).</description>
+      <itunes:summary>Part 2 of 8 (Interview format; the expert is an AI composite grand-strategy analyst synthesizing the published record). Nick Fuentes's grand-strategy shelf (Mearsheimer, Kaplan, Huntington, Kissinger, Kotkin) against his live war monologues. Scored calls: Ukraine (April 2022 'war effectively over' miss; August 2025 attrition read, right on the pressure but no collapse yet) and Iran (July 2026 'air and sea power alone' won't topple the regime, a hit so far), plus his Taiwan primacy claim tested against CSIS wargames and interceptor stocks. Triangulated with Zeihan, Mearsheimer, Cooper and Thiel; Steal This, Skip This close. Includes five short fair-use clips under 29.5 seconds each, for commentary and private listening: John Mearsheimer, University of Chicago lecture (2015); America First, Apr 28, 2022; Aug 21, 2025; Jul 24, 2026; Oct 6, 2026 (archive dates).</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-13-fuentes-deep-p2.mp3" length="12136323" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-13-fuentes-deep-p2</guid>
+      <pubDate>Sun, 13 Dec 2026 09:44:55 -0500</pubDate>
+      <itunes:duration>12:38</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Interview: Reading the News Like Nick Fuentes, Part 1: Leaks, Incentives and Corroboration</title>
       <description>Part 1 of 8 (Interview format; the expert is an AI composite analyst synthesizing the published record). How Nick Fuentes actually reads the news: establishment papers for facts, the menu for slant, anonymous-source stories as planted, and who-benefits as the master question. Case study: his Sept 30, 2026 broadcast, where he called Netanyahu's fall (right destination, wrong road and timing) and predicted a false flag to cancel Israel's election (didn't happen). Triangulated against Zeihan, Mearsheimer, Darryl Cooper and Thiel, with a Steal This, Skip This close. Includes four short fair-use clips under 29.5 seconds each, for commentary and private listening: America First, Dec 10, 2025 (archive date); America First, May 13, 2025 (archive date); America First, Sept 30, 2026 (two clips). Sources and full transcript in the show thread.</description>
