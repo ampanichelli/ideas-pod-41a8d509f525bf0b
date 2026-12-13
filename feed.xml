@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 13 Dec 2026 10:02:52 -0500</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 10:16:21 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>Interview: Reading the News Like Nick Fuentes, Part 4 — Economics and Industrial Power</title>
+      <description>An economic historian (AI composite) traces Fuentes's turn from Friedman and Sowell to Friedrich List and Ian Fletcher, then scores his tariff calls from Liberation Day week 2025 and 2026 against BLS jobs, Treasury customs data, CEPR incidence research and the Feb 20, 2026 Supreme Court IEEPA ruling. Includes Friedman's 1978 Landon Lecture, the strongest case against List, triangulation, and Steal This / Skip This. Fair-use clips under 29.5 s for commentary.</description>
+      <itunes:summary>An economic historian (AI composite) traces Fuentes's turn from Friedman and Sowell to Friedrich List and Ian Fletcher, then scores his tariff calls from Liberation Day week 2025 and 2026 against BLS jobs, Treasury customs data, CEPR incidence research and the Feb 20, 2026 Supreme Court IEEPA ruling. Includes Friedman's 1978 Landon Lecture, the strongest case against List, triangulation, and Steal This / Skip This. Fair-use clips under 29.5 s for commentary.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-13-fuentes-deep-p4.mp3" length="11971647" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-13-fuentes-deep-p4</guid>
+      <pubDate>Sun, 13 Dec 2026 10:16:21 -0500</pubDate>
+      <itunes:duration>12:28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Interview: Reading the News Like Nick Fuentes, Part 3 — Israel, Regional Hegemony and the Leaks</title>
       <description>Grand strategy analyst (AI composite) tests Fuentes's Israel regional-hegemony thesis: the Feb 28, 2026 night-one 'defeat in detail' monologue (archived as Mar 1) and his Oct 6 realist follow-up, against Clean Break, Mearsheimer and Walt, offensive realism, CBO interceptor data and what happened. Scorecard, triangulation, Steal This / Skip This. Fair-use clips under 29.5 s for commentary.</description>
