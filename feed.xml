@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 13 Dec 2026 11:12:04 -0500</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 11:19:50 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>Interview: Reading the News Like Nick Fuentes, Part 1 (Revised) — Leaks, Incentives and Corroboration</title>
+      <description>Revised Part 1. A media and political analyst (AI composite) walks through how Fuentes actually reads: the big papers as accurate facts on an editorial menu, the Israeli press as a primary source, and the question of who wanted a leak out today. Paired with Noam Chomsky on how selection steers a press without orders. Case study: how reading Israeli domestic incentives pointed to Netanyahu losing. Triangulated with Zeihan, Mearsheimer, Cooper and Thiel. Steal This / Skip This close. Contains fair-use clips (each under 29.5 s) for commentary.</description>
+      <itunes:summary>Revised Part 1. A media and political analyst (AI composite) walks through how Fuentes actually reads: the big papers as accurate facts on an editorial menu, the Israeli press as a primary source, and the question of who wanted a leak out today. Paired with Noam Chomsky on how selection steers a press without orders. Case study: how reading Israeli domestic incentives pointed to Netanyahu losing. Triangulated with Zeihan, Mearsheimer, Cooper and Thiel. Steal This / Skip This close. Contains fair-use clips (each under 29.5 s) for commentary.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-13-fuentes-deep-p1-v2.mp3" length="11697466" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-13-fuentes-deep-p1-v2</guid>
+      <pubDate>Sun, 13 Dec 2026 11:19:50 -0500</pubDate>
+      <itunes:duration>12:11</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Interview: Reading the News Like Nick Fuentes, Part 8 — Persuasion, Framing and the Final Audit</title>
       <description>Series finale. A media and political analyst (AI composite) unpacks Fuentes's persuasion shelf (Carnegie, Scott Adams, the ironic O'Reilly pick, and books he reads to attack: Strauss, Popper, Yarvin), why he is 'down on book reading', and how the four-to-five-hour live show and clipper network work as a persuasion machine, paired with Neil Postman on television. Then the final audit of the whole series: where his method is sharpest, its three recurring blind spots, what Zeihan, Mearsheimer, Cooper, Thiel and Nick each give you, and the master Steal This / Skip This toolkit. Contains fair-use clips (each under 29.5 s) for commentary.</description>
