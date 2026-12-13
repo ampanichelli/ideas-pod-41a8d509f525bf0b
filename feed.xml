@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 13 Dec 2026 10:33:27 -0500</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 10:44:38 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>Interview: Reading the News Like Nick Fuentes, Part 6 — The Doom Shelf, Technology and Regime Cycles</title>
+      <description>A media and political theorist (AI composite) unpacks Fuentes's technology-first worldview: McLuhan, Ellul, Spengler's Caesarism versus money power, Kaczynski's critique, Burnham, and his walk away from Evola. Tested against Stanford's 2026 AI employment data, the AI capex boom, X and the livestream economy, and Palantir. Triangulated with Thiel, Zeihan, Mearsheimer and Cooper. Steal This / Skip This. Fair-use clips under 29.5 s for commentary.</description>
+      <itunes:summary>A media and political theorist (AI composite) unpacks Fuentes's technology-first worldview: McLuhan, Ellul, Spengler's Caesarism versus money power, Kaczynski's critique, Burnham, and his walk away from Evola. Tested against Stanford's 2026 AI employment data, the AI capex boom, X and the livestream economy, and Palantir. Triangulated with Thiel, Zeihan, Mearsheimer and Cooper. Steal This / Skip This. Fair-use clips under 29.5 s for commentary.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-13-fuentes-deep-p6.mp3" length="11684092" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-13-fuentes-deep-p6</guid>
+      <pubDate>Sun, 13 Dec 2026 10:44:38 -0500</pubDate>
+      <itunes:duration>12:10</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Interview: Reading the News Like Nick Fuentes, Part 5 — Nation, Demographics and the Managerial State</title>
       <description>A political historian (AI composite) unpacks the three engines of Fuentes's domestic politics: Buchanan's demography, Sam Francis's Middle American Radicals, and Burnham's managerial state, plus Borjas, Putnam and Tocqueville. Tested against the 2026 midterms, Census and ICE immigration data and the courts. Triangulated with Zeihan, Mearsheimer, Cooper and Thiel. Steal This / Skip This. Fair-use clips under 29.5 s for commentary.</description>
