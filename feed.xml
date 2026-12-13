@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 13 Dec 2026 13:42:29 -0500</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 13:42:35 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>Interview: Reading the News Like Nick Fuentes, Part 3 (Revised) — Israel, Regional Hegemony and the Leaks</title>
+      <description>Revised Part 3. A grand strategy and Middle East analyst (AI composite) takes his Feb 28, 2026 night-one 'defeat in detail' monologue and Oct 6 follow-up on Israel and regional hegemony: the balance-of-power mechanism, the paper trail from Yinon and Clean Break, Mearsheimer on the lobby, and what population and munitions dependence say about Israel's weight. Complementary lenses from Zeihan, Cooper and Thiel. Steal This / Skip This close. Contains fair-use clips (each under 29.5 s) for commentary.</description>
+      <itunes:summary>Revised Part 3. A grand strategy and Middle East analyst (AI composite) takes his Feb 28, 2026 night-one 'defeat in detail' monologue and Oct 6 follow-up on Israel and regional hegemony: the balance-of-power mechanism, the paper trail from Yinon and Clean Break, Mearsheimer on the lobby, and what population and munitions dependence say about Israel's weight. Complementary lenses from Zeihan, Cooper and Thiel. Steal This / Skip This close. Contains fair-use clips (each under 29.5 s) for commentary.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-13-fuentes-deep-p3-v2.mp3" length="12259621" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-13-fuentes-deep-p3-v2</guid>
+      <pubDate>Sun, 13 Dec 2026 13:42:35 -0500</pubDate>
+      <itunes:duration>12:46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Interview: Reading the News Like Nick Fuentes, Part 2 (Revised): Grand Strategy, Geography and Military Monologues</title>
       <description>Revised Part 2. A grand strategy and military analyst (AI composite) walks through Fuentes's structural lens: geography, manpower, munitions and the limits of air power, built on Mearsheimer, Kaplan and Huntington. Clips of Mearsheimer (2015) and Nick on Ukraine, the Iran war and U.S. primacy, with the human layer (morale, resupply, drones) added. Complementary lenses from Zeihan, Mearsheimer, Cooper and Thiel. Steal This / Skip This close. Contains fair-use clips (each under 29.5 s) for commentary.</description>
