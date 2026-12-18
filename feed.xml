@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 13 Dec 2026 13:56:59 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 01:37:38 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>Interview: Pull Requests &amp; AI Coding Workflows</title>
+      <description>Interview deep dive: how AI coding agents moved the bottleneck from writing code to reviewing it, what happened to pull requests at GitHub, Ghostty, curl and Ladybird, and whether the PR is dying or becoming the accountability boundary. Includes three short fair-use clips (under 29.5 s each) for commentary and private listening. Transcript and sources in the show notes thread.</description>
+      <itunes:summary>Interview deep dive: how AI coding agents moved the bottleneck from writing code to reviewing it, what happened to pull requests at GitHub, Ghostty, curl and Ladybird, and whether the PR is dying or becoming the accountability boundary. Includes three short fair-use clips (under 29.5 s each) for commentary and private listening. Transcript and sources in the show notes thread.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-18-prs-ai-coding-workflows.mp3" length="12013443" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-18-prs-ai-coding-workflows</guid>
+      <pubDate>Fri, 18 Dec 2026 01:37:38 -0500</pubDate>
+      <itunes:duration>12:31</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Interview: Reading the News Like Nick Fuentes, Part 4 (Revised) — Economics and Industrial Power</title>
       <description>Revised Part 4. An economic historian and trade analyst (AI composite) on Fuentes's move from Friedman and Sowell to Friedrich List: productive powers, the Liberation Day monologues, who bears a tariff, uncertainty as a cost, and why tariffs work best as one tool of industrial policy. Paired with Milton Friedman's 1978 Landon Lecture. Complementary lenses from Zeihan, Mearsheimer, Cooper and Thiel. Steal This / Skip This close. Contains fair-use clips (each under 29.5 s) for commentary.</description>
