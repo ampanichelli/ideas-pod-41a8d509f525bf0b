@@ -1,5 +1,14 @@
 [
   {
+    "title": "Interview: Elad Gil's AI 10X Acceleration in 2027, Fact-Checked",
+    "description": "Andrew and an AI composite expert unpack and fact-check Elad Gil's viral December 17, 2026 essay. They cover the understanding and deployment gaps, the 99 percent, 1 percent and 0.0001 percent split, capital turning into labor through tokens, exponential versus linear valuations, agentic swarms from Navier-Stokes to the Hugging Face incident, weak versus strong recursive self-improvement and Ali Ghodsi's four conditions, cyber security debt, AI biopharma and biohacking, DNA supply-chain chokepoints, and AI taste. Ends with Steal This, Skip This. Includes three short fair-use clips (each under 29.5 seconds) of Elad Gil on No Priors and Ali Ghodsi on a16z, for commentary and private listening.",
+    "file": "2026-12-18-elad-gil-2027.mp3",
+    "guid": "ideas-into-podcast-2026-12-18-elad-gil-2027",
+    "bytes": 13179967,
+    "duration": 824,
+    "pubDate": "Fri, 18 Dec 2026 07:00:00 -0500"
+  },
+  {
     "title": "Interview: Pull Requests & AI Coding Workflows",
     "description": "Interview deep dive: how AI coding agents moved the bottleneck from writing code to reviewing it, what happened to pull requests at GitHub, Ghostty, curl and Ladybird, and whether the PR is dying or becoming the accountability boundary. Includes three short fair-use clips (under 29.5 s each) for commentary and private listening. Transcript and sources in the show notes thread.",
     "file": "2026-12-18-prs-ai-coding-workflows.mp3",
