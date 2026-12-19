@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Dec 2026 00:02:49 -0500</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 12:46:33 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>Talking to Me: Elad Gil's AI 10X Acceleration in 2027 (Full Read-Through &amp; Link Guide)</title>
+      <description>Complete solo read-through and explanation of Elad Gil's Dec 17, 2026 X Article 'AI 10X acceleration in 2027' with nothing skipped, weaving in full context from all 30 linked sources. Format: Talking to Me (free Edge TTS en-US-AndrewNeural).</description>
+      <itunes:summary>Complete solo read-through and explanation of Elad Gil's Dec 17, 2026 X Article 'AI 10X acceleration in 2027' with nothing skipped, weaving in full context from all 30 linked sources. Format: Talking to Me (free Edge TTS en-US-AndrewNeural).</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-19-elad-gil-2027-full-readthrough.mp3" length="42950364" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-19-elad-gil-2027-full-readthrough</guid>
+      <pubDate>Sat, 19 Dec 2026 12:46:33 -0500</pubDate>
+      <itunes:duration>44:44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Interview: Elad Gil's AI 10X Acceleration in 2027, Fact-Checked</title>
       <description>Andrew and an AI composite expert unpack and fact-check Elad Gil's viral December 17, 2026 essay. They cover the understanding and deployment gaps, the 99 percent, 1 percent and 0.0001 percent split, capital turning into labor through tokens, exponential versus linear valuations, agentic swarms from Navier-Stokes to the Hugging Face incident, weak versus strong recursive self-improvement and Ali Ghodsi's four conditions, cyber security debt, AI biopharma and biohacking, DNA supply-chain chokepoints, and AI taste. Ends with Steal This, Skip This. Includes three short fair-use clips (each under 29.5 seconds) of Elad Gil on No Priors and Ali Ghodsi on a16z, for commentary and private listening.</description>
