@@ -1,5 +1,14 @@
 [
   {
+    "title": "Talking to Me: How AI Labs Build a Frontier Model, Start to Finish",
+    "description": "How AI labs build a frontier model from start to finish, and what training actually means: data and tokenization, mixture-of-experts architecture and GPU clusters, the pretraining loop (forward pass, loss, backpropagation, gradient descent), post-training (supervised fine-tuning, RLHF, and reinforcement learning with verifiable rewards), evals, red-teaming and serving, plus the data-wall debate. Solo explainer, ElevenLabs v3 voice.",
+    "file": "2026-12-20-how-frontier-models-are-made.mp3",
+    "guid": "ideas-into-podcast-2026-12-20-how-frontier-models-are-made",
+    "bytes": 5667987,
+    "duration": 354,
+    "pubDate": "Sun, 20 Dec 2026 00:15:28 -0500"
+  },
+  {
     "title": "Talking to Me: Elad Gil's AI 10X Acceleration in 2027 (Full Read-Through & Link Guide)",
     "description": "Complete solo read-through and explanation of Elad Gil's Dec 17, 2026 X Article 'AI 10X acceleration in 2027' with nothing skipped, weaving in full context from all 30 linked sources. Format: Talking to Me (free Edge TTS en-US-AndrewNeural).",
     "file": "2026-12-19-elad-gil-2027-full-readthrough.mp3",
