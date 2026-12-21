@@ -1,5 +1,32 @@
 [
   {
+    "title": "Interview: Tonight's X Roundup, Part 3 \u2014 Tools, Open Models & Moats",
+    "description": "Interview format (Andrew & Ryan, free Edge TTS). Fact-checked breakdown of 6 builder & moat posts: Google Research Model Specializer, NVIDIA NOCA, 14 code-driven video/animation repos, 7 front-end design skills, HeyPCB's open-source Aura Ring concept (not Oura Health), and George Hotz on IP going to zero.",
+    "file": "2026-12-20-x-roundup-ep3-tools-open-models-moats.mp3",
+    "guid": "ideas-into-podcast-2026-12-20-x-roundup-ep3-tools-open-models-moats",
+    "bytes": 10849009,
+    "duration": 678,
+    "pubDate": "Sun, 20 Dec 2026 07:00:00 -0500"
+  },
+  {
+    "title": "Interview: Tonight's X Roundup, Part 2 \u2014 How AI-Native Teams Operate",
+    "description": "Interview format (Andrew & Ryan, free Edge TTS). Fact-checked breakdown of 4 operator posts: Gipp's 7-agent Elon Musk operating manual, Lauren Tan's 3,000 PRs/month verification harness at SpaceX AI, Matt Palmer's persistent cloud bots, and Marlin_Moves / Harness, Loops, Graphs.",
+    "file": "2026-12-20-x-roundup-ep2-ai-native-teams.mp3",
+    "guid": "ideas-into-podcast-2026-12-20-x-roundup-ep2-ai-native-teams",
+    "bytes": 11127788,
+    "duration": 695,
+    "pubDate": "Sun, 20 Dec 2026 07:00:00 -0500"
+  },
+  {
+    "title": "Interview: Tonight's X Roundup, Part 1 \u2014 Enterprise AI, Agents & Markets",
+    "description": "Interview format (Andrew & Ryan, free Edge TTS). Fact-checked breakdown of 5 enterprise AI & market posts: Palantir Ontology, Erik Yao / T:0 accounting ontology, Aaron Levie & Farzad on AI-native vs. legacy workflows, Citadel Securities' Leaning Bull-ai-sh report, and Satya Nadella on cyber asymmetry.",
+    "file": "2026-12-20-x-roundup-ep1-enterprise-agents-markets.mp3",
+    "guid": "ideas-into-podcast-2026-12-20-x-roundup-ep1-enterprise-agents-markets",
+    "bytes": 10335337,
+    "duration": 646,
+    "pubDate": "Sun, 20 Dec 2026 07:00:00 -0500"
+  },
+  {
     "title": "Interview: Suraj Sharma's 24 \"Cracked AI Engineer\" Resources \u2014 Explained & Reality-Checked",
     "description": "Interview format (Andrew, host + Ryan, AI composite systems engineer). Plain-English walkthrough and 2027 reality check of all 24 AI engineering resources from Suraj Sharma's Dec 20, 2026 X post \u2014 from Karpathy, Attention Is All You Need, and Chinchilla to FlashAttention, PagedAttention, DeepSeek-R1, Anthropic's agent and context engineering essays, MCP, SWE-bench, evals, and Chip Huyen's AI Engineering.",
     "file": "2026-12-20-suraj-sharma-24-ai-resources.mp3",
