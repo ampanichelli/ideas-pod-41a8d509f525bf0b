@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 20 Dec 2026 00:15:28 -0500</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 22:21:57 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>Interview: Suraj Sharma's 24 "Cracked AI Engineer" Resources — Explained &amp; Reality-Checked</title>
+      <description>Interview format (Andrew, host + Ryan, AI composite systems engineer). Plain-English walkthrough and 2027 reality check of all 24 AI engineering resources from Suraj Sharma's Dec 20, 2026 X post — from Karpathy, Attention Is All You Need, and Chinchilla to FlashAttention, PagedAttention, DeepSeek-R1, Anthropic's agent and context engineering essays, MCP, SWE-bench, evals, and Chip Huyen's AI Engineering.</description>
+      <itunes:summary>Interview format (Andrew, host + Ryan, AI composite systems engineer). Plain-English walkthrough and 2027 reality check of all 24 AI engineering resources from Suraj Sharma's Dec 20, 2026 X post — from Karpathy, Attention Is All You Need, and Chinchilla to FlashAttention, PagedAttention, DeepSeek-R1, Anthropic's agent and context engineering essays, MCP, SWE-bench, evals, and Chip Huyen's AI Engineering.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-20-suraj-sharma-24-ai-resources.mp3" length="17729035" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-20-suraj-sharma-24-ai-resources</guid>
+      <pubDate>Sun, 20 Dec 2026 22:21:57 -0500</pubDate>
+      <itunes:duration>18:28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Talking to Me: How AI Labs Build a Frontier Model, Start to Finish</title>
       <description>How AI labs build a frontier model from start to finish, and what training actually means: data and tokenization, mixture-of-experts architecture and GPU clusters, the pretraining loop (forward pass, loss, backpropagation, gradient descent), post-training (supervised fine-tuning, RLHF, and reinforcement learning with verifiable rewards), evals, red-teaming and serving, plus the data-wall debate. Solo explainer, ElevenLabs v3 voice.</description>

@@ -1,5 +1,14 @@
 [
   {
+    "title": "Interview: Suraj Sharma's 24 \"Cracked AI Engineer\" Resources \u2014 Explained & Reality-Checked",
+    "description": "Interview format (Andrew, host + Ryan, AI composite systems engineer). Plain-English walkthrough and 2027 reality check of all 24 AI engineering resources from Suraj Sharma's Dec 20, 2026 X post \u2014 from Karpathy, Attention Is All You Need, and Chinchilla to FlashAttention, PagedAttention, DeepSeek-R1, Anthropic's agent and context engineering essays, MCP, SWE-bench, evals, and Chip Huyen's AI Engineering.",
+    "file": "2026-12-20-suraj-sharma-24-ai-resources.mp3",
+    "guid": "ideas-into-podcast-2026-12-20-suraj-sharma-24-ai-resources",
+    "bytes": 17729035,
+    "duration": 1108,
+    "pubDate": "Sun, 20 Dec 2026 22:21:57 -0500"
+  },
+  {
     "title": "Talking to Me: How AI Labs Build a Frontier Model, Start to Finish",
     "description": "How AI labs build a frontier model from start to finish, and what training actually means: data and tokenization, mixture-of-experts architecture and GPU clusters, the pretraining loop (forward pass, loss, backpropagation, gradient descent), post-training (supervised fine-tuning, RLHF, and reinforcement learning with verifiable rewards), evals, red-teaming and serving, plus the data-wall debate. Solo explainer, ElevenLabs v3 voice.",
     "file": "2026-12-20-how-frontier-models-are-made.mp3",
