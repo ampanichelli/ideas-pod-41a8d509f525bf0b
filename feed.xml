@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 00:09:36 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 00:43:39 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,39 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>Interview: X Roundup Part 3 (Socratic Edition) — Tools, Open Models &amp; Moats</title>
+      <description>Socratic two-voice American Interview (Andrew &amp; Brian, Edge TTS) covering 6 X posts on Google Research's Model Specializer, NVIDIA's open-source NOCA, 14 animation repos vs. AI video slop, 7 front-end design skills, the HeyPCB Aura Ring fact-check, and George Hotz on intellectual property going to zero.</description>
+      <itunes:summary>Socratic two-voice American Interview (Andrew &amp; Brian, Edge TTS) covering 6 X posts on Google Research's Model Specializer, NVIDIA's open-source NOCA, 14 animation repos vs. AI video slop, 7 front-end design skills, the HeyPCB Aura Ring fact-check, and George Hotz on intellectual property going to zero.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-21-x-roundup-ep3-socratic.mp3" length="9071011" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-21-x-roundup-ep3-socratic</guid>
+      <pubDate>Mon, 21 Dec 2026 00:42:00 -0500</pubDate>
+      <itunes:duration>9:27</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Interview: X Roundup Part 2 (Socratic Edition) — How AI-Native Teams Operate</title>
+      <description>Socratic two-voice American Interview (Andrew &amp; Brian, Edge TTS) covering 4 X posts on how AI-native operators actually run: Gipp's Musk-inspired 7-agent manual, Lauren Tan's 3,000 PRs/mo verification pyramid at SpaceX AI, Matt Palmer's persistent cloud bots, and Marlin Moves on Harness, Loops, and Graphs.</description>
+      <itunes:summary>Socratic two-voice American Interview (Andrew &amp; Brian, Edge TTS) covering 4 X posts on how AI-native operators actually run: Gipp's Musk-inspired 7-agent manual, Lauren Tan's 3,000 PRs/mo verification pyramid at SpaceX AI, Matt Palmer's persistent cloud bots, and Marlin Moves on Harness, Loops, and Graphs.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-21-x-roundup-ep2-socratic.mp3" length="9095670" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-21-x-roundup-ep2-socratic</guid>
+      <pubDate>Mon, 21 Dec 2026 00:41:00 -0500</pubDate>
+      <itunes:duration>9:28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Interview: X Roundup Part 1 (Socratic Edition) — Enterprise AI, Agents &amp; Markets</title>
+      <description>Socratic two-voice American Interview (Andrew &amp; Brian, Edge TTS) covering 5 X posts on enterprise AI bottlenecks, Palantir Ontology, T:0 and double-entry accounting, Aaron Levie on AI-native vs. legacy workflows, Citadel Securities' Dec 2026 macro note, and Satya Nadella on cyber asymmetry.</description>
+      <itunes:summary>Socratic two-voice American Interview (Andrew &amp; Brian, Edge TTS) covering 5 X posts on enterprise AI bottlenecks, Palantir Ontology, T:0 and double-entry accounting, Aaron Levie on AI-native vs. legacy workflows, Citadel Securities' Dec 2026 macro note, and Satya Nadella on cyber asymmetry.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-21-x-roundup-ep1-socratic.mp3" length="9652392" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-21-x-roundup-ep1-socratic</guid>
+      <pubDate>Mon, 21 Dec 2026 00:40:00 -0500</pubDate>
+      <itunes:duration>10:03</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Interview: Your First LLC — Real Founder Stories &amp; The Traps CPAs and Attorneys Actually See</title>
       <description>Interview format. Real founder stories, court cases, and CPA guidance on forming a first LLC as a W-2 executive launching a solo B2B service or AI automation side business: the Delaware/Wyoming myth, commingling and veil-piercing, why an LLC doesn't cover your own mistakes, day-job IP and moonlighting landmines, the S-corp election when your salary already clears the 2026 Social Security wage base, estimated taxes, and a week-one do/skip checklist. Ryan is an AI composite small-business legal and tax analyst synthesizing the published record. Educational analysis, not formal legal or tax advice.</description>
@@ -32,7 +65,7 @@
       <itunes:summary>Interview format (Andrew &amp; Ryan, free Edge TTS). Fact-checked breakdown of 6 builder &amp; moat posts: Google Research Model Specializer, NVIDIA NOCA, 14 code-driven video/animation repos, 7 front-end design skills, HeyPCB's open-source Aura Ring concept (not Oura Health), and George Hotz on IP going to zero.</itunes:summary>
       <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-20-x-roundup-ep3-tools-open-models-moats.mp3" length="10849009" type="audio/mpeg"/>
       <guid isPermaLink="false">ideas-into-podcast-2026-12-20-x-roundup-ep3-tools-open-models-moats</guid>
-      <pubDate>Sun, 20 Dec 2026 23:57:00 -0500</pubDate>
+      <pubDate>Sun, 20 Dec 2026 07:00:00 -0500</pubDate>
       <itunes:duration>11:18</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
@@ -43,7 +76,7 @@
       <itunes:summary>Interview format (Andrew &amp; Ryan, free Edge TTS). Fact-checked breakdown of 4 operator posts: Gipp's 7-agent Elon Musk operating manual, Lauren Tan's 3,000 PRs/month verification harness at SpaceX AI, Matt Palmer's persistent cloud bots, and Marlin_Moves / Harness, Loops, Graphs.</itunes:summary>
       <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-20-x-roundup-ep2-ai-native-teams.mp3" length="11127788" type="audio/mpeg"/>
       <guid isPermaLink="false">ideas-into-podcast-2026-12-20-x-roundup-ep2-ai-native-teams</guid>
-      <pubDate>Sun, 20 Dec 2026 23:56:00 -0500</pubDate>
+      <pubDate>Sun, 20 Dec 2026 07:00:00 -0500</pubDate>
       <itunes:duration>11:35</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
@@ -54,7 +87,7 @@
       <itunes:summary>Interview format (Andrew &amp; Ryan, free Edge TTS). Fact-checked breakdown of 5 enterprise AI &amp; market posts: Palantir Ontology, Erik Yao / T:0 accounting ontology, Aaron Levie &amp; Farzad on AI-native vs. legacy workflows, Citadel Securities' Leaning Bull-ai-sh report, and Satya Nadella on cyber asymmetry.</itunes:summary>
       <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-20-x-roundup-ep1-enterprise-agents-markets.mp3" length="10335337" type="audio/mpeg"/>
       <guid isPermaLink="false">ideas-into-podcast-2026-12-20-x-roundup-ep1-enterprise-agents-markets</guid>
-      <pubDate>Sun, 20 Dec 2026 23:55:00 -0500</pubDate>
+      <pubDate>Sun, 20 Dec 2026 07:00:00 -0500</pubDate>
       <itunes:duration>10:46</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>

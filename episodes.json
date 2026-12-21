@@ -1,5 +1,32 @@
 [
   {
+    "title": "Interview: X Roundup Part 3 (Socratic Edition) \u2014 Tools, Open Models & Moats",
+    "description": "Socratic two-voice American Interview (Andrew & Brian, Edge TTS) covering 6 X posts on Google Research's Model Specializer, NVIDIA's open-source NOCA, 14 animation repos vs. AI video slop, 7 front-end design skills, the HeyPCB Aura Ring fact-check, and George Hotz on intellectual property going to zero.",
+    "file": "2026-12-21-x-roundup-ep3-socratic.mp3",
+    "guid": "ideas-into-podcast-2026-12-21-x-roundup-ep3-socratic",
+    "bytes": 9071011,
+    "duration": 567,
+    "pubDate": "Mon, 21 Dec 2026 00:42:00 -0500"
+  },
+  {
+    "title": "Interview: X Roundup Part 2 (Socratic Edition) \u2014 How AI-Native Teams Operate",
+    "description": "Socratic two-voice American Interview (Andrew & Brian, Edge TTS) covering 4 X posts on how AI-native operators actually run: Gipp's Musk-inspired 7-agent manual, Lauren Tan's 3,000 PRs/mo verification pyramid at SpaceX AI, Matt Palmer's persistent cloud bots, and Marlin Moves on Harness, Loops, and Graphs.",
+    "file": "2026-12-21-x-roundup-ep2-socratic.mp3",
+    "guid": "ideas-into-podcast-2026-12-21-x-roundup-ep2-socratic",
+    "bytes": 9095670,
+    "duration": 568,
+    "pubDate": "Mon, 21 Dec 2026 00:41:00 -0500"
+  },
+  {
+    "title": "Interview: X Roundup Part 1 (Socratic Edition) \u2014 Enterprise AI, Agents & Markets",
+    "description": "Socratic two-voice American Interview (Andrew & Brian, Edge TTS) covering 5 X posts on enterprise AI bottlenecks, Palantir Ontology, T:0 and double-entry accounting, Aaron Levie on AI-native vs. legacy workflows, Citadel Securities' Dec 2026 macro note, and Satya Nadella on cyber asymmetry.",
+    "file": "2026-12-21-x-roundup-ep1-socratic.mp3",
+    "guid": "ideas-into-podcast-2026-12-21-x-roundup-ep1-socratic",
+    "bytes": 9652392,
+    "duration": 603,
+    "pubDate": "Mon, 21 Dec 2026 00:40:00 -0500"
+  },
+  {
     "title": "Interview: Your First LLC \u2014 Real Founder Stories & The Traps CPAs and Attorneys Actually See",
     "description": "Interview format. Real founder stories, court cases, and CPA guidance on forming a first LLC as a W-2 executive launching a solo B2B service or AI automation side business: the Delaware/Wyoming myth, commingling and veil-piercing, why an LLC doesn't cover your own mistakes, day-job IP and moonlighting landmines, the S-corp election when your salary already clears the 2026 Social Security wage base, estimated taxes, and a week-one do/skip checklist. Ryan is an AI composite small-business legal and tax analyst synthesizing the published record. Educational analysis, not formal legal or tax advice.",
     "file": "2026-12-20-first-llc-stories-and-traps.mp3",
