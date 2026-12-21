@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 00:03:49 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 00:09:36 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>Interview: Your First LLC — Real Founder Stories &amp; The Traps CPAs and Attorneys Actually See</title>
+      <description>Interview format. Real founder stories, court cases, and CPA guidance on forming a first LLC as a W-2 executive launching a solo B2B service or AI automation side business: the Delaware/Wyoming myth, commingling and veil-piercing, why an LLC doesn't cover your own mistakes, day-job IP and moonlighting landmines, the S-corp election when your salary already clears the 2026 Social Security wage base, estimated taxes, and a week-one do/skip checklist. Ryan is an AI composite small-business legal and tax analyst synthesizing the published record. Educational analysis, not formal legal or tax advice.</description>
+      <itunes:summary>Interview format. Real founder stories, court cases, and CPA guidance on forming a first LLC as a W-2 executive launching a solo B2B service or AI automation side business: the Delaware/Wyoming myth, commingling and veil-piercing, why an LLC doesn't cover your own mistakes, day-job IP and moonlighting landmines, the S-corp election when your salary already clears the 2026 Social Security wage base, estimated taxes, and a week-one do/skip checklist. Ryan is an AI composite small-business legal and tax analyst synthesizing the published record. Educational analysis, not formal legal or tax advice.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-20-first-llc-stories-and-traps.mp3" length="16533254" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-20-first-llc-stories-and-traps</guid>
+      <pubDate>Mon, 21 Dec 2026 00:10:00 -0500</pubDate>
+      <itunes:duration>17:13</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Interview: Tonight's X Roundup, Part 3 — Tools, Open Models &amp; Moats</title>
       <description>Interview format (Andrew &amp; Ryan, free Edge TTS). Fact-checked breakdown of 6 builder &amp; moat posts: Google Research Model Specializer, NVIDIA NOCA, 14 code-driven video/animation repos, 7 front-end design skills, HeyPCB's open-source Aura Ring concept (not Oura Health), and George Hotz on IP going to zero.</description>
