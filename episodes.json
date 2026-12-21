@@ -1,5 +1,14 @@
 [
   {
+    "title": "Interview: What Is an MCP \u2014 How They're Built, How Bots Use Them, and Where the Hype Stops",
+    "description": "Socratic two-voice Interview (Andrew and Brian, free Edge TTS). What the Model Context Protocol is, the USB-C-for-AI idea, tools, resources and prompts, how an MCP server is built with the official SDKs, local stdio versus remote Streamable HTTP with OAuth 2.1, how host apps discover and call tools, and where it breaks: context bloat, CLI alternatives, tool poisoning, prompt injection and overly broad permissions.",
+    "file": "2026-12-21-what-is-mcp-created-and-used.mp3",
+    "guid": "ideas-into-podcast-2026-12-21-what-is-mcp-created-and-used",
+    "bytes": 5822214,
+    "duration": 364,
+    "pubDate": "Mon, 21 Dec 2026 07:31:36 -0500"
+  },
+  {
     "title": "Interview: X Roundup Part 3 (Socratic Edition) \u2014 Tools, Open Models & Moats",
     "description": "Socratic two-voice American Interview (Andrew & Brian, Edge TTS) covering 6 X posts on Google Research's Model Specializer, NVIDIA's open-source NOCA, 14 animation repos vs. AI video slop, 7 front-end design skills, the HeyPCB Aura Ring fact-check, and George Hotz on intellectual property going to zero.",
     "file": "2026-12-21-x-roundup-ep3-socratic.mp3",
