@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 07:31:36 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 22:30:59 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>Interview: Today's X Bookmarks (Dec 21) — The Setup Beats the Brain: Agent Harnesses, 2027 Startup Ideas &amp; the Personal Operating System</title>
+      <description>Socratic Interview edition. A host and an AI analyst voice work through the 14 brand-new X bookmarks AP saved on Monday, Dec 21, 2026, in three acts: agent infrastructure and real-world AI workflows (harness engineering, loops and graphs, Robinhood on Grok Bot, Microsoft Copilot for investors, NVIDIA NOCA's sandbox), 2027 startup ideas and engineering craft (a16z Big Ideas, Brian Armstrong's three approaches, Chris Koerner's 17-dollar crane-rental lead site, dependency bloat, how Starlink was fixed), and macro shifts and the personal operating system (George Hotz on replacing jobs, the unconfirmed Elon alt-account rumor, the Meta meetings parable, and the behavioral alpha in 'How to unfuck your life in 2027'). Two American male voices, Andrew and Brian, on free Edge TTS. Format: Interview.</description>
+      <itunes:summary>Socratic Interview edition. A host and an AI analyst voice work through the 14 brand-new X bookmarks AP saved on Monday, Dec 21, 2026, in three acts: agent infrastructure and real-world AI workflows (harness engineering, loops and graphs, Robinhood on Grok Bot, Microsoft Copilot for investors, NVIDIA NOCA's sandbox), 2027 startup ideas and engineering craft (a16z Big Ideas, Brian Armstrong's three approaches, Chris Koerner's 17-dollar crane-rental lead site, dependency bloat, how Starlink was fixed), and macro shifts and the personal operating system (George Hotz on replacing jobs, the unconfirmed Elon alt-account rumor, the Meta meetings parable, and the behavioral alpha in 'How to unfuck your life in 2027'). Two American male voices, Andrew and Brian, on free Edge TTS. Format: Interview.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-21-x-bookmarks-dec21-socratic.mp3" length="22490844" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-21-x-bookmarks-dec21-socratic</guid>
+      <pubDate>Mon, 21 Dec 2026 22:30:53 -0500</pubDate>
+      <itunes:duration>15:37</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Interview: What Is an MCP — How They're Built, How Bots Use Them, and Where the Hype Stops</title>
       <description>Socratic two-voice Interview (Andrew and Brian, free Edge TTS). What the Model Context Protocol is, the USB-C-for-AI idea, tools, resources and prompts, how an MCP server is built with the official SDKs, local stdio versus remote Streamable HTTP with OAuth 2.1, how host apps discover and call tools, and where it breaks: context bloat, CLI alternatives, tool poisoning, prompt injection and overly broad permissions.</description>

@@ -1,5 +1,14 @@
 [
   {
+    "title": "Interview: Today's X Bookmarks (Dec 21) \u2014 The Setup Beats the Brain: Agent Harnesses, 2027 Startup Ideas & the Personal Operating System",
+    "description": "Socratic Interview edition. A host and an AI analyst voice work through the 14 brand-new X bookmarks AP saved on Monday, Dec 21, 2026, in three acts: agent infrastructure and real-world AI workflows (harness engineering, loops and graphs, Robinhood on Grok Bot, Microsoft Copilot for investors, NVIDIA NOCA's sandbox), 2027 startup ideas and engineering craft (a16z Big Ideas, Brian Armstrong's three approaches, Chris Koerner's 17-dollar crane-rental lead site, dependency bloat, how Starlink was fixed), and macro shifts and the personal operating system (George Hotz on replacing jobs, the unconfirmed Elon alt-account rumor, the Meta meetings parable, and the behavioral alpha in 'How to unfuck your life in 2027'). Two American male voices, Andrew and Brian, on free Edge TTS. Format: Interview.",
+    "file": "2026-12-21-x-bookmarks-dec21-socratic.mp3",
+    "guid": "ideas-into-podcast-2026-12-21-x-bookmarks-dec21-socratic",
+    "bytes": 22490844,
+    "duration": 937,
+    "pubDate": "Mon, 21 Dec 2026 22:30:53 -0500"
+  },
+  {
     "title": "Interview: What Is an MCP \u2014 How They're Built, How Bots Use Them, and Where the Hype Stops",
     "description": "Socratic two-voice Interview (Andrew and Brian, free Edge TTS). What the Model Context Protocol is, the USB-C-for-AI idea, tools, resources and prompts, how an MCP server is built with the official SDKs, local stdio versus remote Streamable HTTP with OAuth 2.1, how host apps discover and call tools, and where it breaks: context bloat, CLI alternatives, tool poisoning, prompt injection and overly broad permissions.",
     "file": "2026-12-21-what-is-mcp-created-and-used.mp3",
