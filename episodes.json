@@ -1,5 +1,41 @@
 [
   {
+    "title": "Interview: Open Ontologies (Rust + Lean 4) \u2014 When AI Follows the Wrong Rules Perfectly",
+    "description": "Socratic Interview micro-episode from AP's X bookmarks (Dec 22, 2026 test batch). From Gul Saeed Khattak's deep dive, a host and an AI analyst voice walk through the alumni library-access and student-discount trap, Open Ontologies' conservativity check, Lean 4 proof checking and SHA-256 pinned ontology releases (v2.2.0, Dec 20, 2026), how it compares with NVIDIA Auto Ontology, Databricks Unity Ontology, Snowflake Business Ontology and Palantir, the maintenance catch, and what it means for Hormel and Straightwork. Voices: Andrew (host) and Brian (expert), free Edge TTS.",
+    "file": "2026-12-22-micro-04-open-ontologies-lean4.mp3",
+    "guid": "ideas-into-podcast-2026-12-22-micro-04-open-ontologies-lean4",
+    "bytes": 5481368,
+    "duration": 228,
+    "pubDate": "Tue, 22 Dec 2026 18:42:01 -0500"
+  },
+  {
+    "title": "Interview: Stop Reading Changelogs \u2014 Feed Them to Your Bot Instead",
+    "description": "Socratic Interview micro-episode from AP's X bookmarks (Dec 22, 2026 test batch). From Larsen Cundric's tip about Grok Bot's 69 listed updates, a host and an AI analyst voice explain self-auditing software: letting a bot that knows your setup diff a vendor changelog against your real routines, the feature-itis catch, and a monthly ADMIN changelog review that returns at most three changes tied to real friction. Voices: Andrew (host) and Brian (expert), free Edge TTS.",
+    "file": "2026-12-22-micro-03-changelog-to-bot.mp3",
+    "guid": "ideas-into-podcast-2026-12-22-micro-03-changelog-to-bot",
+    "bytes": 3987373,
+    "duration": 166,
+    "pubDate": "Tue, 22 Dec 2026 18:42:00 -0500"
+  },
+  {
+    "title": "Interview: Humans as MCPs for Bots \u2014 When Slack Teammates Flip the Org Chart",
+    "description": "Socratic Interview micro-episode from AP's X bookmarks (Dec 22, 2026 test batch). Prompted by Milind S quoting Grok Bot's Slack teammate launch, a host and an AI analyst voice explain the inversion where bots own the loop and call humans only as approvers or exception-handlers, the alert-fatigue and rubber-stamp risks, and how to design clean approval boundaries for AP's ADMIN and Sales Manager setup. Voices: Andrew (host) and Brian (expert), free Edge TTS.",
+    "file": "2026-12-22-micro-02-humans-as-mcps.mp3",
+    "guid": "ideas-into-podcast-2026-12-22-micro-02-humans-as-mcps",
+    "bytes": 3936591,
+    "duration": 164,
+    "pubDate": "Tue, 22 Dec 2026 18:41:58 -0500"
+  },
+  {
+    "title": "Interview: Nick Fuentes at FRIII \u2014 \"Crown in the Gutter\" and the Dark Horse Pitch",
+    "description": "Socratic Interview micro-episode from AP's X bookmarks (Dec 22, 2026 test batch). A host and an AI analyst voice unpack two America First Foundation clips of Nick Fuentes at Fuentes Rally III (FRIII), Mesa Convention Center, Dec 19, 2026: the crown-in-the-gutter line, the dark horse pitch for John McEntee, who gains from the framing, and a reality check on online virality versus institutional power (McEntee at 7.8 percent on Kalshi). Both clips were downloaded and transcribed to verify what Fuentes said; no clips are spliced into this episode. Voices: Andrew (host) and Brian (expert), free Edge TTS.",
+    "file": "2026-12-22-micro-01-fuentes-friii.mp3",
+    "guid": "ideas-into-podcast-2026-12-22-micro-01-fuentes-friii",
+    "bytes": 4759762,
+    "duration": 198,
+    "pubDate": "Tue, 22 Dec 2026 18:41:54 -0500"
+  },
+  {
     "title": "Interview: Today's X Bookmarks (Dec 21) \u2014 The Setup Beats the Brain: Agent Harnesses, 2027 Startup Ideas & the Personal Operating System",
     "description": "Socratic Interview edition. A host and an AI analyst voice work through the 14 brand-new X bookmarks AP saved on Monday, Dec 21, 2026, in three acts: agent infrastructure and real-world AI workflows (harness engineering, loops and graphs, Robinhood on Grok Bot, Microsoft Copilot for investors, NVIDIA NOCA's sandbox), 2027 startup ideas and engineering craft (a16z Big Ideas, Brian Armstrong's three approaches, Chris Koerner's 17-dollar crane-rental lead site, dependency bloat, how Starlink was fixed), and macro shifts and the personal operating system (George Hotz on replacing jobs, the unconfirmed Elon alt-account rumor, the Meta meetings parable, and the behavioral alpha in 'How to unfuck your life in 2027'). Two American male voices, Andrew and Brian, on free Edge TTS. Format: Interview.",
     "file": "2026-12-21-x-bookmarks-dec21-socratic.mp3",
