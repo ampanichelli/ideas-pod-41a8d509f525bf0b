@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 23:16:17 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 00:29:40 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>Deep Dive: Southern Tier NY Greek-Style Steaks — Diners, Charbroil, and Immigrant Craft</title>
+      <description>Full-craft 14-minute deep dive into Southern Tier New York Greek-style steaks: the marinade and charbroil chemistry (acid denaturation, Greek mountain oregano, Maillard browning), Endicott-Johnson and IBM shift-worker history, Sparta-to-Broome-County Greek diner families (Papastrat, Metritikas, Anastos, Kapogiannatos, Konstantakos), landmark spots (The Spot, Park Diner, Red Oak, Broadway Diner, Chris' Diner, Pete's Legacy), spiedies vs. Greek steaks, and a dry contrarian check. Voices: Free Edge TTS (Andrew, Brian, Guy) with custom NPR-style music beds and 4 short fair-use local audio clips under 29.5s (Broadway Diner, Anastos Family, Chris' Diner, Spiedie and Rib Pit) for commentary and private listening. Sources: WNBF News, Press and Sun-Bulletin, WIVT/WBGH, Pipe Dream, Visit Binghamton, GOARCH, Serious Eats.</description>
+      <itunes:summary>Full-craft 14-minute deep dive into Southern Tier New York Greek-style steaks: the marinade and charbroil chemistry (acid denaturation, Greek mountain oregano, Maillard browning), Endicott-Johnson and IBM shift-worker history, Sparta-to-Broome-County Greek diner families (Papastrat, Metritikas, Anastos, Kapogiannatos, Konstantakos), landmark spots (The Spot, Park Diner, Red Oak, Broadway Diner, Chris' Diner, Pete's Legacy), spiedies vs. Greek steaks, and a dry contrarian check. Voices: Free Edge TTS (Andrew, Brian, Guy) with custom NPR-style music beds and 4 short fair-use local audio clips under 29.5s (Broadway Diner, Anastos Family, Chris' Diner, Spiedie and Rib Pit) for commentary and private listening. Sources: WNBF News, Press and Sun-Bulletin, WIVT/WBGH, Pipe Dream, Visit Binghamton, GOARCH, Serious Eats.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-23-southern-tier-greek-steaks.mp3" length="20145466" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-23-southern-tier-greek-steaks</guid>
+      <pubDate>Wed, 23 Dec 2026 00:29:40 -0500</pubDate>
+      <itunes:duration>13:59</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Pilot B (Fish Audio): George Hotz — New Craft Upgrade</title>
       <description>Craft-upgrade A/B pilot Cut B using Fish Audio s2.1-pro voices (Host: Brandon, Analyst: Calm Storyteller Male, Counter: Alex American Young Male) with the exact same script, 4 real fair-use George Hotz interview clips (44.25s total, each under 29.5s), custom ElevenLabs NPR-style theme stings and sidechain-ducked music beds, and varied conversational pacing. Compare back-to-back with Pilot A (Free Voices) and the original Dec 21 George Hotz micro. Source clip credit: George Hotz interview on AI and labor displacement (fair-use commentary).</description>
