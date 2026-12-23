@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 22:34:00 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 23:16:17 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,28 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>Pilot B (Fish Audio): George Hotz — New Craft Upgrade</title>
+      <description>Craft-upgrade A/B pilot Cut B using Fish Audio s2.1-pro voices (Host: Brandon, Analyst: Calm Storyteller Male, Counter: Alex American Young Male) with the exact same script, 4 real fair-use George Hotz interview clips (44.25s total, each under 29.5s), custom ElevenLabs NPR-style theme stings and sidechain-ducked music beds, and varied conversational pacing. Compare back-to-back with Pilot A (Free Voices) and the original Dec 21 George Hotz micro. Source clip credit: George Hotz interview on AI and labor displacement (fair-use commentary).</description>
+      <itunes:summary>Craft-upgrade A/B pilot Cut B using Fish Audio s2.1-pro voices (Host: Brandon, Analyst: Calm Storyteller Male, Counter: Alex American Young Male) with the exact same script, 4 real fair-use George Hotz interview clips (44.25s total, each under 29.5s), custom ElevenLabs NPR-style theme stings and sidechain-ducked music beds, and varied conversational pacing. Compare back-to-back with Pilot A (Free Voices) and the original Dec 21 George Hotz micro. Source clip credit: George Hotz interview on AI and labor displacement (fair-use commentary).</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-22-2026-12-22-pilot-b-fish-hotz.mp3" length="6083230" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-22-2026-12-22-pilot-b-fish-hotz</guid>
+      <pubDate>Tue, 22 Dec 2026 23:16:17 -0500</pubDate>
+      <itunes:duration>4:13</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Pilot A (Free Voices): George Hotz — New Craft Upgrade</title>
+      <description>Craft-upgrade A/B pilot Cut A using free Edge TTS voices (Host: Andrew, Analyst: Brian, Counter: Guy) with 4 real fair-use George Hotz interview clips (44.25s total, each under 29.5s), custom ElevenLabs NPR-style theme stings and sidechain-ducked music beds, and varied conversational pacing. Compare back-to-back with Pilot B (Fish Audio) and the original Dec 21 George Hotz micro. Source clip credit: George Hotz interview on AI and labor displacement (fair-use commentary).</description>
+      <itunes:summary>Craft-upgrade A/B pilot Cut A using free Edge TTS voices (Host: Andrew, Analyst: Brian, Counter: Guy) with 4 real fair-use George Hotz interview clips (44.25s total, each under 29.5s), custom ElevenLabs NPR-style theme stings and sidechain-ducked music beds, and varied conversational pacing. Compare back-to-back with Pilot B (Fish Audio) and the original Dec 21 George Hotz micro. Source clip credit: George Hotz interview on AI and labor displacement (fair-use commentary).</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-22-2026-12-22-pilot-a-free-hotz.mp3" length="5729009" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-22-2026-12-22-pilot-a-free-hotz</guid>
+      <pubDate>Tue, 22 Dec 2026 23:16:15 -0500</pubDate>
+      <itunes:duration>3:59</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Interview: How to Reset Your Life in 2027 — Behavioral Alpha vs. Self-Help Fluff</title>
       <description>Socratic Interview micro-episode from AP's Dec 21, 2026 X bookmarks (Karan quoting Pascio's essay). A host and an AI analyst voice explain the core mechanism, people move when staying hurts more than moving costs, the evenings that drain that pressure, the ten habits in three groups, Gollwitzer's 2009 finding on announced goals, the day one count and the forty-eight hour test, and the counterargument that it is one person's story generalized. Voices: Andrew (host) and Brian (expert), free Edge TTS.</description>
