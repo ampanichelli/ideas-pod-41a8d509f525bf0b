@@ -1,5 +1,122 @@
 [
   {
+    "title": "Interview: How to Reset Your Life in 2027 \u2014 Behavioral Alpha vs. Self-Help Fluff",
+    "description": "Socratic Interview micro-episode from AP's Dec 21, 2026 X bookmarks (Karan quoting Pascio's essay). A host and an AI analyst voice explain the core mechanism, people move when staying hurts more than moving costs, the evenings that drain that pressure, the ten habits in three groups, Gollwitzer's 2009 finding on announced goals, the day one count and the forty-eight hour test, and the counterargument that it is one person's story generalized. Voices: Andrew (host) and Brian (expert), free Edge TTS.",
+    "file": "2026-12-21-micro-13-unfuck-2027.mp3",
+    "guid": "ideas-into-podcast-2026-12-21-micro-13-unfuck-2027",
+    "bytes": 4207429,
+    "duration": 175,
+    "pubDate": "Tue, 22 Dec 2026 22:34:00 -0500"
+  },
+  {
+    "title": "Interview: The 50-Million-Dollar Researcher and Paul Graham's Maker Schedule",
+    "description": "Socratic Interview micro-episode from AP's Dec 21, 2026 X bookmarks (Tim Francisco replying to Space Cowboy). A host and an AI analyst voice treat the 50-million-dollar researcher story as a parable, check the real Zuckerberg clip on talent density after Llama 4 (transcribed, not spliced), explain Paul Graham's maker schedule and why one meeting fragments an afternoon, and cover batching check-ins. Voices: Andrew (host) and Brian (expert), free Edge TTS.",
+    "file": "2026-12-21-micro-12-meta-50m-maker-schedule.mp3",
+    "guid": "ideas-into-podcast-2026-12-21-micro-12-meta-50m-maker-schedule",
+    "bytes": 4480774,
+    "duration": 187,
+    "pubDate": "Tue, 22 Dec 2026 22:33:59 -0500"
+  },
+  {
+    "title": "Interview: The Elon Alt-Account Rumor \u2014 Forensic Check vs. Internet Lore",
+    "description": "Socratic Interview micro-episode from AP's Dec 21, 2026 X bookmarks (Nick Hinton). A host and an AI analyst voice trace the unconfirmed rumor that the Named666 account is an Elon Musk alt, review the screenshots, weigh a Dec 21, 2026 public research brief that found no evidence tying the account to Musk, ask who gains from the rumor, and connect it to the dependency post from the same account. Voices: Andrew (host) and Brian (expert), free Edge TTS.",
+    "file": "2026-12-21-micro-11-elon-alt-rumor.mp3",
+    "guid": "ideas-into-podcast-2026-12-21-micro-11-elon-alt-rumor",
+    "bytes": 4110253,
+    "duration": 171,
+    "pubDate": "Tue, 22 Dec 2026 22:33:58 -0500"
+  },
+  {
+    "title": "Interview: George Hotz on Replacing Every Job \u2014 Mechanism vs. Doomerism",
+    "description": "Socratic Interview micro-episode from AP's Dec 21, 2026 X bookmarks (Andrew sharing a George Hotz clip). The clip was transcribed to verify what Hotz and the interviewer said. A host and an AI analyst voice cover the mission to replace everyone's jobs, the you should pushback, the inevitability and Industrial Revolution defense, Hotz's Dec 20, 2026 blog post on the falling cost of digital work, and which parts of a job are hardest to replace. No clips are spliced. Voices: Andrew (host) and Brian (expert), free Edge TTS.",
+    "file": "2026-12-21-micro-10-george-hotz-jobs.mp3",
+    "guid": "ideas-into-podcast-2026-12-21-micro-10-george-hotz-jobs",
+    "bytes": 4404288,
+    "duration": 183,
+    "pubDate": "Tue, 22 Dec 2026 22:33:57 -0500"
+  },
+  {
+    "title": "Interview: How Elon Musk Fixed Starlink \u2014 First-Principles Engineering vs. Mythology",
+    "description": "Socratic Interview micro-episode from AP's Dec 21, 2026 X bookmarks (AI Evolution). A host and an AI analyst voice check the clip against 2018 Reuters and Ars Technica reporting on the Seattle leadership shake-up, explain Musk's question-every-requirement method and deleting before automating, label the two orders of magnitude leap as an unconfirmed speaker claim, and separate the engineering lesson from founder mythology. Voices: Andrew (host) and Brian (expert), free Edge TTS.",
+    "file": "2026-12-21-micro-09-elon-starlink.mp3",
+    "guid": "ideas-into-podcast-2026-12-21-micro-09-elon-starlink",
+    "bytes": 4375448,
+    "duration": 182,
+    "pubDate": "Tue, 22 Dec 2026 22:33:56 -0500"
+  },
+  {
+    "title": "Interview: Rewriting From Scratch \u2014 Is Every Software Dependency Really Bloat?",
+    "description": "Socratic Interview micro-episode from AP's Dec 21, 2026 X bookmarks (Named666). A host and an AI analyst voice weigh the case that dependencies add weight, update work and supply chain risk against the fixes they carry, the Netscape rewrite warning, how AI changes the cost of rebuilding, and why auditing and trimming beats torching a working stack. Voices: Andrew (host) and Brian (expert), free Edge TTS.",
+    "file": "2026-12-21-micro-08-named666-dependency-bloat.mp3",
+    "guid": "ideas-into-podcast-2026-12-21-micro-08-named666-dependency-bloat",
+    "bytes": 4135958,
+    "duration": 172,
+    "pubDate": "Tue, 22 Dec 2026 22:33:55 -0500"
+  },
+  {
+    "title": "Interview: Chris Koerner's 17-Dollar AI Business \u2014 Signal vs. Survivorship Bias",
+    "description": "Socratic Interview micro-episode from AP's Dec 21, 2026 X bookmarks (HK on Chris Koerner). A host and an AI analyst voice explain the Laredo crane rental lead-generation site, the rank and rent model, the self-reported revenue figures (labeled unverified), survivorship bias, imitators closing easy gaps, AI search changing traffic, and a small research-first test for AP. Voices: Andrew (host) and Brian (expert), free Edge TTS.",
+    "file": "2026-12-21-micro-07-koerner-17-ai-biz.mp3",
+    "guid": "ideas-into-podcast-2026-12-21-micro-07-koerner-17-ai-biz",
+    "bytes": 4298335,
+    "duration": 179,
+    "pubDate": "Tue, 22 Dec 2026 22:33:54 -0500"
+  },
+  {
+    "title": "Interview: Brian Armstrong's Three Approaches to Finding a Startup Idea",
+    "description": "Socratic Interview micro-episode from AP's Dec 21, 2026 X bookmarks (Brian Armstrong). A host and an AI analyst voice compare Musk's work-backward-from-a-vision approach, Thiel's contrarian truth, and Paul Graham's real problem you actually have, including the tension Armstrong notes between them, why urgent beats mild, the notepad habit, and why Graham's approach fits a side project built around a day job. Voices: Andrew (host) and Brian (expert), free Edge TTS.",
+    "file": "2026-12-21-micro-06-brian-armstrong-startups.mp3",
+    "guid": "ideas-into-podcast-2026-12-21-micro-06-brian-armstrong-startups",
+    "bytes": 4299589,
+    "duration": 179,
+    "pubDate": "Tue, 22 Dec 2026 22:33:53 -0500"
+  },
+  {
+    "title": "Interview: a16z's 2027 Startup Ideas \u2014 Where Venture Capital Sees Real Pull",
+    "description": "Socratic Interview micro-episode from AP's Dec 21, 2026 X bookmarks (Ben Lang sharing a16z's big ideas for 2027). A host and an AI analyst voice walk through the five themes: intelligence gets physical, the company that learns, life reengineered, trust under fire, and what we buy, watch and play, then ask who gains from the list and why it is a signal of investor interest rather than proof of demand. Voices: Andrew (host) and Brian (expert), free Edge TTS.",
+    "file": "2026-12-21-micro-05-a16z-2027-ideas.mp3",
+    "guid": "ideas-into-podcast-2026-12-21-micro-05-a16z-2027-ideas",
+    "bytes": 4748477,
+    "duration": 198,
+    "pubDate": "Tue, 22 Dec 2026 22:33:52 -0500"
+  },
+  {
+    "title": "Interview: NVIDIA NOCA \u2014 Sandboxing Computer-Use Agents and Separating Credentials",
+    "description": "Socratic Interview micro-episode from AP's Dec 21, 2026 X bookmarks (AI_GOAT on NVIDIA open-sourcing NOCA). A host and an AI analyst voice explain NOCA as an experimental research toolkit, the separate agent sandbox (NVIDIA OpenShell) and target machine, the router that keeps provider credentials out of the sandbox, configurable tool approvals and recorded actions, NVIDIA's own OSWorld results, and the lesson of least access for AP's bots. Voices: Andrew (host) and Brian (expert), free Edge TTS.",
+    "file": "2026-12-21-micro-04-nvidia-noca.mp3",
+    "guid": "ideas-into-podcast-2026-12-21-micro-04-nvidia-noca",
+    "bytes": 4438769,
+    "duration": 185,
+    "pubDate": "Tue, 22 Dec 2026 22:33:51 -0500"
+  },
+  {
+    "title": "Interview: Microsoft Copilot for Investors \u2014 What Actually Works Inside Office",
+    "description": "Socratic Interview micro-episode from AP's Dec 21, 2026 X bookmarks (Dave Wang's X Article guide). A host and an AI analyst voice unpack every number has a record, asking which document controls, the signed versus unsigned exception example, the remove-one-document test, license tier checks, the access, search, prompt fix order, narrow agents, and how the same habits apply to Hormel records. Voices: Andrew (host) and Brian (expert), free Edge TTS.",
+    "file": "2026-12-21-micro-03-copilot-investors.mp3",
+    "guid": "ideas-into-podcast-2026-12-21-micro-03-copilot-investors",
+    "bytes": 4473251,
+    "duration": 186,
+    "pubDate": "Tue, 22 Dec 2026 22:33:50 -0500"
+  },
+  {
+    "title": "Interview: Robinhood Live on Grok Bot \u2014 Agentic Research vs. Auto-Trading Risk",
+    "description": "Socratic Interview micro-episode from AP's Dec 21, 2026 X bookmarks (romit quoting Robinhood). A host and an AI analyst voice cover Robinhood's Dec 17, 2026 launch of its trading connector in Grok Bot, ChatGPT and Muse, the dedicated walled-off agentic account, the approval difference (required on ChatGPT and Muse, optional on Grok Bot), the risk of trading breaking news from X at speed, and why research is the safe first use while approvals stay on. Voices: Andrew (host) and Brian (expert), free Edge TTS.",
+    "file": "2026-12-21-micro-02-robinhood-grokbot.mp3",
+    "guid": "ideas-into-podcast-2026-12-21-micro-02-robinhood-grokbot",
+    "bytes": 4322785,
+    "duration": 180,
+    "pubDate": "Tue, 22 Dec 2026 22:33:49 -0500"
+  },
+  {
+    "title": "Interview: Harness, Loop and Graph \u2014 Why the Setup Beats the Model",
+    "description": "Socratic Interview micro-episode from AP's Dec 21, 2026 X bookmarks (Mesprit quoting a clip credited to Boris Cherny, plus kichiro pointing to akari's Harness, Loop and Graph article, and Pontiuz's harness engineering guide). A host and an AI analyst voice explain the harness as the office around the model, Team A versus Team B on the same model, Anthropic's and Cognition's convergence on parallel reading with single-threaded writing, the three nested layers, stall exits and reward hacking in loops, false dependencies in graphs, and three moves for AP's bots. Voices: Andrew (host) and Brian (expert), free Edge TTS.",
+    "file": "2026-12-21-micro-01-harness-loop-graph.mp3",
+    "guid": "ideas-into-podcast-2026-12-21-micro-01-harness-loop-graph",
+    "bytes": 4568545,
+    "duration": 190,
+    "pubDate": "Tue, 22 Dec 2026 22:33:48 -0500"
+  },
+  {
     "title": "Interview: Open Ontologies (Rust + Lean 4) \u2014 When AI Follows the Wrong Rules Perfectly",
     "description": "Socratic Interview micro-episode from AP's X bookmarks (Dec 22, 2026 test batch). From Gul Saeed Khattak's deep dive, a host and an AI analyst voice walk through the alumni library-access and student-discount trap, Open Ontologies' conservativity check, Lean 4 proof checking and SHA-256 pinned ontology releases (v2.2.0, Dec 20, 2026), how it compares with NVIDIA Auto Ontology, Databricks Unity Ontology, Snowflake Business Ontology and Palantir, the maintenance catch, and what it means for Hormel and Straightwork. Voices: Andrew (host) and Brian (expert), free Edge TTS.",
     "file": "2026-12-22-micro-04-open-ontologies-lean4.mp3",
