@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 09:07:30 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 09:16:20 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,25 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>Verification Loops: Why Anthropic Wants Agents Checking Their Own Work, and the Monday-Morning Checks for Your Bot Fleet</title>
+      <description>- Bottom line: verification loops work when the check leans on hard outside signals (tests, screenshots, source numbers, transcripts) and a separate checker holds the answer key; they fail when the same model grades its own work, rubber-stamps a generous AI score, or loops forever burning tokens.
+- The skeptic's case is real: models checking their own reasoning without outside feedback often miss their errors, and METR's Dec 22, 2026 assessment found gaps even in Anthropic's own agent monitoring, so cap every loop at three rounds and keep the checklist where the worker cannot edit it.
+- Monday-morning patterns for Anthony: Hormel decks get a checker pass comparing every figure to the source; approvals get boring completeness, date, and duplicate checks so only exceptions reach you; podcasts get transcript, silence, loudness, and banned-word QA; Straightwork builds get a screenshot-versus-brief review by a pass that did not build the page.
+
+Three-voice Zeno's-bar roundtable on Ras Mic's "You need verification loops (Anthropic Engineers say so)," with 3 short fair-use clips from the video (20.3s to 26.9s, all under 29.5s) for commentary and private listening. Free Edge TTS voices.</description>
+      <itunes:summary>- Bottom line: verification loops work when the check leans on hard outside signals (tests, screenshots, source numbers, transcripts) and a separate checker holds the answer key; they fail when the same model grades its own work, rubber-stamps a generous AI score, or loops forever burning tokens.
+- The skeptic's case is real: models checking their own reasoning without outside feedback often miss their errors, and METR's Dec 22, 2026 assessment found gaps even in Anthropic's own agent monitoring, so cap every loop at three rounds and keep the checklist where the worker cannot edit it.
+- Monday-morning patterns for Anthony: Hormel decks get a checker pass comparing every figure to the source; approvals get boring completeness, date, and duplicate checks so only exceptions reach you; podcasts get transcript, silence, loudness, and banned-word QA; Straightwork builds get a screenshot-versus-brief review by a pass that did not build the page.
+
+Three-voice Zeno's-bar roundtable on Ras Mic's "You need verification loops (Anthropic Engineers say so)," with 3 short fair-use clips from the video (20.3s to 26.9s, all under 29.5s) for commentary and private listening. Free Edge TTS voices.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-23-verification-loops.mp3" length="8785963" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-23-verification-loops</guid>
+      <pubDate>Wed, 23 Dec 2026 09:16:20 -0500</pubDate>
+      <itunes:duration>6:06</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Executive Data Charts: Why Numbers Meetings Turn Into Arguments, and the Moves That Turn a Chart Into a Decision</title>
       <description>- Data meetings turn into arguments about whether the numbers are right when a chart shows everything and says nothing: checking is the safer bet for an executive than interpreting a "Wikipedia chart."

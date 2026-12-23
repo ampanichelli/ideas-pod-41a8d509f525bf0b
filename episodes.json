@@ -1,5 +1,14 @@
 [
   {
+    "title": "Verification Loops: Why Anthropic Wants Agents Checking Their Own Work, and the Monday-Morning Checks for Your Bot Fleet",
+    "description": "- Bottom line: verification loops work when the check leans on hard outside signals (tests, screenshots, source numbers, transcripts) and a separate checker holds the answer key; they fail when the same model grades its own work, rubber-stamps a generous AI score, or loops forever burning tokens.\n- The skeptic's case is real: models checking their own reasoning without outside feedback often miss their errors, and METR's Dec 22, 2026 assessment found gaps even in Anthropic's own agent monitoring, so cap every loop at three rounds and keep the checklist where the worker cannot edit it.\n- Monday-morning patterns for Anthony: Hormel decks get a checker pass comparing every figure to the source; approvals get boring completeness, date, and duplicate checks so only exceptions reach you; podcasts get transcript, silence, loudness, and banned-word QA; Straightwork builds get a screenshot-versus-brief review by a pass that did not build the page.\n\nThree-voice Zeno's-bar roundtable on Ras Mic's \"You need verification loops (Anthropic Engineers say so),\" with 3 short fair-use clips from the video (20.3s to 26.9s, all under 29.5s) for commentary and private listening. Free Edge TTS voices.",
+    "file": "2026-12-23-verification-loops.mp3",
+    "guid": "ideas-into-podcast-2026-12-23-verification-loops",
+    "bytes": 8785963,
+    "duration": 366,
+    "pubDate": "Wed, 23 Dec 2026 09:16:20 -0500"
+  },
+  {
     "title": "Executive Data Charts: Why Numbers Meetings Turn Into Arguments, and the Moves That Turn a Chart Into a Decision",
     "description": "- Data meetings turn into arguments about whether the numbers are right when a chart shows everything and says nothing: checking is the safer bet for an executive than interpreting a \"Wikipedia chart.\"\n- The fix: clear the junk, mute competing lines to gray, label the line that matters where it ends, mark the exact moment it turned, make the title the claim, put the cause on the marker, and pre-answer objections like seasonality on the chart itself.\n- Monday-morning rules for Hormel decks, PREZO slides, and market chart cards: one chart, one decision; a title with a number and a date; color only the decision series; show the two objections you'd hate to hear; keep the full cut one click away in the backup so focus never becomes spin.\n\nThree-voice Zeno's-bar roundtable on Josh Brindley's \"Employees Who Show Data Like This Become Executives Fast,\" with 3 short fair-use clips from the video (8.9s to 19.0s, all under 29.5s) for commentary and private listening. Free Edge TTS voices.",
     "file": "2026-12-23-executive-data-charts.mp3",
