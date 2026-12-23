@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 09:16:20 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 09:18:55 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>Joel Califa's SaaS Portfolio: Steal the Proof, Skip the Costume, and Write Your Own Taste Rulebook</title>
+      <description>&lt;ul&gt;&lt;li&gt;Joel Califa built his portfolio as a fake software company, Califa, so he could sell himself with product-page proof (real quotes, real talks, a live chatbot) instead of a flat list of skills.&lt;/li&gt;&lt;li&gt;His agents.md animation rulebook was built backward from a million corrections, and he drew a hard line: teach AI the repeated work, but design one-off layouts by hand rather than burning hundreds of hours prompting.&lt;/li&gt;&lt;li&gt;Monday moves for Anthony: write the Straightwork page as a product with proof in plain voice, turn past slop rejections into a markdown rulebook your bots read, let AI draft PREZO directions but finish layouts by hand, and route site and deck feedback to an agent that drafts fixes for your approval.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Three-voice Zeno's-bar roundtable on Dive Club's "Joel Califa - My favorite design portfolio of the year," with 4 short fair-use clips from the video (12.5s to 23.2s, all under 29.5s) for commentary and private listening. Free Edge TTS voices.&lt;/p&gt;</description>
+      <itunes:summary>&lt;ul&gt;&lt;li&gt;Joel Califa built his portfolio as a fake software company, Califa, so he could sell himself with product-page proof (real quotes, real talks, a live chatbot) instead of a flat list of skills.&lt;/li&gt;&lt;li&gt;His agents.md animation rulebook was built backward from a million corrections, and he drew a hard line: teach AI the repeated work, but design one-off layouts by hand rather than burning hundreds of hours prompting.&lt;/li&gt;&lt;li&gt;Monday moves for Anthony: write the Straightwork page as a product with proof in plain voice, turn past slop rejections into a markdown rulebook your bots read, let AI draft PREZO directions but finish layouts by hand, and route site and deck feedback to an agent that drafts fixes for your approval.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Three-voice Zeno's-bar roundtable on Dive Club's "Joel Califa - My favorite design portfolio of the year," with 4 short fair-use clips from the video (12.5s to 23.2s, all under 29.5s) for commentary and private listening. Free Edge TTS voices.&lt;/p&gt;</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-23-joel-califa-design-portfolio.mp3" length="17230201" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-23-joel-califa-design-portfolio</guid>
+      <pubDate>Wed, 23 Dec 2026 09:18:55 -0500</pubDate>
+      <itunes:duration>11:58</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Verification Loops: Why Anthropic Wants Agents Checking Their Own Work, and the Monday-Morning Checks for Your Bot Fleet</title>
       <description>- Bottom line: verification loops work when the check leans on hard outside signals (tests, screenshots, source numbers, transcripts) and a separate checker holds the answer key; they fail when the same model grades its own work, rubber-stamps a generous AI score, or loops forever burning tokens.
