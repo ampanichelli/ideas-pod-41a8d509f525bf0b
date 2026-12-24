@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 22:19:46 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 22:19:47 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>Deeply Understand Strategy: Unique Value, Fake Strategies, and Three Tests</title>
+      <description>&lt;ul&gt;&lt;li&gt;Alex Smith defines strategy as creating unique value: something people want that they cannot get anywhere else.&lt;/li&gt;&lt;li&gt;Three fake strategies: goals as strategy, being better than competitors, and a to-do list of fixes; contrarian check, distribution and capital still matter, but difference is what rivals cannot copy overnight.&lt;/li&gt;&lt;li&gt;For Anthony: write your unique value in one sentence, then test it with the opposites game, keep asking how, and strip out words like best and innovative.&lt;/li&gt;&lt;/ul&gt;</description>
+      <itunes:summary>Alex Smith defines strategy as creating unique value: something people want that they cannot get anywhere else.  Three fake strategies: goals as strategy, being better than competitors, and a to-do list of fixes; contrarian check, distribution and capital still matter, but difference is what rivals cannot copy overnight.  For Anthony: write your unique value in one sentence, then test it with the opposites game, keep asking how, and strip out words like best and innovative.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-23-deeply-understand-strategy-alex-smith.mp3" length="7867497" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-23-deeply-understand-strategy-alex-smith</guid>
+      <pubDate>Wed, 23 Dec 2026 22:19:47 -0500</pubDate>
+      <itunes:duration>5:28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Owning Private Land Inside Starbase Louisiana: Seth Chapman on Pecan Island</title>
       <description>&lt;ul&gt;&lt;li&gt;This is Louisiana, not Texas: Seth Chapman's family land sits inside the Starbase Louisiana footprint at Pecan Island, Vermilion Parish, where SpaceX leases about 119,000 acres from the parish Industrial Development Board.&lt;/li&gt;&lt;li&gt;The real mechanism: ownership and access differ, since launch exclusion zones of three to five miles at up to 30 launches a day can lock families out even if the land is never sold.&lt;/li&gt;&lt;li&gt;For Anthony: when a giant project lands near property, ask who holds the title, who controls access, and who can walk away cheap.&lt;/li&gt;&lt;/ul&gt;</description>
