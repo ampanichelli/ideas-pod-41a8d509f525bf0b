@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 22:12:53 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 22:15:15 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>Palantir Workshop Design Principles: Put the Fire Where the Eye Lands</title>
+      <description>&lt;ul&gt;&lt;li&gt;Palantir's Workshop design principles in practice: start from the user's intent, use color and labels as door handles, avoid intent explosions, and redesign a cluttered route monitor into a triage flow with one list and one selection.&lt;/li&gt;&lt;li&gt;Contrarian check: much of it is classic UX design, reusable object views only pay off inside the ontology, and a focused screen can hide what an auditor or power user needs.&lt;/li&gt;&lt;li&gt;What Anthony can steal: write the user's job in one sentence, give the most urgent thing the most space, keep one primary button, and reuse one detail card everywhere.&lt;/li&gt;&lt;/ul&gt;</description>
+      <itunes:summary>Palantir's Workshop design principles in practice: start from the user's intent, use color and labels as door handles, avoid intent explosions, and redesign a cluttered route monitor into a triage flow with one list and one selection.  Contrarian check: much of it is classic UX design, reusable object views only pay off inside the ontology, and a focused screen can hide what an auditor or power user needs.  What Anthony can steal: write the user's job in one sentence, give the most urgent thing the most space, keep one primary button, and reuse one detail card everywhere.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-23-palantir-workshop-design-principles.mp3" length="8299458" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-23-palantir-workshop-design-principles</guid>
+      <pubDate>Wed, 23 Dec 2026 22:15:15 -0500</pubDate>
+      <itunes:duration>5:46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Smithereens: How NYC's Coolest Seafood Restaurant Is Breaking All the Rules</title>
       <description>&lt;ul&gt;&lt;li&gt;Smithereens on East 9th Street turns luxury seafood like abalone into something accessible by confiting it, saving the oil, and stretching its flavor across shiitakes on a koji and sherry tare.&lt;/li&gt;&lt;li&gt;The contrarian check: some of the rule breaking is chef theater, but the buckwheat pancake with smoked bluefish and the molasses thread tie the wild ideas back to New England.&lt;/li&gt;&lt;li&gt;For Anthony's garage food lab: stretch a pricey ingredient through its saved fat, and use smoke, fat, and acid to rescue underdog fish. Two fair-use clips from Eater's Mise En Place.&lt;/li&gt;&lt;/ul&gt;</description>
