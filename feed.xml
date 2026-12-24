@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 22:15:15 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 22:17:36 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>Holy Dog: How to Make the Best Hot Dogs in the Universe, and Chino's Real Craft</title>
+      <description>&lt;ul&gt;&lt;li&gt;Chino's Chino dog at Holy Dog in Middletown is built on balance: a Sabrett frank glazed with cheap balsamic, griddled cheese as a wrapper, chorizo and peppers, and three sauces doing fresh, herby, and smoky jobs.&lt;/li&gt;&lt;li&gt;The contrarian check: the best in the universe claim is theater, and you do not need a special hot dog, you need balanced toppings and the right assembly order.&lt;/li&gt;&lt;li&gt;For Anthony: lay cheese on the hot griddle first, roll the dog up in it, and brush on a little balsamic. Two fair-use clips from Rob Martinez's video, including Chino on giving yourself credit.&lt;/li&gt;&lt;/ul&gt;</description>
+      <itunes:summary>Chino's Chino dog at Holy Dog in Middletown is built on balance: a Sabrett frank glazed with cheap balsamic, griddled cheese as a wrapper, chorizo and peppers, and three sauces doing fresh, herby, and smoky jobs.  The contrarian check: the best in the universe claim is theater, and you do not need a special hot dog, you need balanced toppings and the right assembly order.  For Anthony: lay cheese on the hot griddle first, roll the dog up in it, and brush on a little balsamic. Two fair-use clips from Rob Martinez's video, including Chino on giving yourself credit.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-23-holy-dog-best-hot-dogs-universe.mp3" length="8049936" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-23-holy-dog-best-hot-dogs-universe</guid>
+      <pubDate>Wed, 23 Dec 2026 22:17:35 -0500</pubDate>
+      <itunes:duration>5:35</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Palantir Workshop Design Principles: Put the Fire Where the Eye Lands</title>
       <description>&lt;ul&gt;&lt;li&gt;Palantir's Workshop design principles in practice: start from the user's intent, use color and labels as door handles, avoid intent explosions, and redesign a cluttered route monitor into a triage flow with one list and one selection.&lt;/li&gt;&lt;li&gt;Contrarian check: much of it is classic UX design, reusable object views only pay off inside the ontology, and a focused screen can hide what an auditor or power user needs.&lt;/li&gt;&lt;li&gt;What Anthony can steal: write the user's job in one sentence, give the most urgent thing the most space, keep one primary button, and reuse one detail card everywhere.&lt;/li&gt;&lt;/ul&gt;</description>
