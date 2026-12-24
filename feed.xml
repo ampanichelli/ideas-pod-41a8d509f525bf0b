@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 22:08:19 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 22:10:33 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>Aashman Goghari on Palantir Design: Draw It Before They Agree</title>
+      <description>&lt;ul&gt;&lt;li&gt;Palantir design lead Aashman Goghari on decomposition: break vague problems into nouns and verbs, rank them, write them as sentences, and draw the idea live so fake agreement in the room becomes visible.&lt;/li&gt;&lt;li&gt;Contrarian check: his world is about a hundred expert users in the tool nine to five, and decomposition can turn into endless whiteboarding if nothing gets sketched and shipped.&lt;/li&gt;&lt;li&gt;What Anthony can steal: write nouns and verbs as sentences before designing, sketch while people talk, and decide whether each list behaves like a notification or a case.&lt;/li&gt;&lt;/ul&gt;</description>
+      <itunes:summary>Palantir design lead Aashman Goghari on decomposition: break vague problems into nouns and verbs, rank them, write them as sentences, and draw the idea live so fake agreement in the room becomes visible.  Contrarian check: his world is about a hundred expert users in the tool nine to five, and decomposition can turn into endless whiteboarding if nothing gets sketched and shipped.  What Anthony can steal: write nouns and verbs as sentences before designing, sketch while people talk, and decide whether each list behaves like a notification or a case.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-23-palantir-aashman-goghari-design-decomposition.mp3" length="8253692" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-23-palantir-aashman-goghari-design-decomposition</guid>
+      <pubDate>Wed, 23 Dec 2026 22:10:33 -0500</pubDate>
+      <itunes:duration>5:44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Palantir Workshop Map Workflows: A Map You Can Write Back To</title>
       <description>&lt;ul&gt;&lt;li&gt;The real mechanism behind Palantir's subway map demo: dirty data cleaned, objects and links in the ontology, a map click stored as a variable that prefills the form, and actions that write new rows back with who and when.&lt;/li&gt;&lt;li&gt;Contrarian check: the under an hour demo hides real modeling work, and first Foundry contracts commonly run from about a quarter million to two million dollars a year before implementation costs.&lt;/li&gt;&lt;li&gt;What Anthony can steal without Foundry: name the nouns and verbs first, put the action where the eye already is, and log who and when automatically.&lt;/li&gt;&lt;/ul&gt;</description>
