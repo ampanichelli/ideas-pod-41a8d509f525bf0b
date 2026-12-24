@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 06:17:55 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 06:37:52 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,23 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>Meatball Blends: Why Beef, Pork, and Veal Split the Sunday Gravy</title>
+      <description>Why some meatballs are pork and beef, some are all beef, and some are the classic pork, beef, and veal mix, fought out at Zeno's bar.
+- Beef brings flavor and structure, pork shoulder brings soft, low-melting fat that stays juicy in sauce, and veal brings collagen that turns to gelatin for that spoon-tender texture.
+- Food-lab playbook for Anthony: 50/50 chuck and pork shoulder for everyday, equal parts beef, pork, and veal for Sunday gravy, 70/30 chuck and pork plus bloomed gelatin for veal texture without veal, and 80/20 chuck with a heavy milk and bread panade when going all beef.
+- Includes two real fair-use clips of J. Kenji Lopez-Alt on pork fat versus beef fat and the classic meatloaf mix.</description>
+      <itunes:summary>Why some meatballs are pork and beef, some are all beef, and some are the classic pork, beef, and veal mix, fought out at Zeno's bar.
+- Beef brings flavor and structure, pork shoulder brings soft, low-melting fat that stays juicy in sauce, and veal brings collagen that turns to gelatin for that spoon-tender texture.
+- Food-lab playbook for Anthony: 50/50 chuck and pork shoulder for everyday, equal parts beef, pork, and veal for Sunday gravy, 70/30 chuck and pork plus bloomed gelatin for veal texture without veal, and 80/20 chuck with a heavy milk and bread panade when going all beef.
+- Includes two real fair-use clips of J. Kenji Lopez-Alt on pork fat versus beef fat and the classic meatloaf mix.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-24-meatball-blends-beef-pork-veal.mp3" length="10085607" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-24-meatball-blends-beef-pork-veal</guid>
+      <pubDate>Thu, 24 Dec 2026 06:37:52 -0500</pubDate>
+      <itunes:duration>7:00</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Napoleon Was a Psycho Genius: The Speed Behind Shane Gillis and Matt McCusker's Jokes</title>
       <description>&lt;ul&gt;&lt;li&gt;Behind the MSSP comedy, Napoleon's edge was tempo: self-contained corps that marched divided and fought united, plus promotion by talent.&lt;/li&gt;&lt;li&gt;Contrarian check: the short Napoleon was British cartoon propaganda, but the psycho label fits the Jaffa massacre and the catastrophic 1812 Russia campaign that exposed his range limit.&lt;/li&gt;&lt;li&gt;For Anthony: decide and move faster than rivals, let small units act on their own, and know where your method stops working.&lt;/li&gt;&lt;/ul&gt;</description>
