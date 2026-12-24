@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 06:37:52 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 07:08:52 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,23 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>Long Island Winter Seafood: Peconic Bay Scallops, Cold-Water Oysters, and Who's Still Open</title>
+      <description>Long Island seafood from November through March, argued out at Zeno's bar: the calendar, the cold-water science, and the spots that stay open in winter.
+- Peconic Bay scallops have been scarce since the 2019 die-off tied to a Marosporida parasite, so ask where a "bay scallop" came from; from December through March the winter oyster takes over, plumper and sweeter as it stores glycogen in cold water, though last winter's freeze cost growers about a third of their crop.
+- Winter-open picks verified for this season include Braun Seafood, Southold Fish Market, Little Creek Oyster Farm and Market, the Frisky Oyster, The Seafood Shop in Wainscott, Harvest on Fort Pond, Peter's Clam Bar, Jordan Lobster Farms, Bigelow's, and Catch Oyster Bar; Gosman's Dock, Claudio's, and Inlet Seafood are closed for the season right now.
+- Includes three real fair-use clips: a Widow's Hole oyster farmer on January harvests, a Southampton bayman on bay scallops, and a bayman on the 2019 scallop bust.</description>
+      <itunes:summary>Long Island seafood from November through March, argued out at Zeno's bar: the calendar, the cold-water science, and the spots that stay open in winter.
+- Peconic Bay scallops have been scarce since the 2019 die-off tied to a Marosporida parasite, so ask where a "bay scallop" came from; from December through March the winter oyster takes over, plumper and sweeter as it stores glycogen in cold water, though last winter's freeze cost growers about a third of their crop.
+- Winter-open picks verified for this season include Braun Seafood, Southold Fish Market, Little Creek Oyster Farm and Market, the Frisky Oyster, The Seafood Shop in Wainscott, Harvest on Fort Pond, Peter's Clam Bar, Jordan Lobster Farms, Bigelow's, and Catch Oyster Bar; Gosman's Dock, Claudio's, and Inlet Seafood are closed for the season right now.
+- Includes three real fair-use clips: a Widow's Hole oyster farmer on January harvests, a Southampton bayman on bay scallops, and a bayman on the 2019 scallop bust.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-24-long-island-winter-seafood.mp3" length="14383272" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-24-long-island-winter-seafood</guid>
+      <pubDate>Thu, 24 Dec 2026 07:08:52 -0500</pubDate>
+      <itunes:duration>9:59</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Meatball Blends: Why Beef, Pork, and Veal Split the Sunday Gravy</title>
       <description>Why some meatballs are pork and beef, some are all beef, and some are the classic pork, beef, and veal mix, fought out at Zeno's bar.
