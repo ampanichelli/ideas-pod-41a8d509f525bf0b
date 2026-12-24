@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 22:20:23 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 22:23:16 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>Lucky Chix: Inside NYC's Tiny Korean Fried Chicken Joint Beneath the Subway Tracks</title>
+      <description>&lt;ul&gt;&lt;li&gt;Lucky Chix, Sung Park's 150 square foot window under the Myrtle Avenue tracks in Bushwick, wins on process: a 48 hour brine, thigh meat, rice flour coating, beef tallow, and a double fry.&lt;/li&gt;&lt;li&gt;The contrarian check: it is a Korean American hybrid of Southern sandwich and Korean frying technique, and that is exactly why it works.&lt;/li&gt;&lt;li&gt;For Anthony's garage food lab: brine thighs, swap in some rice flour, and double fry wings. Three fair-use clips of Sung Park from Eater's The Experts.&lt;/li&gt;&lt;/ul&gt;</description>
+      <itunes:summary>Lucky Chix, Sung Park's 150 square foot window under the Myrtle Avenue tracks in Bushwick, wins on process: a 48 hour brine, thigh meat, rice flour coating, beef tallow, and a double fry.  The contrarian check: it is a Korean American hybrid of Southern sandwich and Korean frying technique, and that is exactly why it works.  For Anthony's garage food lab: brine thighs, swap in some rice flour, and double fry wings. Three fair-use clips of Sung Park from Eater's The Experts.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-23-lucky-chix-korean-fried-chicken-bushwick.mp3" length="7755902" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-23-lucky-chix-korean-fried-chicken-bushwick</guid>
+      <pubDate>Wed, 23 Dec 2026 22:23:16 -0500</pubDate>
+      <itunes:duration>5:23</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Anthony Bourdain, The Oyster: The First Bite, and What He Went Back to Find</title>
       <description>&lt;ul&gt;&lt;li&gt;Bourdain's first oyster in Arcachon in 1965 mattered because it was a small act of rebellion that paid off, risk plus reward plus an audience, not just a magic bite.&lt;/li&gt;&lt;li&gt;The contrarian check: returning years later for the perfect childhood meal failed, because the missing ingredient was his father and the people, not the oysters.&lt;/li&gt;&lt;li&gt;For Anthony: order the thing that makes the table nervous, and go back to remembered places for the people. Two fair-use clips of Bourdain's own voice from the short film The Oyster.&lt;/li&gt;&lt;/ul&gt;</description>
