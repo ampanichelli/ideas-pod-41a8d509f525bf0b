@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 18:50:24 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 19:50:52 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>Southern Tier NY Greek-Style Steaks (Zeno's Bar Cut): Number 5, the Greek Tenderloin, and the Diner Belt</title>
+      <description>A full Zeno's-bar roundtable cut on both branches of Southern Tier Greek-style steak, rendered on Fish Audio Plus with real yelling, overlapping cut-ins, table slams, and 6 local fair-use clips. Key takeaways: (1) Two separate kitchens built the legend: Greek immigrant diners marinating ribeyes and London broil for 60 to 90 minutes over open charbroilers vs. Jim McCoy's Number 5 firehouse broiling an unmarinated tenderloin in lemon, butter, garlic salt, and oregano. (2) The lineage split in 2026: McCoy's Chophouse served its final meal April 14, 2026 and Jim McCoy passed away June 30, 2026 at 78, ending the firehouse room while Broome County's Greek diners keep flipping ribeyes. (3) Includes the exact home-cooking playbook for both cuts and a clean open-and-closed roll call across Broome County.</description>
+      <itunes:summary>A full Zeno's-bar roundtable cut on both branches of Southern Tier Greek-style steak, rendered on Fish Audio Plus with real yelling, overlapping cut-ins, table slams, and 6 local fair-use clips. Key takeaways: (1) Two separate kitchens built the legend: Greek immigrant diners marinating ribeyes and London broil for 60 to 90 minutes over open charbroilers vs. Jim McCoy's Number 5 firehouse broiling an unmarinated tenderloin in lemon, butter, garlic salt, and oregano. (2) The lineage split in 2026: McCoy's Chophouse served its final meal April 14, 2026 and Jim McCoy passed away June 30, 2026 at 78, ending the firehouse room while Broome County's Greek diners keep flipping ribeyes. (3) Includes the exact home-cooking playbook for both cuts and a clean open-and-closed roll call across Broome County.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-23-southern-tier-greek-steaks-zenos-cut.mp3" length="33138145" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-12-23-southern-tier-greek-steaks-zenos-cut</guid>
+      <pubDate>Wed, 23 Dec 2026 19:50:52 -0500</pubDate>
+      <itunes:duration>23:01</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Southern Tier NY Greek-Style Steaks (Definitive Edition): Number 5, the Greek Tenderloin, and the Diner Belt</title>
       <description>&lt;ul&gt;&lt;li&gt;Bottom line: Southern Tier Greek-style steak was two kitchens, not one. Greek immigrant diner families fed Endicott-Johnson and IBM shift workers marinated, charbroiled ribeyes and London broil finished with lemon and feta, while Jim McCoy's Number 5, the 1897 firehouse steakhouse on South Washington Street in Binghamton, built its name on the signature Greek Tenderloin, broiled in lemon, butter, garlic salt and oregano.&lt;/li&gt;&lt;li&gt;The steakhouse lineage: McCoy, an Endicott native who came up running Guido Iacovelli's commissary, bought Number 5 in 1978 for 40 thousand dollars, opened Lampy's Mediterranean Grill in Endicott in 2004, and merged both into McCoy's Chophouse in 2020. McCoy's served its last meal on April 14, 2026, and McCoy died June 30, 2026, so the steakhouse branch has no dining room left, but the recipe lives on at home.&lt;/li&gt;&lt;li&gt;The mechanism: diners marinate ribeye, strip or London broil in olive oil, lemon or vinegar, garlic and Greek oregano for 60 to 90 minutes, then charbroil on an open grate so drippings turn to smoke. Lean tenderloin skips the marinade and gets basted with lemon butter, garlic salt and oregano under a top broiler. The diner branch is bruised but alive: Park, Broadway, Chris', Red Oak, Blue Dolphin, Pete's Legacy and Zorba's.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Three-voice Zeno's-bar roundtable, definitive redo that adds the Number 5 steakhouse lineage, with 6 short fair-use clips (13.0s to 28.5s, all under 29.5s) from Number 5, McCoy's Chophouse, Broadway Diner, the Anastos family and Spiedie and Rib Pit. Free Edge TTS voices.&lt;/p&gt;</description>
