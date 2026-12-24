@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 08:13:08 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 08:20:56 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,23 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>Meatball Blends: Regional Italy, Family Sunday Pots, and the Science of Beef, Pork, and Veal</title>
+      <description>Why some families make meatballs with pork and beef, some all beef, and some pork, beef, and veal, traced from Italy's regions to Italian-American Sunday pots and the meat science.
+- Region and family decide a lot: Calabrian Carnival polpette were pork from the winter pig, Sicilian versions lean veal with raisins, Naples loads small fried polpette with soaked bread, and Milan's mondeghili use leftover boiled beef or veal; in America, the Sunday pot full of sausage and ribs, budget, village roots, and the 1980s fat scare all pushed families toward different blends.
+- Food-lab playbook for Anthony: 50/50 chuck and pork shoulder for everyday, equal parts beef, pork, and veal for Sunday gravy, 70/30 chuck and pork plus bloomed gelatin for veal texture without veal, and 80/20 chuck with a heavy milk and bread panade for all beef.
+- Includes real fair-use clips of Ralph's in South Philadelphia on neighborhood meatball blends, a history clip on bread-stretched Italian meatballs and cheap American beef, and two J. Kenji Lopez-Alt clips on pork fat and the classic meatloaf mix.</description>
+      <itunes:summary>Why some families make meatballs with pork and beef, some all beef, and some pork, beef, and veal, traced from Italy's regions to Italian-American Sunday pots and the meat science.
+- Region and family decide a lot: Calabrian Carnival polpette were pork from the winter pig, Sicilian versions lean veal with raisins, Naples loads small fried polpette with soaked bread, and Milan's mondeghili use leftover boiled beef or veal; in America, the Sunday pot full of sausage and ribs, budget, village roots, and the 1980s fat scare all pushed families toward different blends.
+- Food-lab playbook for Anthony: 50/50 chuck and pork shoulder for everyday, equal parts beef, pork, and veal for Sunday gravy, 70/30 chuck and pork plus bloomed gelatin for veal texture without veal, and 80/20 chuck with a heavy milk and bread panade for all beef.
+- Includes real fair-use clips of Ralph's in South Philadelphia on neighborhood meatball blends, a history clip on bread-stretched Italian meatballs and cheap American beef, and two J. Kenji Lopez-Alt clips on pork fat and the classic meatloaf mix.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-24-meatball-blends-regional-family-science.mp3" length="17265936" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-24-meatball-blends-regional-family-science</guid>
+      <pubDate>Thu, 24 Dec 2026 08:20:56 -0500</pubDate>
+      <itunes:duration>11:59</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>History of the Pretzel: From a Monk's Legend to the PA Dutch Pretzel Belt and Philly's Figure Eight</title>
       <description>The pretzel's path from medieval Europe to Pennsylvania's Pretzel Belt and Philadelphia's figure-eight soft pretzel, argued out at Zeno's bar.
@@ -46,23 +63,6 @@
       <guid isPermaLink="false">ideas-into-podcast-2026-12-24-long-island-winter-seafood</guid>
       <pubDate>Thu, 24 Dec 2026 07:08:52 -0500</pubDate>
       <itunes:duration>9:59</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Meatball Blends: Why Beef, Pork, and Veal Split the Sunday Gravy</title>
-      <description>Why some meatballs are pork and beef, some are all beef, and some are the classic pork, beef, and veal mix, fought out at Zeno's bar.
-- Beef brings flavor and structure, pork shoulder brings soft, low-melting fat that stays juicy in sauce, and veal brings collagen that turns to gelatin for that spoon-tender texture.
-- Food-lab playbook for Anthony: 50/50 chuck and pork shoulder for everyday, equal parts beef, pork, and veal for Sunday gravy, 70/30 chuck and pork plus bloomed gelatin for veal texture without veal, and 80/20 chuck with a heavy milk and bread panade when going all beef.
-- Includes two real fair-use clips of J. Kenji Lopez-Alt on pork fat versus beef fat and the classic meatloaf mix.</description>
-      <itunes:summary>Why some meatballs are pork and beef, some are all beef, and some are the classic pork, beef, and veal mix, fought out at Zeno's bar.
-- Beef brings flavor and structure, pork shoulder brings soft, low-melting fat that stays juicy in sauce, and veal brings collagen that turns to gelatin for that spoon-tender texture.
-- Food-lab playbook for Anthony: 50/50 chuck and pork shoulder for everyday, equal parts beef, pork, and veal for Sunday gravy, 70/30 chuck and pork plus bloomed gelatin for veal texture without veal, and 80/20 chuck with a heavy milk and bread panade when going all beef.
-- Includes two real fair-use clips of J. Kenji Lopez-Alt on pork fat versus beef fat and the classic meatloaf mix.</itunes:summary>
-      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-24-meatball-blends-beef-pork-veal.mp3" length="10085607" type="audio/mpeg"/>
-      <guid isPermaLink="false">ideas-into-podcast-2026-12-24-meatball-blends-beef-pork-veal</guid>
-      <pubDate>Thu, 24 Dec 2026 06:37:52 -0500</pubDate>
-      <itunes:duration>7:00</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
