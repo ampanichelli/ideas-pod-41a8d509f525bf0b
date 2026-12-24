@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 07:08:52 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 08:13:08 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,23 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>History of the Pretzel: From a Monk's Legend to the PA Dutch Pretzel Belt and Philly's Figure Eight</title>
+      <description>The pretzel's path from medieval Europe to Pennsylvania's Pretzel Belt and Philadelphia's figure-eight soft pretzel, argued out at Zeno's bar.
+- The 610 AD monk story has no documentation; the earliest solid traces are medieval German, including a bakers' guild emblem from 1111 and the Hortus Deliciarum around 1185. Julius Sturgis opened America's first commercial pretzel bakery in Lititz in 1861, and the hard pretzel's shelf life helped Pennsylvania grow into the source of about 80 percent of US pretzels.
+- Philly's oblong figure-eight took shape at the Nacchio family's Federal Pretzel Baking Company (founded 1922), where pretzels baked side by side in rows and came out as tear-apart sheets. Center City Pretzel Co. on Washington Avenue reopened in 2024 after its 2022 fire and is open mornings as of this week.
+- Includes three real fair-use clips: Erika Tonelli Bonnett of Center City Pretzel Co. on the Philly figure-eight, a Julius Sturgis bakery guide on the tramp recipe legend, and a PBS Food history narrator on Federal Pretzel and the figure-eight shape.</description>
+      <itunes:summary>The pretzel's path from medieval Europe to Pennsylvania's Pretzel Belt and Philadelphia's figure-eight soft pretzel, argued out at Zeno's bar.
+- The 610 AD monk story has no documentation; the earliest solid traces are medieval German, including a bakers' guild emblem from 1111 and the Hortus Deliciarum around 1185. Julius Sturgis opened America's first commercial pretzel bakery in Lititz in 1861, and the hard pretzel's shelf life helped Pennsylvania grow into the source of about 80 percent of US pretzels.
+- Philly's oblong figure-eight took shape at the Nacchio family's Federal Pretzel Baking Company (founded 1922), where pretzels baked side by side in rows and came out as tear-apart sheets. Center City Pretzel Co. on Washington Avenue reopened in 2024 after its 2022 fire and is open mornings as of this week.
+- Includes three real fair-use clips: Erika Tonelli Bonnett of Center City Pretzel Co. on the Philly figure-eight, a Julius Sturgis bakery guide on the tramp recipe legend, and a PBS Food history narrator on Federal Pretzel and the figure-eight shape.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-24-pa-philly-pretzel-history.mp3" length="16073499" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-24-pa-philly-pretzel-history</guid>
+      <pubDate>Thu, 24 Dec 2026 08:13:08 -0500</pubDate>
+      <itunes:duration>11:10</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Long Island Winter Seafood: Peconic Bay Scallops, Cold-Water Oysters, and Who's Still Open</title>
       <description>Long Island seafood from November through March, argued out at Zeno's bar: the calendar, the cold-water science, and the spots that stay open in winter.
