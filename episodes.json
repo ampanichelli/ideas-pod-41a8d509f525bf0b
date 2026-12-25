@@ -1,5 +1,14 @@
 [
   {
+    "title": "How the Tesla Bot Will Take Over in 2027: The Fremont Robot Line, the Hands, and the Hype",
+    "description": "<ul><li>The Tesla Space says Tesla swapped the Model S and Model X lines at Fremont for Optimus, with a target of 20,000 robots a week by the end of 2027; Musk's own timeline puts outside customer deliveries around late 2027, so 2027 is mostly Tesla building robots for Tesla.</li><li>Contrarian check: the hard part is the hands and durability, Optimus V3 has not been formally unveiled, and even Boston Dynamics' Atlas needed a human intervention about once every 20 minutes in its December Hyundai test and was not yet fast enough for a production line.</li><li>For Anthony: watch three clocks separately, how many robots get built, how well they work without help, and when outsiders can get one. Includes two real fair-use clips from The Tesla Space.</li></ul>",
+    "file": "2026-12-25-tesla-bot-takeover-2027.mp3",
+    "guid": "ideas-into-podcast-2026-12-25-tesla-bot-takeover-2027",
+    "bytes": 8468105,
+    "duration": 353,
+    "pubDate": "Fri, 25 Dec 2026 10:23:11 -0500"
+  },
+  {
     "title": "Anthropic Engineers on the Hardest Problems: When Anyone Can Build Software, and Who Checks It",
     "description": "<ul><li>Boris Cherny, creator and lead of Claude Code, argues most software problems go unsolved for economic reasons, and that software written by non-engineers will soon outnumber software written by engineers; Katelyn Lesse, who leads Claude platform engineering, counters that the world, humans, and organizations are messy, so adoption lags what models can already do.</li><li>Contrarian check: the bottleneck is moving from building to verifying. A December 24 survey found 49 percent of people using AI to write code at work take no formal step to check it, and Veracode's October testing found vulnerable code in about 38 percent of tasks without security guidance.</li><li>For Anthony: build one small tool nobody would make for you, make review automatic, and keep anything touching money, customer data, or outside accounts behind a human yes. Includes two real fair-use clips from the Lex Clips excerpt of Lex Fridman Podcast 507.</li></ul>",
     "file": "2026-12-25-anthropic-engineers-hardest-problems.mp3",
