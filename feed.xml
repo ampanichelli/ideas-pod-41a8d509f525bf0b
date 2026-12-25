@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 10:25:33 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 10:25:40 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,23 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>Larisa Savitskaya and Aeroflot Flight 811: Eight Minutes Down, Three Days in the Taiga, and a Soviet Cover-Up</title>
+      <description>Jason Calacanis bookmarked a sole-survivor plane crash story, but his screenshots show Vesna Vulovic while the quoted post is about Larisa Savitskaya and Aeroflot Flight 811.
+- On August 24, 1981, a Soviet Tu-16K bomber collided with the An-24 at about 5,220 meters. Twenty-year-old Larisa, flying home from her honeymoon, fell for about eight minutes inside a gliding piece of fuselage, remembered a movie, braced in a window seat, and was found on the third day as the only survivor of 37 deaths.
+- The Soviet press later said she survived a homemade glider crash, the KGB told her mother to forget it, and Aeroflot paid her 75 rubles. She told her story openly in 2001, and the 2022 film Odna (The One) was made with her help.
+- Includes two real fair-use clips from the Outlivers documentary on Larisa Savitskaya: the movie memory during the fall, and the KGB cover-up.</description>
+      <itunes:summary>Jason Calacanis bookmarked a sole-survivor plane crash story, but his screenshots show Vesna Vulovic while the quoted post is about Larisa Savitskaya and Aeroflot Flight 811.
+- On August 24, 1981, a Soviet Tu-16K bomber collided with the An-24 at about 5,220 meters. Twenty-year-old Larisa, flying home from her honeymoon, fell for about eight minutes inside a gliding piece of fuselage, remembered a movie, braced in a window seat, and was found on the third day as the only survivor of 37 deaths.
+- The Soviet press later said she survived a homemade glider crash, the KGB told her mother to forget it, and Aeroflot paid her 75 rubles. She told her story openly in 2001, and the 2022 film Odna (The One) was made with her help.
+- Includes two real fair-use clips from the Outlivers documentary on Larisa Savitskaya: the movie memory during the fall, and the KGB cover-up.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-25-larisa-savitskaya-aeroflot-811.mp3" length="8653679" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-25-larisa-savitskaya-aeroflot-811</guid>
+      <pubDate>Fri, 25 Dec 2026 10:25:40 -0500</pubDate>
+      <itunes:duration>6:01</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>How to Invest in Anduril? What Liquid's Anduril Listing Really Sells</title>
       <description>Cade Invests asked how to invest in Anduril, and Liquid announced Anduril is available for trading. The roundtable digs into what that listing actually is.
