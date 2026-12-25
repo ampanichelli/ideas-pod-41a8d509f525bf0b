@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 08:20:56 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 10:23:05 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>Anthropic Engineers on the Hardest Problems: When Anyone Can Build Software, and Who Checks It</title>
+      <description>&lt;ul&gt;&lt;li&gt;Boris Cherny, creator and lead of Claude Code, argues most software problems go unsolved for economic reasons, and that software written by non-engineers will soon outnumber software written by engineers; Katelyn Lesse, who leads Claude platform engineering, counters that the world, humans, and organizations are messy, so adoption lags what models can already do.&lt;/li&gt;&lt;li&gt;Contrarian check: the bottleneck is moving from building to verifying. A December 24 survey found 49 percent of people using AI to write code at work take no formal step to check it, and Veracode's October testing found vulnerable code in about 38 percent of tasks without security guidance.&lt;/li&gt;&lt;li&gt;For Anthony: build one small tool nobody would make for you, make review automatic, and keep anything touching money, customer data, or outside accounts behind a human yes. Includes two real fair-use clips from the Lex Clips excerpt of Lex Fridman Podcast 507.&lt;/li&gt;&lt;/ul&gt;</description>
+      <itunes:summary>Boris Cherny, creator and lead of Claude Code, argues most software problems go unsolved for economic reasons, and that software written by non-engineers will soon outnumber software written by engineers; Katelyn Lesse, who leads Claude platform engineering, counters that the world, humans, and organizations are messy, so adoption lags what models can already do.  Contrarian check: the bottleneck is moving from building to verifying. A December 24 survey found 49 percent of people using AI to write code at work take no formal step to check it, and Veracode's October testing found vulnerable code in about 38 percent of tasks without security guidance.  For Anthony: build one small tool nobody would make for you, make review automatic, and keep anything touching money, customer data, or outside accounts behind a human yes. Includes two real fair-use clips from the Lex Clips excerpt of Lex Fridman Podcast 507.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-25-anthropic-engineers-hardest-problems.mp3" length="8545845" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-25-anthropic-engineers-hardest-problems</guid>
+      <pubDate>Fri, 25 Dec 2026 10:23:05 -0500</pubDate>
+      <itunes:duration>5:56</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Meatball Blends: Regional Italy, Family Sunday Pots, and the Science of Beef, Pork, and Veal</title>
       <description>Why some families make meatballs with pork and beef, some all beef, and some pork, beef, and veal, traced from Italy's regions to Italian-American Sunday pots and the meat science.
