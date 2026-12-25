@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 10:25:40 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 10:25:44 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,23 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>Jon McNeill on Steve Jobs' Simplicity: The iPod Test, Tesla, and the Turn Signal Stalk</title>
+      <description>Former Tesla president Jon McNeill on The Knowledge Project explains how Steve Jobs' simplicity influenced Elon Musk and Tesla.
+- Jobs told Musk a perfect product sells itself, and Apple's iPod started from two requirements: hold 1,000 songs and find a song in four seconds or less. McNeill's five-step algorithm questions requirements, deletes steps, simplifies, speeds up, and automates last.
+- The contrarian check: simplicity fails when it deletes what customers rely on, as with the Model 3 turn signal stalk that Tesla later offered to sell back in China.
+- Includes two real fair-use clips of Jon McNeill from The Knowledge Project: the sushi dinner design philosophy, and Jobs asking whether an FM radio is a thousand songs or four seconds.</description>
+      <itunes:summary>Former Tesla president Jon McNeill on The Knowledge Project explains how Steve Jobs' simplicity influenced Elon Musk and Tesla.
+- Jobs told Musk a perfect product sells itself, and Apple's iPod started from two requirements: hold 1,000 songs and find a song in four seconds or less. McNeill's five-step algorithm questions requirements, deletes steps, simplifies, speeds up, and automates last.
+- The contrarian check: simplicity fails when it deletes what customers rely on, as with the Model 3 turn signal stalk that Tesla later offered to sell back in China.
+- Includes two real fair-use clips of Jon McNeill from The Knowledge Project: the sushi dinner design philosophy, and Jobs asking whether an FM radio is a thousand songs or four seconds.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-25-jon-mcneill-jobs-simplicity-tesla.mp3" length="7017368" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-25-jon-mcneill-jobs-simplicity-tesla</guid>
+      <pubDate>Fri, 25 Dec 2026 10:25:43 -0500</pubDate>
+      <itunes:duration>4:52</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Larisa Savitskaya and Aeroflot Flight 811: Eight Minutes Down, Three Days in the Taiga, and a Soviet Cover-Up</title>
       <description>Jason Calacanis bookmarked a sole-survivor plane crash story, but his screenshots show Vesna Vulovic while the quoted post is about Larisa Savitskaya and Aeroflot Flight 811.
