@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 10:23:11 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 10:25:33 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,23 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>How to Invest in Anduril? What Liquid's Anduril Listing Really Sells</title>
+      <description>Cade Invests asked how to invest in Anduril, and Liquid announced Anduril is available for trading. The roundtable digs into what that listing actually is.
+- Liquid's Anduril listing is a pre-IPO perpetual, a contract that tracks a reference valuation. It gives price exposure, not ownership, and it opened December 23 at an implied $137 billion, well above the $61 billion Series H in May, the roughly $90 billion October employee tender, and the $105 to $120 billion range reported for a possible early 2027 round.
+- The catches: leverage and liquidation, hourly funding, fees on the full position, an unlicensed venue, and murky US access. Real shares stay limited to accredited secondary buyers and employees until the IPO Palmer Luckey says is coming.
+- Includes two real fair-use clips of Palmer Luckey on Anduril becoming a publicly traded company, from Bloomberg Tech and CNBC.</description>
+      <itunes:summary>Cade Invests asked how to invest in Anduril, and Liquid announced Anduril is available for trading. The roundtable digs into what that listing actually is.
+- Liquid's Anduril listing is a pre-IPO perpetual, a contract that tracks a reference valuation. It gives price exposure, not ownership, and it opened December 23 at an implied $137 billion, well above the $61 billion Series H in May, the roughly $90 billion October employee tender, and the $105 to $120 billion range reported for a possible early 2027 round.
+- The catches: leverage and liquidation, hourly funding, fees on the full position, an unlicensed venue, and murky US access. Real shares stay limited to accredited secondary buyers and employees until the IPO Palmer Luckey says is coming.
+- Includes two real fair-use clips of Palmer Luckey on Anduril becoming a publicly traded company, from Bloomberg Tech and CNBC.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-25-anduril-liquid-pre-ipo-perp.mp3" length="8548980" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-25-anduril-liquid-pre-ipo-perp</guid>
+      <pubDate>Fri, 25 Dec 2026 10:25:33 -0500</pubDate>
+      <itunes:duration>5:56</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>How the Tesla Bot Will Take Over in 2027: The Fremont Robot Line, the Hands, and the Hype</title>
       <description>&lt;ul&gt;&lt;li&gt;The Tesla Space says Tesla swapped the Model S and Model X lines at Fremont for Optimus, with a target of 20,000 robots a week by the end of 2027; Musk's own timeline puts outside customer deliveries around late 2027, so 2027 is mostly Tesla building robots for Tesla.&lt;/li&gt;&lt;li&gt;Contrarian check: the hard part is the hands and durability, Optimus V3 has not been formally unveiled, and even Boston Dynamics' Atlas needed a human intervention about once every 20 minutes in its December Hyundai test and was not yet fast enough for a production line.&lt;/li&gt;&lt;li&gt;For Anthony: watch three clocks separately, how many robots get built, how well they work without help, and when outsiders can get one. Includes two real fair-use clips from The Tesla Space.&lt;/li&gt;&lt;/ul&gt;</description>
