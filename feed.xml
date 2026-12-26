@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 10:25:44 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 21:22:33 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,21 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>Lake Superior Is Cold: Upwelling, the Edmund Fitzgerald, and Why the Lake Never Gives Up Her Dead</title>
+      <description>- Lake Superior holds close to a tenth of the world's fresh surface water, and its deep water sits near 39 degrees, where fresh water is densest, all year. Wind-driven upwelling can swap a warm summer beach for low-40s water in hours. Yet its summers are warming faster than almost any lake on Earth, because shrinking winter ice lets it soak up spring sun sooner.
+- The lake never gives up her dead is physics, not magic. In cold deep water, bacteria barely work, so bodies never fill with gas and float, and body fat can turn to grave wax, as with Old Whitey on the Kamloops. But it is not absolute: nine Kamloops crew were found ashore in 1928.
+- Includes two real fair-use clips: a WDIO Duluth weather segment on Lake Superior upwelling, and mortician and author Caitlin Doughty explaining why bodies in Lake Superior stay down.</description>
+      <itunes:summary>- Lake Superior holds close to a tenth of the world's fresh surface water, and its deep water sits near 39 degrees, where fresh water is densest, all year. Wind-driven upwelling can swap a warm summer beach for low-40s water in hours. Yet its summers are warming faster than almost any lake on Earth, because shrinking winter ice lets it soak up spring sun sooner.
+- The lake never gives up her dead is physics, not magic. In cold deep water, bacteria barely work, so bodies never fill with gas and float, and body fat can turn to grave wax, as with Old Whitey on the Kamloops. But it is not absolute: nine Kamloops crew were found ashore in 1928.
+- Includes two real fair-use clips: a WDIO Duluth weather segment on Lake Superior upwelling, and mortician and author Caitlin Doughty explaining why bodies in Lake Superior stay down.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-25-lake-superior-cold.mp3" length="8532052" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-25-lake-superior-cold</guid>
+      <pubDate>Fri, 25 Dec 2026 21:22:33 -0500</pubDate>
+      <itunes:duration>5:55</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Jon McNeill on Steve Jobs' Simplicity: The iPod Test, Tesla, and the Turn Signal Stalk</title>
       <description>Former Tesla president Jon McNeill on The Knowledge Project explains how Steve Jobs' simplicity influenced Elon Musk and Tesla.
