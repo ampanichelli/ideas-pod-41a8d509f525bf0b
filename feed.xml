@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 21:22:33 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 21:57:13 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,21 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>The Unsolved Murder of Brooke Hanlon: A Saturday Afternoon in Chester, New Jersey, and Six Months of Silence</title>
+      <description>- On Saturday, June 6, 2026, 35-year-old psychotherapist and new mom Brooke Hanlon was found stabbed to death in her Chester Township home on Pottersville Road. Her husband called 911 at 4:29 p.m., and within minutes of officers arriving, dispatch audio called it a suspicious death. As of late December 2026 there are no arrests and no publicly named suspects or persons of interest.
+- The episode sticks to the public record: the redacted October autopsy, the November return to the house, the unconfirmed reported DNA claim, and why prosecutors can stay quiet for months, including possible grand jury secrecy. It does not accuse anyone.
+- Includes three real fair-use news clips: a Fox News report opening the case, Oxygen on the dispatch audio that deemed the death suspicious, and Oxygen on Brooke's funeral.</description>
+      <itunes:summary>- On Saturday, June 6, 2026, 35-year-old psychotherapist and new mom Brooke Hanlon was found stabbed to death in her Chester Township home on Pottersville Road. Her husband called 911 at 4:29 p.m., and within minutes of officers arriving, dispatch audio called it a suspicious death. As of late December 2026 there are no arrests and no publicly named suspects or persons of interest.
+- The episode sticks to the public record: the redacted October autopsy, the November return to the house, the unconfirmed reported DNA claim, and why prosecutors can stay quiet for months, including possible grand jury secrecy. It does not accuse anyone.
+- Includes three real fair-use news clips: a Fox News report opening the case, Oxygen on the dispatch audio that deemed the death suspicious, and Oxygen on Brooke's funeral.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-25-brooke-hanlon-crime-junkie.mp3" length="17234590" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-25-brooke-hanlon-crime-junkie</guid>
+      <pubDate>Fri, 25 Dec 2026 21:57:13 -0500</pubDate>
+      <itunes:duration>11:58</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Lake Superior Is Cold: Upwelling, the Edmund Fitzgerald, and Why the Lake Never Gives Up Her Dead</title>
       <description>- Lake Superior holds close to a tenth of the world's fresh surface water, and its deep water sits near 39 degrees, where fresh water is densest, all year. Wind-driven upwelling can swap a warm summer beach for low-40s water in hours. Yet its summers are warming faster than almost any lake on Earth, because shrinking winter ice lets it soak up spring sun sooner.
