@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 21:49:35 -0500</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 21:49:50 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,26 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>Company Swag as Brand Design: The Jackets People Hunt For, the 90 Percent Who Keep Merch, and the Saturday Test</title>
+      <description>&lt;ul&gt;
+&lt;li&gt;Merch only advertises while someone uses it. PPAI's 2026 survey of more than 3,400 Americans found nearly 90 percent keep branded merch at least occasionally, and what gets rejected is stuff that is useless, cheap, or a duplicate. Kept in a drawer is still not worn in public.&lt;/li&gt;
+&lt;li&gt;The brands people hunt for, like A24, Erewhon, Aime Leon Dore, and TBPN's racing jackets, make clothing a person would choose anyway, usually with the mark kept small. High-craft merch turns into founder vanity when it is built to impress other founders instead of to be worn.&lt;/li&gt;
+&lt;li&gt;For Straightwork or Hormel customer gifts: fewer, better pieces people already use, a small logo, and a handwritten note. The test is whether Anthony would wear it to dinner on a Saturday with no obligation.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Clips: Vox on A24's merch cult, and Bella Canvas on quality retail-ready apparel. Both are short fair-use excerpts for commentary.&lt;/p&gt;</description>
+      <itunes:summary>Merch only advertises while someone uses it. PPAI's 2026 survey of more than 3,400 Americans found nearly 90 percent keep branded merch at least occasionally, and what gets rejected is stuff that is useless, cheap, or a duplicate. Kept in a drawer is still not worn in public. 
+ The brands people hunt for, like A24, Erewhon, Aime Leon Dore, and TBPN's racing jackets, make clothing a person would choose anyway, usually with the mark kept small. High-craft merch turns into founder vanity when it is built to impress other founders instead of to be worn. 
+ For Straightwork or Hormel customer gifts: fewer, better pieces people already use, a small logo, and a handwritten note. The test is whether Anthony would wear it to dinner on a Saturday with no obligation. 
+ 
+ Clips: Vox on A24's merch cult, and Bella Canvas on quality retail-ready apparel. Both are short fair-use excerpts for commentary.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-27-company-swag-brand-design.mp3" length="7941476" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-27-company-swag-brand-design</guid>
+      <pubDate>Sun, 27 Dec 2026 21:49:50 -0500</pubDate>
+      <itunes:duration>5:31</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Flashy Personal OS Demos: Why Neon Agent Cities Get Roasted as Junk, and What Boring Reliable Automation Looks Like</title>
       <description>- Quinn's X posts mocked a neon 3D trading city with eight agents and screenshots of personal OS maps and a 35 AI agent company, saying people get sold junk AI systems only because they look complicated and techy. Reliability multiplies across steps: at 95 percent per step, twenty steps land clean only about 36 percent of the time, which is why Anthropic tells builders to start with the simplest solution.
