@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 21:46:21 -0500</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 21:47:46 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,23 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>Designing Interfaces That Don't Look Like AI Slop: The Purple Gradient Default, the Swap Test, and When Boring Wins</title>
+      <description>&lt;ul&gt;
+&lt;li&gt;AI slop is rarely ugly. It is every choice left on the default. Models predict the most likely next thing, and Anthropic calls the result distributional convergence, which is why so many generated pages land on Inter, a purple gradient, and three rounded cards. Craft is deciding for somebody specific: know the default looks, pick one signature move, and run the swap test.&lt;/li&gt;
+&lt;li&gt;The contrarian check: boring can win. Jakob Nielsen's point is that people hate change and expect familiar patterns, so inside a tool used every week, consistent beats bespoke. Consistent is not the same as generic. Consistent means someone chose the same layout on purpose.&lt;/li&gt;
+&lt;li&gt;For Anthony: brief every page with who it is for, what decision it supports, and what it must never look like. Run the swap test on public Straightwork pages. Keep Hormel dashboards boring and consistent, and spend the craft on hierarchy. Includes two real clips from Kenny Gunderman's Why Every Website Looks Like This.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <itunes:summary>AI slop is rarely ugly. It is every choice left on the default. Models predict the most likely next thing, and Anthropic calls the result distributional convergence, which is why so many generated pages land on Inter, a purple gradient, and three rounded cards. Craft is deciding for somebody specific: know the default looks, pick one signature move, and run the swap test. 
+ The contrarian check: boring can win. Jakob Nielsen's point is that people hate change and expect familiar patterns, so inside a tool used every week, consistent beats bespoke. Consistent is not the same as generic. Consistent means someone chose the same layout on purpose. 
+ For Anthony: brief every page with who it is for, what decision it supports, and what it must never look like. Run the swap test on public Straightwork pages. Keep Hormel dashboards boring and consistent, and spend the craft on hierarchy. Includes two real clips from Kenny Gunderman's Why Every Website Looks Like This.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-27-ai-slop-design.mp3" length="8572176" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-27-ai-slop-design</guid>
+      <pubDate>Sun, 27 Dec 2026 21:47:46 -0500</pubDate>
+      <itunes:duration>5:57</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Pizza Omakase in a NYC Apartment: Eight Friends, Four Day Dough, and Whether It Beats a Four Dollar Slice</title>
       <description>&lt;ul&gt;
