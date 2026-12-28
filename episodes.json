@@ -1,5 +1,14 @@
 [
   {
+    "title": "Anchorage in January: Winter Oysters, Club Paris, and the Darwin's Theory Bar Pass",
+    "description": "- January is peak cold-water season for Kachemak Bay Pacific oysters, plus winter Tanner crab, golden king crab, and Southeast winter troll king salmon. Commercial fresh halibut and sablefish run late March into early December, so a January fillet was blast-frozen at sea. Ask.\n- The local legends beat the tourist-corridor defaults: Club Paris since 1957, White Spot Cafe since 1959, Lucky Wishbone since 1955 and a 2025 James Beard America's Classic, Moose's Tooth, Fire Island Rustic Bakeshop, and Alaska Sausage and Seafood since 1963. For drinks, Darwin's Theory is two blocks from the downtown Marriott, with the Crow's Nest and Gabe Fletcher's Anchorage Brewing Company for the view and the oak.\n- Includes three real fair-use clips: KTVA on Kachemak Bay oysters, Club Paris co-owner Stan Selman on the blue-cheese filet, and The Alaska Current inside Darwin's Theory.",
+    "file": "2026-12-27-anchorage-january-food-bar-scene.mp3",
+    "guid": "ideas-into-podcast-2026-12-27-anchorage-january-food-bar-scene",
+    "bytes": 13466061,
+    "duration": 561,
+    "pubDate": "Sun, 27 Dec 2026 21:48:35 -0500"
+  },
+  {
     "title": "Designing Interfaces That Don't Look Like AI Slop: The Purple Gradient Default, the Swap Test, and When Boring Wins",
     "description": "<ul>\n<li>AI slop is rarely ugly. It is every choice left on the default. Models predict the most likely next thing, and Anthropic calls the result distributional convergence, which is why so many generated pages land on Inter, a purple gradient, and three rounded cards. Craft is deciding for somebody specific: know the default looks, pick one signature move, and run the swap test.</li>\n<li>The contrarian check: boring can win. Jakob Nielsen's point is that people hate change and expect familiar patterns, so inside a tool used every week, consistent beats bespoke. Consistent is not the same as generic. Consistent means someone chose the same layout on purpose.</li>\n<li>For Anthony: brief every page with who it is for, what decision it supports, and what it must never look like. Run the swap test on public Straightwork pages. Keep Hormel dashboards boring and consistent, and spend the craft on hierarchy. Includes two real clips from Kenny Gunderman's Why Every Website Looks Like This.</li>\n</ul>",
     "file": "2026-12-27-ai-slop-design.mp3",

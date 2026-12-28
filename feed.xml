@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 21:47:46 -0500</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 21:48:35 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,21 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>Anchorage in January: Winter Oysters, Club Paris, and the Darwin's Theory Bar Pass</title>
+      <description>- January is peak cold-water season for Kachemak Bay Pacific oysters, plus winter Tanner crab, golden king crab, and Southeast winter troll king salmon. Commercial fresh halibut and sablefish run late March into early December, so a January fillet was blast-frozen at sea. Ask.
+- The local legends beat the tourist-corridor defaults: Club Paris since 1957, White Spot Cafe since 1959, Lucky Wishbone since 1955 and a 2025 James Beard America's Classic, Moose's Tooth, Fire Island Rustic Bakeshop, and Alaska Sausage and Seafood since 1963. For drinks, Darwin's Theory is two blocks from the downtown Marriott, with the Crow's Nest and Gabe Fletcher's Anchorage Brewing Company for the view and the oak.
+- Includes three real fair-use clips: KTVA on Kachemak Bay oysters, Club Paris co-owner Stan Selman on the blue-cheese filet, and The Alaska Current inside Darwin's Theory.</description>
+      <itunes:summary>- January is peak cold-water season for Kachemak Bay Pacific oysters, plus winter Tanner crab, golden king crab, and Southeast winter troll king salmon. Commercial fresh halibut and sablefish run late March into early December, so a January fillet was blast-frozen at sea. Ask.
+- The local legends beat the tourist-corridor defaults: Club Paris since 1957, White Spot Cafe since 1959, Lucky Wishbone since 1955 and a 2025 James Beard America's Classic, Moose's Tooth, Fire Island Rustic Bakeshop, and Alaska Sausage and Seafood since 1963. For drinks, Darwin's Theory is two blocks from the downtown Marriott, with the Crow's Nest and Gabe Fletcher's Anchorage Brewing Company for the view and the oak.
+- Includes three real fair-use clips: KTVA on Kachemak Bay oysters, Club Paris co-owner Stan Selman on the blue-cheese filet, and The Alaska Current inside Darwin's Theory.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-27-anchorage-january-food-bar-scene.mp3" length="13466061" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-27-anchorage-january-food-bar-scene</guid>
+      <pubDate>Sun, 27 Dec 2026 21:48:35 -0500</pubDate>
+      <itunes:duration>9:21</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Designing Interfaces That Don't Look Like AI Slop: The Purple Gradient Default, the Swap Test, and When Boring Wins</title>
       <description>&lt;ul&gt;
