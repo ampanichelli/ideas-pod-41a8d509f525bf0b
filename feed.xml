@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 21:57:13 -0500</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 21:42:11 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,26 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>Grok Voice Hardware: The DIY Sphere, the Echo Spot Named Maverick, and Why the Phone Still Wins</title>
+      <description>&lt;ul&gt;
+&lt;li&gt;Builders are putting Grok voice into desk hardware, like a 3D printed Sphere and an old Echo Spot renamed Maverick, because a device that is always there and hands free beats digging out a phone when your hands are busy. What breaks is the wake word misfiring, the wait stacked on top of the model, and small mics fighting a noisy room.&lt;/li&gt;
+&lt;li&gt;The contrarian check: Humane's AI Pin was dead by February 28, 2025, and the Rabbit R1 launched half finished. Both asked people to carry a second gadget that a phone plus AirPods already beat. A desk device is different only if it is not trying to replace the phone, and only if the software survives the shell.&lt;/li&gt;
+&lt;li&gt;For Anthony: do not buy a new AI gadget. Start with hardware you own or a phone on a stand, put it where your hands are busy, use a wake word nobody says by accident plus a real mute switch, and use push to talk in a loud room.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Includes two real fair-use clips from Snazzy Labs on why the Rabbit R1 and Humane AI Pin struggled against the phone already in your pocket.&lt;/p&gt;</description>
+      <itunes:summary>Builders are putting Grok voice into desk hardware, like a 3D printed Sphere and an old Echo Spot renamed Maverick, because a device that is always there and hands free beats digging out a phone when your hands are busy. What breaks is the wake word misfiring, the wait stacked on top of the model, and small mics fighting a noisy room. 
+ The contrarian check: Humane's AI Pin was dead by February 28, 2025, and the Rabbit R1 launched half finished. Both asked people to carry a second gadget that a phone plus AirPods already beat. A desk device is different only if it is not trying to replace the phone, and only if the software survives the shell. 
+ For Anthony: do not buy a new AI gadget. Start with hardware you own or a phone on a stand, put it where your hands are busy, use a wake word nobody says by accident plus a real mute switch, and use push to talk in a loud room. 
+ 
+ Includes two real fair-use clips from Snazzy Labs on why the Rabbit R1 and Humane AI Pin struggled against the phone already in your pocket.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-27-grok-voice-hardware.mp3" length="8380960" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-27-grok-voice-hardware</guid>
+      <pubDate>Sun, 27 Dec 2026 21:42:10 -0500</pubDate>
+      <itunes:duration>5:49</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>The Unsolved Murder of Brooke Hanlon: A Saturday Afternoon in Chester, New Jersey, and Six Months of Silence</title>
       <description>- On Saturday, June 6, 2026, 35-year-old psychotherapist and new mom Brooke Hanlon was found stabbed to death in her Chester Township home on Pottersville Road. Her husband called 911 at 4:29 p.m., and within minutes of officers arriving, dispatch audio called it a suspicious death. As of late December 2026 there are no arrests and no publicly named suspects or persons of interest.
