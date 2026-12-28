@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 21:49:02 -0500</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 21:49:35 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,21 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>Flashy Personal OS Demos: Why Neon Agent Cities Get Roasted as Junk, and What Boring Reliable Automation Looks Like</title>
+      <description>- Quinn's X posts mocked a neon 3D trading city with eight agents and screenshots of personal OS maps and a 35 AI agent company, saying people get sold junk AI systems only because they look complicated and techy. Reliability multiplies across steps: at 95 percent per step, twenty steps land clean only about 36 percent of the time, which is why Anthropic tells builders to start with the simplest solution.
+- The contrarian case: wild demos are early R&amp;D prototypes, and Karpathy calls today's agents impressive but early. Real payoff from multi-bot setups comes when each bot owns one boring, checkable job, and the build-in-public move is showing receipts, like time saved and clean runs, instead of dashboard theater.
+- Includes two real fair-use clips: Andrej Karpathy on the Dwarkesh podcast saying it is the decade of agents, and Barry Zhang of Anthropic on keeping agents as simple as possible.</description>
+      <itunes:summary>- Quinn's X posts mocked a neon 3D trading city with eight agents and screenshots of personal OS maps and a 35 AI agent company, saying people get sold junk AI systems only because they look complicated and techy. Reliability multiplies across steps: at 95 percent per step, twenty steps land clean only about 36 percent of the time, which is why Anthropic tells builders to start with the simplest solution.
+- The contrarian case: wild demos are early R&amp;D prototypes, and Karpathy calls today's agents impressive but early. Real payoff from multi-bot setups comes when each bot owns one boring, checkable job, and the build-in-public move is showing receipts, like time saved and clean runs, instead of dashboard theater.
+- Includes two real fair-use clips: Andrej Karpathy on the Dwarkesh podcast saying it is the decade of agents, and Barry Zhang of Anthropic on keeping agents as simple as possible.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-27-personal-os-junk.mp3" length="8291308" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-27-personal-os-junk</guid>
+      <pubDate>Sun, 27 Dec 2026 21:49:35 -0500</pubDate>
+      <itunes:duration>5:45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>The Patchwork Around Forks: How Northampton County's Townships and Boroughs Got Carved Up</title>
       <description>Forks Township was founded in 1754 at the Forks of the Delaware, and the towns around it split off over taxes, mills, furnaces, and local pride. Northampton County now holds 38 municipalities, inside a Pennsylvania map of 2,560.
