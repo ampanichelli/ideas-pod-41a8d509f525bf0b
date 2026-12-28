@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 21:49:50 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 00:40:05 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,126 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>Nick Fuentes Redo, Part 8: Persuasion, Framing, and What Actually Holds Up (Series Finale)</title>
+      <description>- The series finale: how Fuentes persuades, from "change the conversation" and Dale Carnegie to the clip economy where most people meet him in ninety-second cuts.
+- Neil Postman's warning applied to livestreams and clips, plus the big-picture audit of which mental models hold up across all eight parts and the three blind spots that keep recurring.
+- Closes with the series-wide Steal This, Skip This for Anthony.</description>
+      <itunes:summary>- The series finale: how Fuentes persuades, from "change the conversation" and Dale Carnegie to the clip economy where most people meet him in ninety-second cuts.
+- Neil Postman's warning applied to livestreams and clips, plus the big-picture audit of which mental models hold up across all eight parts and the three blind spots that keep recurring.
+- Closes with the series-wide Steal This, Skip This for Anthony.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-27-2026-12-27-fuentes-redo-p8.mp3" length="17099798" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-27-2026-12-27-fuentes-redo-p8</guid>
+      <pubDate>Sun, 27 Dec 2026 07:00:00 -0500</pubDate>
+      <itunes:duration>11:52</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Nick Fuentes Redo, Part 7: Catholic Traditionalism, World War II Revisionism, and Historical Sources</title>
+      <description>- Unpacks the strangest drawer in Nick Fuentes' worldview: rad-trad Catholic theology, Vatican II, and how his moral framework sits underneath his politics.
+- Separates legitimate historical questions about World War II diplomacy from revisionism that flips aggressor and victim, testing his sources against primary archives.
+- Steal this, skip this for Anthony: always check which history book a commentator is actually summarizing, and keep the line between asking whether a war was avoidable and excusing who started it.</description>
+      <itunes:summary>- Unpacks the strangest drawer in Nick Fuentes' worldview: rad-trad Catholic theology, Vatican II, and how his moral framework sits underneath his politics.
+- Separates legitimate historical questions about World War II diplomacy from revisionism that flips aggressor and victim, testing his sources against primary archives.
+- Steal this, skip this for Anthony: always check which history book a commentator is actually summarizing, and keep the line between asking whether a war was avoidable and excusing who started it.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-27-2026-12-27-fuentes-redo-p7.mp3" length="17279729" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-27-2026-12-27-fuentes-redo-p7</guid>
+      <pubDate>Sun, 27 Dec 2026 07:00:00 -0500</pubDate>
+      <itunes:duration>12:00</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Nick Fuentes Redo, Part 6: Spengler, McLuhan, Kaczynski, Evola, and the Machines</title>
+      <description>- Nick treats technology as the driver: tech changes the economy, the economy changes society, and politics shows up last. The table tests that against Spengler, McLuhan, Kaczynski, and Evola.
+- The plot twist is Evola. Nick started with Ride the Tiger, endure the decline, and later argued the West will be saved through politics and technology, which is closer to Burnham than to Kaczynski.
+- Steal this, skip this for Anthony: ask what the medium rewards, follow the AI money, and watch young hires. Skip treating decline as a calendar, and keep the diagnosis without romanticizing the Unabomber.</description>
+      <itunes:summary>- Nick treats technology as the driver: tech changes the economy, the economy changes society, and politics shows up last. The table tests that against Spengler, McLuhan, Kaczynski, and Evola.
+- The plot twist is Evola. Nick started with Ride the Tiger, endure the decline, and later argued the West will be saved through politics and technology, which is closer to Burnham than to Kaczynski.
+- Steal this, skip this for Anthony: ask what the medium rewards, follow the AI money, and watch young hires. Skip treating decline as a calendar, and keep the diagnosis without romanticizing the Unabomber.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-27-2026-12-27-fuentes-redo-p6.mp3" length="20114119" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-27-2026-12-27-fuentes-redo-p6</guid>
+      <pubDate>Sun, 27 Dec 2026 07:00:00 -0500</pubDate>
+      <itunes:duration>13:58</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Nick Fuentes Redo, Part 5: Demographics, Immigration, and Managerial Elites</title>
+      <description>- Tests Nick Fuentes' middle American radical and managerial-elite thesis against late-2026 numbers: net international migration went negative (-28,000) for the first time in 72 years and ICE logged 483,200 deportations in fiscal 2026.
+- Weighs Pat Buchanan, Sam Francis, and Robert Putnam's social-trust research against what immigration actually changes in wages, housing, and neighborhood texture.
+- Steal this, skip this for Anthony: separate real civic-trust erosion from fatalistic nothing-ever-changes claims now that the demographic math has already shifted.</description>
+      <itunes:summary>- Tests Nick Fuentes' middle American radical and managerial-elite thesis against late-2026 numbers: net international migration went negative (-28,000) for the first time in 72 years and ICE logged 483,200 deportations in fiscal 2026.
+- Weighs Pat Buchanan, Sam Francis, and Robert Putnam's social-trust research against what immigration actually changes in wages, housing, and neighborhood texture.
+- Steal this, skip this for Anthony: separate real civic-trust erosion from fatalistic nothing-ever-changes claims now that the demographic math has already shifted.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-27-2026-12-27-fuentes-redo-p5.mp3" length="21021927" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-27-2026-12-27-fuentes-redo-p5</guid>
+      <pubDate>Sun, 27 Dec 2026 07:00:00 -0500</pubDate>
+      <itunes:duration>14:36</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Nick Fuentes Redo, Part 4: Economics, Tariffs, Industrial Policy, and Monetary Skepticism</title>
+      <description>- Nick's economics arc runs from Friedman and Sowell to Ian Fletcher, Brooks Adams, Mahan, and Friedrich List: a nation's wealth is its power to produce, and it matters who makes the battleships.
+- Against classical trade and monetary economics, his best argument is that tariff chaos freezes investment, while "consumers don't pay" and the refunds claim don't hold; fiscal 2026 still netted about $173 billion in customs duties and the trade deficit is down only 1.3 percent year to date.
+- Steal this: ask what capabilities an industry builds, what the protected firm must deliver, and when protection ends. Skip tariffs alone; by November Nick himself was asking for subsidies plus tariffs.</description>
+      <itunes:summary>- Nick's economics arc runs from Friedman and Sowell to Ian Fletcher, Brooks Adams, Mahan, and Friedrich List: a nation's wealth is its power to produce, and it matters who makes the battleships.
+- Against classical trade and monetary economics, his best argument is that tariff chaos freezes investment, while "consumers don't pay" and the refunds claim don't hold; fiscal 2026 still netted about $173 billion in customs duties and the trade deficit is down only 1.3 percent year to date.
+- Steal this: ask what capabilities an industry builds, what the protected firm must deliver, and when protection ends. Skip tariffs alone; by November Nick himself was asking for subsidies plus tariffs.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-27-2026-12-27-fuentes-redo-p4.mp3" length="16990083" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-27-2026-12-27-fuentes-redo-p4</guid>
+      <pubDate>Sun, 27 Dec 2026 07:00:00 -0500</pubDate>
+      <itunes:duration>11:48</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Nick Fuentes Redo, Part 3: Israel Regional Hegemony, the Middle East, and Intelligence Leaks</title>
+      <description>- Nick's Israel regional hegemony thesis, from the night the Iran war began through his October rival great power monologue, argued against Mearsheimer and Walt: balance of power and offshore balancing hold up, while "the only reason" and "rival great power" stretch too far.
+- What changed by late December 2026: Eisenkot replaced Netanyahu, Washington moved to end about $4 billion a year in arms aid, and Israeli reporting on a cancelled Iran strike showed how much Israel still depends on America.
+- Steal this, skip this for Anthony: ask who gains when a rival falls, read the Israeli press, use the dependence test, and keep offshore balancing.</description>
+      <itunes:summary>- Nick's Israel regional hegemony thesis, from the night the Iran war began through his October rival great power monologue, argued against Mearsheimer and Walt: balance of power and offshore balancing hold up, while "the only reason" and "rival great power" stretch too far.
+- What changed by late December 2026: Eisenkot replaced Netanyahu, Washington moved to end about $4 billion a year in arms aid, and Israeli reporting on a cancelled Iran strike showed how much Israel still depends on America.
+- Steal this, skip this for Anthony: ask who gains when a rival falls, read the Israeli press, use the dependence test, and keep offshore balancing.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-27-2026-12-27-fuentes-redo-p3.mp3" length="17265310" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-27-2026-12-27-fuentes-redo-p3</guid>
+      <pubDate>Sun, 27 Dec 2026 07:00:00 -0500</pubDate>
+      <itunes:duration>11:59</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Nick Fuentes Redo, Part 2: Grand Strategy, Geography, and Military Monologues</title>
+      <description>- Nick's best war analysis is structural: geography, manpower, and what air power cannot do, the lens that held up on the 2026 Iran war and the Strait of Hormuz.
+- His November game theory monologue frames peace as built, not default, and the prisoner's dilemma explains why the Hormuz standoff keeps bleeding both sides.
+- Steal this: ask what force can't do, what a country can't afford, and what the map won't allow, then add factories, drones, and morale. Skip treating structure as a calendar.</description>
+      <itunes:summary>- Nick's best war analysis is structural: geography, manpower, and what air power cannot do, the lens that held up on the 2026 Iran war and the Strait of Hormuz.
+- His November game theory monologue frames peace as built, not default, and the prisoner's dilemma explains why the Hormuz standoff keeps bleeding both sides.
+- Steal this: ask what force can't do, what a country can't afford, and what the map won't allow, then add factories, drones, and morale. Skip treating structure as a calendar.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-27-2026-12-27-fuentes-redo-p2.mp3" length="17255279" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-27-2026-12-27-fuentes-redo-p2</guid>
+      <pubDate>Sun, 27 Dec 2026 07:00:00 -0500</pubDate>
+      <itunes:duration>11:59</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Nick Fuentes Redo, Part 1: How He Actually Reads the News</title>
+      <description>- Fuentes treats the big papers as reliable on raw facts and biased in the menu, and reads planted leaks for purpose, not as proof they are false.
+- Reading the Israeli press let him see Netanyahu's fall coming, and Netanyahu later reposted Fuentes's own clip as a warning.
+- Steal the checklist: facts, menu, sender, corroboration. Skip treating every story as staged or picking the villain first.</description>
+      <itunes:summary>- Fuentes treats the big papers as reliable on raw facts and biased in the menu, and reads planted leaks for purpose, not as proof they are false.
+- Reading the Israeli press let him see Netanyahu's fall coming, and Netanyahu later reposted Fuentes's own clip as a warning.
+- Steal the checklist: facts, menu, sender, corroboration. Skip treating every story as staged or picking the villain first.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-27-2026-12-27-fuentes-redo-p1.mp3" length="16457812" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-27-2026-12-27-fuentes-redo-p1</guid>
+      <pubDate>Sun, 27 Dec 2026 07:00:00 -0500</pubDate>
+      <itunes:duration>11:26</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Company Swag as Brand Design: The Jackets People Hunt For, the 90 Percent Who Keep Merch, and the Saturday Test</title>
       <description>&lt;ul&gt;
