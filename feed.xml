@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 00:40:05 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 07:05:46 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,21 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>Philadelphia Restaurants: Anthony's ASAP List, the New Names, and a Monday Game Plan</title>
+      <description>- Philly's edge is BYOB economics, cheaper neighborhood rooms, and loyalty, backed by Michelin's December 14 Bibs for Ama, Mawn, Dancerobot, and Chibanos.
+- The pizza fight runs Beddia versus Tacconelli's, Santucci's, and La Rosa, plus the 11 new additions and two Monday-open finds: Nomu Nomu Don and Anh Em.
+- Monday plan: Center City Pretzel before 11, pastrami or a gravy pie at midday, then Kalaya, Ama, or Beddia, and save Mawn, Royal Sushi, and Tacconelli's for later in the week.</description>
+      <itunes:summary>- Philly's edge is BYOB economics, cheaper neighborhood rooms, and loyalty, backed by Michelin's December 14 Bibs for Ama, Mawn, Dancerobot, and Chibanos.
+- The pizza fight runs Beddia versus Tacconelli's, Santucci's, and La Rosa, plus the 11 new additions and two Monday-open finds: Nomu Nomu Don and Anh Em.
+- Monday plan: Center City Pretzel before 11, pastrami or a gravy pie at midday, then Kalaya, Ama, or Beddia, and save Mawn, Royal Sushi, and Tacconelli's for later in the week.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-28-2026-12-28-philly-restaurants-asap-and-missing.mp3" length="20574919" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-28-2026-12-28-philly-restaurants-asap-and-missing</guid>
+      <pubDate>Mon, 28 Dec 2026 07:05:46 -0500</pubDate>
+      <itunes:duration>14:17</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Nick Fuentes Redo, Part 8: Persuasion, Framing, and What Actually Holds Up (Series Finale)</title>
       <description>- The series finale: how Fuentes persuades, from "change the conversation" and Dale Carnegie to the clip economy where most people meet him in ninety-second cuts.
