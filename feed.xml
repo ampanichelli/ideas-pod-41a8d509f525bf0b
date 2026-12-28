@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 07:05:46 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 10:30:55 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,21 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>Neighborhood Restaurants Are Being Starved: Sysco, Restaurant Depot, and the Independent Squeeze</title>
+      <description>- Harvey is right that independents are squeezed, and Restaurant Depot was the outside option that kept delivered prices honest. Sysco closed the 29 billion dollar deal on December 16 after a 1-1 FTC tie.
+- The distributor is not where most of the margin went: Sysco's operating margin is about 3.7 percent, while restaurant wages are up about 41 percent and total restaurant expenses about 36 percent since 2019.
+- Watch the receipts. If Restaurant Depot shelf prices or minimums drift toward delivery pricing, the leverage is gone. If they hold, labor, food, occupancy, and swipe fees are still the bigger squeeze.</description>
+      <itunes:summary>- Harvey is right that independents are squeezed, and Restaurant Depot was the outside option that kept delivered prices honest. Sysco closed the 29 billion dollar deal on December 16 after a 1-1 FTC tie.
+- The distributor is not where most of the margin went: Sysco's operating margin is about 3.7 percent, while restaurant wages are up about 41 percent and total restaurant expenses about 36 percent since 2019.
+- Watch the receipts. If Restaurant Depot shelf prices or minimums drift toward delivery pricing, the leverage is gone. If they hold, labor, food, occupancy, and swipe fees are still the bigger squeeze.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-28-2026-12-28-nyt-neighborhood-restaurants-starved.mp3" length="14560696" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-28-2026-12-28-nyt-neighborhood-restaurants-starved</guid>
+      <pubDate>Mon, 28 Dec 2026 10:30:55 -0500</pubDate>
+      <itunes:duration>10:07</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Philadelphia Restaurants: Anthony's ASAP List, the New Names, and a Monday Game Plan</title>
       <description>- Philly's edge is BYOB economics, cheaper neighborhood rooms, and loyalty, backed by Michelin's December 14 Bibs for Ama, Mawn, Dancerobot, and Chibanos.
