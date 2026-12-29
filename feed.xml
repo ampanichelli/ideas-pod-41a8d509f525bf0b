@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 23:46:32 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 23:49:25 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,21 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>Alaska Roundup, Part 4 of 5: The Money, the Mines, and the Dividend Fight</title>
+      <description>- Alaska is projecting a surplus of about $1.2 billion on Iran-war oil prices, but the big projects are mostly still waiting: Willow targets first oil in early 2029, Pikka has been producing since May 2026, and Alaska LNG still lacks the tax break, buyers, and financing for a final investment decision.
+- Donlin Gold, now 100% owned by NOVAGOLD, faces a court-ordered study of a 27% tailings dam spill and hearings where Bethel and Aniak testimony ran unanimously opposed, while Calista backs the jobs and royalties. A state dam permit decision is planned for May 2027.
+- A federal judge upheld most of the EPA veto of Pebble on December 1. The 2026 dividend was $1,200, and the new governor proposed $1,301 while urging the state to save the surplus.</description>
+      <itunes:summary>- Alaska is projecting a surplus of about $1.2 billion on Iran-war oil prices, but the big projects are mostly still waiting: Willow targets first oil in early 2029, Pikka has been producing since May 2026, and Alaska LNG still lacks the tax break, buyers, and financing for a final investment decision.
+- Donlin Gold, now 100% owned by NOVAGOLD, faces a court-ordered study of a 27% tailings dam spill and hearings where Bethel and Aniak testimony ran unanimously opposed, while Calista backs the jobs and royalties. A state dam permit decision is planned for May 2027.
+- A federal judge upheld most of the EPA veto of Pebble on December 1. The 2026 dividend was $1,200, and the new governor proposed $1,301 while urging the state to save the surplus.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-28-2026-12-28-alaska-p4-the-money.mp3" length="20230103" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-28-2026-12-28-alaska-p4-the-money</guid>
+      <pubDate>Mon, 28 Dec 2026 23:49:25 -0500</pubDate>
+      <itunes:duration>14:03</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Alaska Roundup, Part 5 of 5: Anchorage, the Blue Wave, and the Arctic Power Game</title>
       <description>- Alaska's November 2026 elections flipped the governor's office to Democrat Jonathan Kreiss-Tomkins and sent Mary Peltola past Dan Sullivan amid the same-name spoiler controversy, while voters kept ranked choice voting for the second repeal attempt in a row.
