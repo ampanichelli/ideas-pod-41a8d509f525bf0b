@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 21:41:32 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 21:41:43 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,21 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>Teach Your Bots How You Choose: Three Skills for More Independent Agents</title>
+      <description>- Lauren Tan proposes three core skills for independent bots: lasting decision principles, goals for the whole project and each part, and testing new ideas against evidence.
+- Written instructions alone do not guarantee good judgment. Give bots more freedom on work that is easy to undo, and keep final approval over sending, spending, and deleting.
+- Anthony can turn repeated corrections into a short set of shared principles, judge the whole team by time saved, and require bots to show proof that their work actually landed.</description>
+      <itunes:summary>- Lauren Tan proposes three core skills for independent bots: lasting decision principles, goals for the whole project and each part, and testing new ideas against evidence.
+- Written instructions alone do not guarantee good judgment. Give bots more freedom on work that is easy to undo, and keep final approval over sending, spending, and deleting.
+- Anthony can turn repeated corrections into a short set of shared principles, judge the whole team by time saved, and require bots to show proof that their work actually landed.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-28-2026-12-28-agent-elemental-skills.mp3" length="6913296" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-28-2026-12-28-agent-elemental-skills</guid>
+      <pubDate>Mon, 28 Dec 2026 21:41:43 -0500</pubDate>
+      <itunes:duration>4:48</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>China, Taiwan, and the Empty Magazine: Proxies, Munitions, and the Demand-Signal Trap</title>
       <description>- Mario Thayer is right on the diagnosis: CSIS's 2023 Taiwan war game ran the long-range anti-ship missile inventory dry in under a week in every run, and CSIS's November 2026 inventory update says stocks are enough for Iran but a great concern against China, with most missiles taking 2 to 4 years to replace.
