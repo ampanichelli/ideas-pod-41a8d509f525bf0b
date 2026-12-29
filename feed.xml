@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 21:50:21 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 21:58:38 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,21 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>Sachs on the Middle East: Is the American Empire Really Retreating?</title>
+      <description>- Sachs argues the Iran war exposed a retrenchment of American power: the regime in Tehran survived, Gulf bases were hit and emptied, and Gulf states are hedging with the Mecca pact and direct talks with Iran.
+- The pushback: the Mecca pact is an alliance, not a concert, Kuwait and Bahrain still distrust Iran, and the US naval blockade shows Washington still has coercive leverage.
+- The deeper mechanism: America's power to coerce survived, but its power to reassure the Gulf did not. Watch for a Saudi-Iran security agreement and who guarantees shipping through Hormuz.</description>
+      <itunes:summary>- Sachs argues the Iran war exposed a retrenchment of American power: the regime in Tehran survived, Gulf bases were hit and emptied, and Gulf states are hedging with the Mecca pact and direct talks with Iran.
+- The pushback: the Mecca pact is an alliance, not a concert, Kuwait and Bahrain still distrust Iran, and the US naval blockade shows Washington still has coercive leverage.
+- The deeper mechanism: America's power to coerce survived, but its power to reassure the Gulf did not. Watch for a Saudi-Iran security agreement and who guarantees shipping through Hormuz.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-28-sachs-middle-east.mp3" length="6767220" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-28-sachs-middle-east</guid>
+      <pubDate>Mon, 28 Dec 2026 21:58:38 -0500</pubDate>
+      <itunes:duration>4:42</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Stop Being Your AI's Conveyor Belt: Give Your Bots the Bigger Goal</title>
       <description>- Give AI the outcome you want, not just the next task. Describe the change you want to see, set a bold quality bar, and give the bot access to what it needs.
