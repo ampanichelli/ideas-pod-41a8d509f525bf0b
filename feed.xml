@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 21:50:00 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 21:50:21 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,21 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>Stop Being Your AI's Conveyor Belt: Give Your Bots the Bigger Goal</title>
+      <description>- Give AI the outcome you want, not just the next task. Describe the change you want to see, set a bold quality bar, and give the bot access to what it needs.
+- Bigger goals still need clear limits and an independent check. Prefer real-world evidence over asking the same AI to grade its own work.
+- Try this with one or two of your bots this week, and judge success by problems prevented and decisions improved, not by how many reports they produce.</description>
+      <itunes:summary>- Give AI the outcome you want, not just the next task. Describe the change you want to see, set a bold quality bar, and give the bot access to what it needs.
+- Bigger goals still need clear limits and an independent check. Prefer real-world evidence over asking the same AI to grade its own work.
+- Try this with one or two of your bots this week, and judge success by problems prevented and decisions improved, not by how many reports they produce.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-28-2026-12-28-claude-ambition.mp3" length="7836150" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-28-2026-12-28-claude-ambition</guid>
+      <pubDate>Mon, 28 Dec 2026 21:50:21 -0500</pubDate>
+      <itunes:duration>5:26</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Vince Has the Keys to Drake's OVO, but Who Owns the Owl?</title>
       <description>- Confirmed: Vince Holding took over OVO's operations in August 2026 under a royalty-paying license. Authentic Brands Group owns 51 percent of the brand, Drake keeps 44 percent, and Vince has 5 percent.
