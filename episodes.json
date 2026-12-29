@@ -1,5 +1,14 @@
 [
   {
+    "title": "What the Hell Are Frontier Models Doing When They Train? Data, Pretraining, Post-Training, and Reasoning Practice",
+    "description": "- Training starts as a guessing game: models read tens of trillions of tokens (Llama 4 read more than 30 trillion), predict the next chunk, and nudge hundreds of billions of dials across clusters drawing around a gigawatt, like xAI Colossus 2 at about 1.25 gigawatts.\n- Manners come from post-training, where human graders and written principles shape behavior, and reasoning comes from practice on problems with checkable answers, now a billion-dollar market for expert data and practice environments.\n- The data wall is real for raw pretraining, but progress moved to practice and thinking time; for Anthony's bots, give a check they can verify, room to think, and ask for proof when one says done.",
+    "file": "2026-12-29-2026-12-29-frontier-training.mp3",
+    "guid": "ideas-into-podcast-2026-12-29-2026-12-29-frontier-training",
+    "bytes": 17684732,
+    "duration": 737,
+    "pubDate": "Tue, 29 Dec 2026 00:30:50 -0500"
+  },
+  {
     "title": "Alaska Roundup, Part 1 of 5: Bethel, Halong's Long Aftermath, and the Fight Over Where to Live",
     "description": "- Fourteen months after Typhoon Halong, Kipnuk and Kwigillingok are rebuilding on the flood plain because disaster money pays to repair, not relocate, even though both villages voted to move to higher ground.\n- On the ground, Napakiak keeps retreating from the eroding Kuskokwim, and Newtok's decades-long move to Mertarvik shows how hard relocation is without one lead agency and steady funding.\n- In Bethel, record rural heating fuel prices (7.97 dollars a gallon in August), high grocery costs, a housing shortage, new YKHC leadership, and village public safety officers shape daily life this winter.",
     "file": "2026-12-28-2026-12-28-alaska-p1-bethel-halong-rural.mp3",

@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 00:00:50 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 00:30:50 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,21 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>What the Hell Are Frontier Models Doing When They Train? Data, Pretraining, Post-Training, and Reasoning Practice</title>
+      <description>- Training starts as a guessing game: models read tens of trillions of tokens (Llama 4 read more than 30 trillion), predict the next chunk, and nudge hundreds of billions of dials across clusters drawing around a gigawatt, like xAI Colossus 2 at about 1.25 gigawatts.
+- Manners come from post-training, where human graders and written principles shape behavior, and reasoning comes from practice on problems with checkable answers, now a billion-dollar market for expert data and practice environments.
+- The data wall is real for raw pretraining, but progress moved to practice and thinking time; for Anthony's bots, give a check they can verify, room to think, and ask for proof when one says done.</description>
+      <itunes:summary>- Training starts as a guessing game: models read tens of trillions of tokens (Llama 4 read more than 30 trillion), predict the next chunk, and nudge hundreds of billions of dials across clusters drawing around a gigawatt, like xAI Colossus 2 at about 1.25 gigawatts.
+- Manners come from post-training, where human graders and written principles shape behavior, and reasoning comes from practice on problems with checkable answers, now a billion-dollar market for expert data and practice environments.
+- The data wall is real for raw pretraining, but progress moved to practice and thinking time; for Anthony's bots, give a check they can verify, room to think, and ask for proof when one says done.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-29-2026-12-29-frontier-training.mp3" length="17684732" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-29-2026-12-29-frontier-training</guid>
+      <pubDate>Tue, 29 Dec 2026 00:30:50 -0500</pubDate>
+      <itunes:duration>12:17</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Alaska Roundup, Part 1 of 5: Bethel, Halong's Long Aftermath, and the Fight Over Where to Live</title>
       <description>- Fourteen months after Typhoon Halong, Kipnuk and Kwigillingok are rebuilding on the flood plain because disaster money pays to repair, not relocate, even though both villages voted to move to higher ground.
