@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 21:41:43 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 21:47:25 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,21 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>Why Hitler Took Rome but Left the Vatican Alone</title>
+      <description>- Hitler wanted to seize the Vatican in July 1943, but angering Catholics worldwide was too costly. The Lateran Treaty drew a neutral border, and Pius XII turned Germany's own assurance into a public promise.
+- That protection stopped at the core. More than a thousand Roman Jews were deported to Auschwitz, thousands hid in churches and convents across Rome, and historians still debate whether Pius should have spoken out more openly.
+- The supposed kidnapping order rests mainly on Karl Wolff's account decades later. Hitler's anger is documented, but a detailed plan to abduct the Pope remains unproven.</description>
+      <itunes:summary>- Hitler wanted to seize the Vatican in July 1943, but angering Catholics worldwide was too costly. The Lateran Treaty drew a neutral border, and Pius XII turned Germany's own assurance into a public promise.
+- That protection stopped at the core. More than a thousand Roman Jews were deported to Auschwitz, thousands hid in churches and convents across Rome, and historians still debate whether Pius should have spoken out more openly.
+- The supposed kidnapping order rests mainly on Karl Wolff's account decades later. Hitler's anger is documented, but a detailed plan to abduct the Pope remains unproven.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-28-2026-12-28-rome-vatican.mp3" length="8567788" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-28-2026-12-28-rome-vatican</guid>
+      <pubDate>Mon, 28 Dec 2026 21:47:24 -0500</pubDate>
+      <itunes:duration>5:57</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Teach Your Bots How You Choose: Three Skills for More Independent Agents</title>
       <description>- Lauren Tan proposes three core skills for independent bots: lasting decision principles, goals for the whole project and each part, and testing new ideas against evidence.
