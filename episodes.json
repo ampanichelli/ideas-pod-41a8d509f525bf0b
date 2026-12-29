@@ -1,5 +1,14 @@
 [
   {
+    "title": "Alaska Roundup, Bonus Part 6: 25 Quick Hits from Bethel, the Delta, and Beyond",
+    "description": "- Twenty five dated quick hits from the last sixty days, mostly Bethel and the Yukon Kuskokwim Delta: post office lines up to ninety three minutes, the Aniak school roof drills, and the city council killing the biggest taxi fare hike in decades.\n- Village and town news: Aniak's library reopening, Bethel firefighter pay, Emmonak voting dry, the port wing wall, wrestling and sprint mushing results, and a new winter moose hunt.\n- Statewide: the Yukon Quest cancellation, Dr. Anne Zink's new health role, health cost polling, the SNAP audit, and the Supreme Court beer plane case.",
+    "file": "2026-12-29-2026-12-29-alaska-p6-25-quick-hits.mp3",
+    "guid": "ideas-into-podcast-2026-12-29-2026-12-29-alaska-p6-25-quick-hits",
+    "bytes": 20038260,
+    "duration": 835,
+    "pubDate": "Tue, 29 Dec 2026 00:48:14 -0500"
+  },
+  {
     "title": "What the Hell Are Frontier Models Doing When They Train? Data, Pretraining, Post-Training, and Reasoning Practice",
     "description": "- Training starts as a guessing game: models read tens of trillions of tokens (Llama 4 read more than 30 trillion), predict the next chunk, and nudge hundreds of billions of dials across clusters drawing around a gigawatt, like xAI Colossus 2 at about 1.25 gigawatts.\n- Manners come from post-training, where human graders and written principles shape behavior, and reasoning comes from practice on problems with checkable answers, now a billion-dollar market for expert data and practice environments.\n- The data wall is real for raw pretraining, but progress moved to practice and thinking time; for Anthony's bots, give a check they can verify, room to think, and ask for proof when one says done.",
     "file": "2026-12-29-2026-12-29-frontier-training.mp3",

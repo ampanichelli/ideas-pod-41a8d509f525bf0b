@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 00:30:50 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 00:48:14 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,21 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>Alaska Roundup, Bonus Part 6: 25 Quick Hits from Bethel, the Delta, and Beyond</title>
+      <description>- Twenty five dated quick hits from the last sixty days, mostly Bethel and the Yukon Kuskokwim Delta: post office lines up to ninety three minutes, the Aniak school roof drills, and the city council killing the biggest taxi fare hike in decades.
+- Village and town news: Aniak's library reopening, Bethel firefighter pay, Emmonak voting dry, the port wing wall, wrestling and sprint mushing results, and a new winter moose hunt.
+- Statewide: the Yukon Quest cancellation, Dr. Anne Zink's new health role, health cost polling, the SNAP audit, and the Supreme Court beer plane case.</description>
+      <itunes:summary>- Twenty five dated quick hits from the last sixty days, mostly Bethel and the Yukon Kuskokwim Delta: post office lines up to ninety three minutes, the Aniak school roof drills, and the city council killing the biggest taxi fare hike in decades.
+- Village and town news: Aniak's library reopening, Bethel firefighter pay, Emmonak voting dry, the port wing wall, wrestling and sprint mushing results, and a new winter moose hunt.
+- Statewide: the Yukon Quest cancellation, Dr. Anne Zink's new health role, health cost polling, the SNAP audit, and the Supreme Court beer plane case.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-29-2026-12-29-alaska-p6-25-quick-hits.mp3" length="20038260" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-29-2026-12-29-alaska-p6-25-quick-hits</guid>
+      <pubDate>Tue, 29 Dec 2026 00:48:14 -0500</pubDate>
+      <itunes:duration>13:55</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>What the Hell Are Frontier Models Doing When They Train? Data, Pretraining, Post-Training, and Reasoning Practice</title>
       <description>- Training starts as a guessing game: models read tens of trillions of tokens (Llama 4 read more than 30 trillion), predict the next chunk, and nudge hundreds of billions of dials across clusters drawing around a gigawatt, like xAI Colossus 2 at about 1.25 gigawatts.
