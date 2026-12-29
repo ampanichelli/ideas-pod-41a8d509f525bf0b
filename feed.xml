@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 21:49:16 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 21:49:24 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,21 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>Kicked Out of the Meeting: What Databricks Really Hires Sales Reps For</title>
+      <description>- Databricks shifted its sales hiring from technical depth to professional aggression, emotional intelligence, command of the room, and mapping everyone who influences a buying decision.
+- Technical expertise still exists on Databricks sales teams through solutions architects, and foodservice reps need enough product knowledge to earn trust when a customer has a problem.
+- For Hormel hiring, use product knowledge as a basic pass or fail check, then score every candidate on the same live role play and compare those scores with later account results.</description>
+      <itunes:summary>- Databricks shifted its sales hiring from technical depth to professional aggression, emotional intelligence, command of the room, and mapping everyone who influences a buying decision.
+- Technical expertise still exists on Databricks sales teams through solutions architects, and foodservice reps need enough product knowledge to earn trust when a customer has a problem.
+- For Hormel hiring, use product knowledge as a basic pass or fail check, then score every candidate on the same live role play and compare those scores with later account results.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-28-2026-12-28-databricks-sales-rubric.mp3" length="6616128" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-28-2026-12-28-databricks-sales-rubric</guid>
+      <pubDate>Mon, 28 Dec 2026 21:49:24 -0500</pubDate>
+      <itunes:duration>4:36</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Who Controls AI? Kalanick's Bill of Rights vs. the Safety Case</title>
       <description>- Kalanick's proposed AI Bill of Rights protects users from powerful labs, while Anthropic's safety proposals focus on dangerous capabilities that can harm everyone else.
