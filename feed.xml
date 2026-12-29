@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 10:30:55 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 21:41:32 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,21 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>China, Taiwan, and the Empty Magazine: Proxies, Munitions, and the Demand-Signal Trap</title>
+      <description>- Mario Thayer is right on the diagnosis: CSIS's 2023 Taiwan war game ran the long-range anti-ship missile inventory dry in under a week in every run, and CSIS's November 2026 inventory update says stocks are enough for Iran but a great concern against China, with most missiles taking 2 to 4 years to replace.
+- The contrarian check: proxy fights are a demand signal, not a delivery. The 2026 Iran war used about two thirds of prewar Patriot interceptors, while production goals (Patriot toward 2,000 a year, Tomahawks toward 1,000) and the Iowa surge plant due in August 2029 arrive on a years-long clock.
+- Watch the right scoreboard: 155mm shell output rose from about 15,000 a month before Ukraine to about 40,000 by 2025, and the Army now calls the old 100,000 goal irrelevant. A Taiwan fight is decided by missiles and interceptors, so judge the strategy by whether it saves those, not by announcements.</description>
+      <itunes:summary>- Mario Thayer is right on the diagnosis: CSIS's 2023 Taiwan war game ran the long-range anti-ship missile inventory dry in under a week in every run, and CSIS's November 2026 inventory update says stocks are enough for Iran but a great concern against China, with most missiles taking 2 to 4 years to replace.
+- The contrarian check: proxy fights are a demand signal, not a delivery. The 2026 Iran war used about two thirds of prewar Patriot interceptors, while production goals (Patriot toward 2,000 a year, Tomahawks toward 1,000) and the Iowa surge plant due in August 2029 arrive on a years-long clock.
+- Watch the right scoreboard: 155mm shell output rose from about 15,000 a month before Ukraine to about 40,000 by 2025, and the Army now calls the old 100,000 goal irrelevant. A Taiwan fight is decided by missiles and interceptors, so judge the strategy by whether it saves those, not by announcements.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-28-2026-12-28-china-taiwan-munitions.mp3" length="7665623" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-28-2026-12-28-china-taiwan-munitions</guid>
+      <pubDate>Mon, 28 Dec 2026 21:41:31 -0500</pubDate>
+      <itunes:duration>5:19</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Neighborhood Restaurants Are Being Starved: Sysco, Restaurant Depot, and the Independent Squeeze</title>
       <description>- Harvey is right that independents are squeezed, and Restaurant Depot was the outside option that kept delivered prices honest. Sysco closed the 29 billion dollar deal on December 16 after a 1-1 FTC tie.
