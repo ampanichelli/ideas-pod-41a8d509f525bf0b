@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 23:49:38 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 23:50:35 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,21 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>Alaska Roundup, Part 2 of 5: The River, Salmon, Bycatch, and the Kuskokwim 300</title>
+      <description>- On the Kuskokwim and Yukon, 2026 chum runs came back strong, but kings stayed short of Yukon goals, Kuskokwim coho fell to near the lowest in two decades, and managers said subsistence needs were likely not fulfilled.
+- In February 2026 the North Pacific council voted 8 to 3 for the first cap on Western Alaska chum caught by Bering Sea pollock trawlers, 45,000 fish, with rules unlikely before 2028, while river families argue they are closed first.
+- Pete Kaiser won a record 10th Kuskokwim 300 in January 2026, the 2027 race starts January 22, and KYUK is still broadcasting in English and Yup'ik with four full-time staff after losing about 70 percent of its budget.</description>
+      <itunes:summary>- On the Kuskokwim and Yukon, 2026 chum runs came back strong, but kings stayed short of Yukon goals, Kuskokwim coho fell to near the lowest in two decades, and managers said subsistence needs were likely not fulfilled.
+- In February 2026 the North Pacific council voted 8 to 3 for the first cap on Western Alaska chum caught by Bering Sea pollock trawlers, 45,000 fish, with rules unlikely before 2028, while river families argue they are closed first.
+- Pete Kaiser won a record 10th Kuskokwim 300 in January 2026, the 2027 race starts January 22, and KYUK is still broadcasting in English and Yup'ik with four full-time staff after losing about 70 percent of its budget.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-28-alaska-p2-the-river.mp3" length="24037502" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-28-alaska-p2-the-river</guid>
+      <pubDate>Mon, 28 Dec 2026 23:50:35 -0500</pubDate>
+      <itunes:duration>16:42</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Alaska Roundup, Part 3 of 5: Corporations, Tribes, and the Fight Over Who Speaks for Native Alaska</title>
       <description>- Mary Peltola, Yup'ik from Bethel, is headed to the US Senate as the first Alaska Native elected there, carried by Native voters: four Native-majority House districts cast barely 5 percent of ballots but delivered more than half her margin.
