@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 21:58:38 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 23:46:32 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,21 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>Alaska Roundup, Part 5 of 5: Anchorage, the Blue Wave, and the Arctic Power Game</title>
+      <description>- Alaska's November 2026 elections flipped the governor's office to Democrat Jonathan Kreiss-Tomkins and sent Mary Peltola past Dan Sullivan amid the same-name spoiler controversy, while voters kept ranked choice voting for the second repeal attempt in a row.
+- Anchorage heads into winter with full homeless shelters, a settled Port of Alaska lawsuit, and a roughly 7 billion dollar JBER expansion that raises housing worries, while the annual defense bill failed for the first time in over 60 years.
+- In the Arctic, Russian bomber flights and Chinese research ships keep drawing US intercepts and Coast Guard shadowing, and the August 2025 Trump-Putin summit in Anchorage ended with no signed deal.</description>
+      <itunes:summary>- Alaska's November 2026 elections flipped the governor's office to Democrat Jonathan Kreiss-Tomkins and sent Mary Peltola past Dan Sullivan amid the same-name spoiler controversy, while voters kept ranked choice voting for the second repeal attempt in a row.
+- Anchorage heads into winter with full homeless shelters, a settled Port of Alaska lawsuit, and a roughly 7 billion dollar JBER expansion that raises housing worries, while the annual defense bill failed for the first time in over 60 years.
+- In the Arctic, Russian bomber flights and Chinese research ships keep drawing US intercepts and Coast Guard shadowing, and the August 2025 Trump-Putin summit in Anchorage ended with no signed deal.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-28-2026-12-28-alaska-p5-anchorage-power-arctic.mp3" length="21050766" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-28-2026-12-28-alaska-p5-anchorage-power-arctic</guid>
+      <pubDate>Mon, 28 Dec 2026 23:46:32 -0500</pubDate>
+      <itunes:duration>14:37</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Sachs on the Middle East: Is the American Empire Really Retreating?</title>
       <description>- Sachs argues the Iran war exposed a retrenchment of American power: the regime in Tehran survived, Gulf bases were hit and emptied, and Gulf states are hedging with the Mecca pact and direct talks with Iran.
