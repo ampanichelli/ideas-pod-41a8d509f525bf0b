@@ -1,5 +1,14 @@
 [
   {
+    "title": "Why Did Major Science Sites Go Offline? What Massie Implied and What's Confirmed",
+    "description": "- Harvard and Springer Nature say cybersecurity concerns led them to take research sites offline over Christmas. Both have restored access to much of their research, and Thomas Massie's suggestion of a possible cover-up remains unsupported by public evidence.\n- AI-assisted scans flagged hundreds of papers with data that appears computer-generated. Those findings are allegations that still need checking, and neither institution has linked them to the outages.\n- Watch for Springer Nature's investigation results and for corrections, retractions, or cleared papers from the journals.",
+    "file": "2026-12-30-2026-12-30-massie-science-outages.mp3",
+    "guid": "ideas-into-podcast-2026-12-30-2026-12-30-massie-science-outages",
+    "bytes": 7485065,
+    "duration": 312,
+    "pubDate": "Wed, 30 Dec 2026 10:54:24 -0500"
+  },
+  {
     "title": "DNS Filtering: The Cheap Block That Catches Your Bad Clicks",
     "description": "- Turn on DNS filtering at home: it blocks many known phishing and malware sites before a connection starts, can stop malware from calling home, and, with logging enabled, shows which devices tried to reach them.\n- Quad9 is free and NextDNS has a free tier, so a paid subscription is optional; logs are useful but sensitive, and the filter misses some new scam domains and bad pages on trusted services.\n- Start with filtering on your router, set your phone up separately for protection away from home, and keep software updates and two-factor authentication.",
     "file": "2026-12-30-2026-12-30-dns-filtering.mp3",
