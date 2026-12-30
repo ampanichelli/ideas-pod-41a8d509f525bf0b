@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 21:39:15 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 21:39:42 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,21 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>Lauren Tan's 4,600 Changes in a Week: No Pull Requests, Blinded Review, and Short Skills</title>
+      <description>- Lauren Tan split her project across three teams of AI workers and replaced manual approval requests with one automated checking line and independent reviewers; she reports 4,654 changes in seven days, though her figures are self-reported.
+- Short skills hold lasting judgment, while fixed rules become automatic checks, and every change to a skill has to prove it improves the work.
+- For Anthony's bots: shorten one skill, have a separate bot review the result against the original request, and compare old and new instructions before keeping an edit.</description>
+      <itunes:summary>- Lauren Tan split her project across three teams of AI workers and replaced manual approval requests with one automated checking line and independent reviewers; she reports 4,654 changes in seven days, though her figures are self-reported.
+- Short skills hold lasting judgment, while fixed rules become automatic checks, and every change to a skill has to prove it improves the work.
+- For Anthony's bots: shorten one skill, have a separate bot review the result against the original request, and compare old and new instructions before keeping an edit.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-29-2026-12-29-lauren-project-stats.mp3" length="7255605" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-29-2026-12-29-lauren-project-stats</guid>
+      <pubDate>Tue, 29 Dec 2026 21:39:42 -0500</pubDate>
+      <itunes:duration>5:02</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Why Some Apps Feel Expensive: Craft, Pricing Psychology, and What Makes People Pay</title>
       <description>- Tobi says a redesign with no new features took his app from twenty dollars a month to two thousand. Distinctive design, fewer doubts about trust, and showing the work during a wait all help a buyer decide before they can test the product.
