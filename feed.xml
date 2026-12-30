@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 11:02:26 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 11:04:37 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,21 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>Renaud Camus and the Great Replacement: Real Change, a Loaded Name, and Where the Theory Turns Dangerous</title>
+      <description>- France is changing: immigrants rose from 7.3 percent of the population in 1999 to 11.2 percent in 2024, and about 10 percent of adults say they are Muslim. That is real, uneven change, and fair ground for immigration debate.
+- Camus calls it replacement, colonization, and genocide by substitution, but says he never produced numbers. The name adds intent and enemies the data does not show, and more than half of immigrants' children born in France have only one immigrant parent.
+- The phrase traveled into extremist violence: Christchurch in 2019 (51 killed), El Paso in 2019 (23 killed), and Buffalo in 2022 (10 killed). Camus has condemned the attacks, but occupation language turns neighbors into enemies.</description>
+      <itunes:summary>- France is changing: immigrants rose from 7.3 percent of the population in 1999 to 11.2 percent in 2024, and about 10 percent of adults say they are Muslim. That is real, uneven change, and fair ground for immigration debate.
+- Camus calls it replacement, colonization, and genocide by substitution, but says he never produced numbers. The name adds intent and enemies the data does not show, and more than half of immigrants' children born in France have only one immigrant parent.
+- The phrase traveled into extremist violence: Christchurch in 2019 (51 killed), El Paso in 2019 (23 killed), and Buffalo in 2022 (10 killed). Camus has condemned the attacks, but occupation language turns neighbors into enemies.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-30-2026-12-30-camus-great-replacement.mp3" length="13229705" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-30-2026-12-30-camus-great-replacement</guid>
+      <pubDate>Wed, 30 Dec 2026 11:04:37 -0500</pubDate>
+      <itunes:duration>9:11</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Can America Keep Its Military Edge? Anduril, Submarines, and the Factory Behind the Force</title>
       <description>- America still has a real undersea advantage, and Anduril is a serious attempt to change how weapons are bought and built, but military superiority follows industrial superiority.
