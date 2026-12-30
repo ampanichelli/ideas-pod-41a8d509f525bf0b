@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 11:12:47 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 13:56:33 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,21 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>The AI Advantage Revisited: What You Can Verify About Your Customer Data</title>
+      <description>- With AI able to build almost anything, the lasting edge is judgment about what to build, taste, customers who stay, and private knowledge.
+- OpenAI and Anthropic promise not to train on business data by default; audits, access logs, retention changes, court orders, and past incidents show how far customers can verify that trust.
+- Build things that improve with smarter models, give AI concrete references, and keep the most sensitive business knowledge under the tightest controls.</description>
+      <itunes:summary>- With AI able to build almost anything, the lasting edge is judgment about what to build, taste, customers who stay, and private knowledge.
+- OpenAI and Anthropic promise not to train on business data by default; audits, access logs, retention changes, court orders, and past incidents show how far customers can verify that trust.
+- Build things that improve with smarter models, give AI concrete references, and keep the most sensitive business knowledge under the tightest controls.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-30-2026-12-30-ai-advantage-v2.mp3" length="13844732" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-30-2026-12-30-ai-advantage-v2</guid>
+      <pubDate>Wed, 30 Dec 2026 13:56:32 -0500</pubDate>
+      <itunes:duration>9:37</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>What Matters Now That AI Builds Anything: Judgment, Taste, Customers, and Private Knowledge</title>
       <description>- Now that AI can build almost anything, the edge moves to what surrounds the tools: judgment about what to build, taste, customers, and private knowledge.
