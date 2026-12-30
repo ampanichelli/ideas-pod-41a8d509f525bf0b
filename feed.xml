@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 10:54:25 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 10:56:38 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,21 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>An AI Options Research Desk: Hire a Skeptic, Keep the Final Say</title>
+      <description>- Eight specialized AI bots can split options research into scanning, checking events, stress-testing trades, and watching positions, with a dedicated skeptic and a morning summary that also records rejected ideas.
+- Faster research is not a proven trading edge: similar bots can repeat the same mistakes, and options can lose money even when the stock moves in the expected direction.
+- For Anthony's $1,000 defined-risk sleeve with iBank, fit the research to Robinhood Level 2: buy calls or puts costing up to $200, keep at most three trades open, write down exit rules first, and approve every trade himself.</description>
+      <itunes:summary>- Eight specialized AI bots can split options research into scanning, checking events, stress-testing trades, and watching positions, with a dedicated skeptic and a morning summary that also records rejected ideas.
+- Faster research is not a proven trading edge: similar bots can repeat the same mistakes, and options can lose money even when the stock moves in the expected direction.
+- For Anthony's $1,000 defined-risk sleeve with iBank, fit the research to Robinhood Level 2: buy calls or puts costing up to $200, keep at most three trades open, write down exit rules first, and approve every trade himself.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-30-2026-12-30-ai-options-research-desk.mp3" length="6826779" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-30-2026-12-30-ai-options-research-desk</guid>
+      <pubDate>Wed, 30 Dec 2026 10:56:38 -0500</pubDate>
+      <itunes:duration>4:44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Why Did Major Science Sites Go Offline? What Massie Implied and What's Confirmed</title>
       <description>- Harvard and Springer Nature say cybersecurity concerns led them to take research sites offline over Christmas. Both have restored access to much of their research, and Thomas Massie's suggestion of a possible cover-up remains unsupported by public evidence.
