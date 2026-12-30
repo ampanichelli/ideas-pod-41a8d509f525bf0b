@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 00:48:14 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 21:38:59 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,21 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>Your AI Connector Is the New Front Door: Live Prices, Current Instructions, and Listening to Agents</title>
+      <description>- Companies should treat the connector that lets AI assistants use their service like their website, offering live cost estimates, current instructions, and a channel for assistants to report bugs and missing features.
+- Assistants often rely on stale memory, but Gregg Berry goes too far in saying companies should stop building for humans; automatic reports also need privacy limits and human approval for consequential actions.
+- Anthony can require his own bots to fetch fresh numbers, and encourage foodservice distributors to expose contract prices, stock, and delivery details while leaving order confirmation to a person.</description>
+      <itunes:summary>- Companies should treat the connector that lets AI assistants use their service like their website, offering live cost estimates, current instructions, and a channel for assistants to report bugs and missing features.
+- Assistants often rely on stale memory, but Gregg Berry goes too far in saying companies should stop building for humans; automatic reports also need privacy limits and human approval for consequential actions.
+- Anthony can require his own bots to fetch fresh numbers, and encourage foodservice distributors to expose contract prices, stock, and delivery details while leaving order confirmation to a person.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-29-2026-12-29-connector-is-website.mp3" length="7613587" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-29-2026-12-29-connector-is-website</guid>
+      <pubDate>Tue, 29 Dec 2026 21:38:58 -0500</pubDate>
+      <itunes:duration>5:17</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Alaska Roundup, Bonus Part 6: 25 Quick Hits from Bethel, the Delta, and Beyond</title>
       <description>- Twenty five dated quick hits from the last sixty days, mostly Bethel and the Yukon Kuskokwim Delta: post office lines up to ninety three minutes, the Aniak school roof drills, and the city council killing the biggest taxi fare hike in decades.
