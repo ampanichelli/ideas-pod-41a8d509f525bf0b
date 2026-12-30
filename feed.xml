@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 21:39:42 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 21:39:53 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,21 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>Fuentes on Somali Immigrants: The Real Fraud, the Wrong Cure</title>
+      <description>- Nick Fuentes's viral rant starts from a real scandal: the two hundred fifty million dollar Feeding Our Future fraud, political pressure on Minnesota officials, and years of failed oversight.
+- The evidence points to weak controls and individual prosecutions, while mass deportation punishes a mostly citizen community and leaves the same programs vulnerable.
+- When a political rant feels convincing, separate what happened, why it happened, and the remedy being proposed.</description>
+      <itunes:summary>- Nick Fuentes's viral rant starts from a real scandal: the two hundred fifty million dollar Feeding Our Future fraud, political pressure on Minnesota officials, and years of failed oversight.
+- The evidence points to weak controls and individual prosecutions, while mass deportation punishes a mostly citizen community and leaves the same programs vulnerable.
+- When a political rant feels convincing, separate what happened, why it happened, and the remedy being proposed.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-29-2026-12-29-fuentes-wake-up.mp3" length="8076895" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-29-2026-12-29-fuentes-wake-up</guid>
+      <pubDate>Tue, 29 Dec 2026 21:39:53 -0500</pubDate>
+      <itunes:duration>5:37</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Lauren Tan's 4,600 Changes in a Week: No Pull Requests, Blinded Review, and Short Skills</title>
       <description>- Lauren Tan split her project across three teams of AI workers and replaced manual approval requests with one automated checking line and independent reviewers; she reports 4,654 changes in seven days, though her figures are self-reported.
