@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 13:57:14 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 13:58:20 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,21 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>Renaud Camus and the Great Replacement: His Argument in Full, and the Evidence</title>
+      <description>- Renaud Camus lays out his case in his own words: a change of people and civilization, replaceism, Davocracy, why he rejects the word theory, and remigration.
+- The demographic evidence is tested both ways, including INSEE figures on immigrants, descendants, births and fertility, Pew's 2017 projections for France under all three migration scenarios, and the UN 2000 Replacement Migration report.
+- The hosts then debate whether a coordinated plot is documented and what his phrases genocide by substitution and colonization claim, with the violent misuse of the phrase noted briefly alongside his condemnation.</description>
+      <itunes:summary>- Renaud Camus lays out his case in his own words: a change of people and civilization, replaceism, Davocracy, why he rejects the word theory, and remigration.
+- The demographic evidence is tested both ways, including INSEE figures on immigrants, descendants, births and fertility, Pew's 2017 projections for France under all three migration scenarios, and the UN 2000 Replacement Migration report.
+- The hosts then debate whether a coordinated plot is documented and what his phrases genocide by substitution and colonization claim, with the violent misuse of the phrase noted briefly alongside his condemnation.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-30-2026-12-30-camus-argument-and-evidence.mp3" length="19685920" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-30-2026-12-30-camus-argument-and-evidence</guid>
+      <pubDate>Wed, 30 Dec 2026 13:58:19 -0500</pubDate>
+      <itunes:duration>13:40</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Minnesota Fraud, Reheard: The Scandal, the Restrictionist Case, and the Group Blame Test</title>
       <description>- Court records and Minnesota's legislative auditor document the $250 million Feeding Our Future fraud and the oversight failures that let it grow.
