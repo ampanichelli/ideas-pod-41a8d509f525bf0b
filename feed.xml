@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 11:04:37 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 11:12:47 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,21 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>What Matters Now That AI Builds Anything: Judgment, Taste, Customers, and Private Knowledge</title>
+      <description>- Now that AI can build almost anything, the edge moves to what surrounds the tools: judgment about what to build, taste, customers, and private knowledge.
+- Dalton Caldwell's test: build things that get more valuable when a smarter model drops, because the moat of software being hard to build is dead.
+- Free learning roadmaps and design libraries are abundant, so the scarce skill is choosing the problem and knowing what good looks like; keep process knowledge a competitor would pay for close to home.</description>
+      <itunes:summary>- Now that AI can build almost anything, the edge moves to what surrounds the tools: judgment about what to build, taste, customers, and private knowledge.
+- Dalton Caldwell's test: build things that get more valuable when a smarter model drops, because the moat of software being hard to build is dead.
+- Free learning roadmaps and design libraries are abundant, so the scarce skill is choosing the problem and knowing what good looks like; keep process knowledge a competitor would pay for close to home.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-30-2026-12-30-ai-advantage.mp3" length="11577721" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-30-2026-12-30-ai-advantage</guid>
+      <pubDate>Wed, 30 Dec 2026 11:12:47 -0500</pubDate>
+      <itunes:duration>8:02</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Renaud Camus and the Great Replacement: Real Change, a Loaded Name, and Where the Theory Turns Dangerous</title>
       <description>- France is changing: immigrants rose from 7.3 percent of the population in 1999 to 11.2 percent in 2024, and about 10 percent of adults say they are Muslim. That is real, uneven change, and fair ground for immigration debate.
