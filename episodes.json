@@ -1,5 +1,14 @@
 [
   {
+    "title": "DNS Filtering: The Cheap Block That Catches Your Bad Clicks",
+    "description": "- Turn on DNS filtering at home: it blocks many known phishing and malware sites before a connection starts, can stop malware from calling home, and, with logging enabled, shows which devices tried to reach them.\n- Quad9 is free and NextDNS has a free tier, so a paid subscription is optional; logs are useful but sensitive, and the filter misses some new scam domains and bad pages on trusted services.\n- Start with filtering on your router, set your phone up separately for protection away from home, and keep software updates and two-factor authentication.",
+    "file": "2026-12-30-2026-12-30-dns-filtering.mp3",
+    "guid": "ideas-into-podcast-2026-12-30-2026-12-30-dns-filtering",
+    "bytes": 3761048,
+    "duration": 157,
+    "pubDate": "Wed, 30 Dec 2026 10:51:22 -0500"
+  },
+  {
     "title": "Manufacturing Edge vs. Brand, Part 3: B2B Foodservice, the Iteration Trap, and Re-Centering (Boeing and GE)",
     "description": "- Restaurant operators run 58 to 67 percent prime costs and buy skilled kitchen labor in a box: labor savings, yield, consistency, and speed without losing scratch quality, or distributor private label swaps you out.\n- Why big winners drift into tiny iterations and shiny branding: Clayton Christensen's sustaining-innovation trap, Boeing moving headquarters away from Seattle and having to buy Spirit AeroSystems back in December 2025, and GE's 2024 industrial breakup.\n- Five non-preachy moves to message re-centering at work: engine vs. megaphone framing, operator labor-minute math, and the six-month vs. five-year copyability test.",
     "file": "2026-12-29-2026-12-29-mfg-edge-p3.mp3",

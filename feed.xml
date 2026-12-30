@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 22:15:08 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 10:51:22 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,21 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>DNS Filtering: The Cheap Block That Catches Your Bad Clicks</title>
+      <description>- Turn on DNS filtering at home: it blocks many known phishing and malware sites before a connection starts, can stop malware from calling home, and, with logging enabled, shows which devices tried to reach them.
+- Quad9 is free and NextDNS has a free tier, so a paid subscription is optional; logs are useful but sensitive, and the filter misses some new scam domains and bad pages on trusted services.
+- Start with filtering on your router, set your phone up separately for protection away from home, and keep software updates and two-factor authentication.</description>
+      <itunes:summary>- Turn on DNS filtering at home: it blocks many known phishing and malware sites before a connection starts, can stop malware from calling home, and, with logging enabled, shows which devices tried to reach them.
+- Quad9 is free and NextDNS has a free tier, so a paid subscription is optional; logs are useful but sensitive, and the filter misses some new scam domains and bad pages on trusted services.
+- Start with filtering on your router, set your phone up separately for protection away from home, and keep software updates and two-factor authentication.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-30-2026-12-30-dns-filtering.mp3" length="3761048" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-30-2026-12-30-dns-filtering</guid>
+      <pubDate>Wed, 30 Dec 2026 10:51:22 -0500</pubDate>
+      <itunes:duration>2:37</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Manufacturing Edge vs. Brand, Part 3: B2B Foodservice, the Iteration Trap, and Re-Centering (Boeing and GE)</title>
       <description>- Restaurant operators run 58 to 67 percent prime costs and buy skilled kitchen labor in a box: labor savings, yield, consistency, and speed without losing scratch quality, or distributor private label swaps you out.
