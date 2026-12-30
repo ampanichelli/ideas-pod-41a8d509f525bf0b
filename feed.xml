@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 13:56:33 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 13:57:14 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,21 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>Minnesota Fraud, Reheard: The Scandal, the Restrictionist Case, and the Group Blame Test</title>
+      <description>- Court records and Minnesota's legislative auditor document the $250 million Feeding Our Future fraud and the oversight failures that let it grow.
+- The restrictionist case on trust, screening, and assimilation gets a full hearing before it is tested against oversight records and citizenship data.
+- Tougher screening and lower refugee admissions are legitimate policy choices, while deporting or blaming an entire ethnic group fails on the facts and the mechanism.</description>
+      <itunes:summary>- Court records and Minnesota's legislative auditor document the $250 million Feeding Our Future fraud and the oversight failures that let it grow.
+- The restrictionist case on trust, screening, and assimilation gets a full hearing before it is tested against oversight records and citizenship data.
+- Tougher screening and lower refugee admissions are legitimate policy choices, while deporting or blaming an entire ethnic group fails on the facts and the mechanism.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-30-2026-12-30-minnesota-fraud-v2.mp3" length="11225381" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-30-2026-12-30-minnesota-fraud-v2</guid>
+      <pubDate>Wed, 30 Dec 2026 13:57:14 -0500</pubDate>
+      <itunes:duration>7:48</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>The AI Advantage Revisited: What You Can Verify About Your Customer Data</title>
       <description>- With AI able to build almost anything, the lasting edge is judgment about what to build, taste, customers who stay, and private knowledge.
