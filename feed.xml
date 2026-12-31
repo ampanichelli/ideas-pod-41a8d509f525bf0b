@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 23:54:36 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 00:30:19 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,23 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>Ask Your Own Data: A Private Q&amp;A Tool for Your Files, Without Training Anything</title>
+      <description>How Anthony can ask plain-English questions across his Excel files, Forge and Power BI exports, Salesforce reports, emails, and PDFs.
+- Don't train a model: retrieval finds the right passages, and a small database (with the AI writing the SQL) does the math, because RAG is weak at counting and totals.
+- No-code tools like Gemini Notebook, ChatGPT and Claude Projects, Copilot Notebooks, and Notion AI are great for documents; a DIY build earns its keep on joins, scheduled refreshes, and folder watchers.
+- First weekend build on the Metro operator master list (about 16,800 operators): alias table for name mismatches, example questions sorted by table engine vs document search, and a short flag to check Hormel policy before company data goes into personal AI accounts.</description>
+      <itunes:summary>How Anthony can ask plain-English questions across his Excel files, Forge and Power BI exports, Salesforce reports, emails, and PDFs.
+- Don't train a model: retrieval finds the right passages, and a small database (with the AI writing the SQL) does the math, because RAG is weak at counting and totals.
+- No-code tools like Gemini Notebook, ChatGPT and Claude Projects, Copilot Notebooks, and Notion AI are great for documents; a DIY build earns its keep on joins, scheduled refreshes, and folder watchers.
+- First weekend build on the Metro operator master list (about 16,800 operators): alias table for name mismatches, example questions sorted by table engine vs document search, and a short flag to check Hormel policy before company data goes into personal AI accounts.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-31-2026-12-31-ask-your-own-data.mp3" length="19209447" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-31-2026-12-31-ask-your-own-data</guid>
+      <pubDate>Thu, 31 Dec 2026 00:30:19 -0500</pubDate>
+      <itunes:duration>13:20</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>The Menu and The Signal, Part 3: Running the Method Live on 2026's Biggest Fights</title>
       <description>Part 3 of 3. Running the full Zeno's menu method live on Israel and Iran, Cuba's drones, NYT vs Anthropic, and the Epstein files.
