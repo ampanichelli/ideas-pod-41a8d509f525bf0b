@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 02:36:50 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 14:25:08 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,57 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>Metro as Your Own AI Business, Part 3: Best Practices and Your 7-Day Build Plan</title>
+      <description>The concrete blueprint to stand up your Metro AI desk in one week across All Local, Hybrid, and Cloud Only.
+- Ten foundational build rules: clean the master list and alias table first (resolving duplicates like Lenny's vs LENWICH), lock one canonical Operator ID, keep tables in SQL and text in RAG, mandate source citations, and maintain a 20-question eval set.
+- Day 1 through Day 7 step-by-step build plan with time estimates, end-of-day deliverables, and branching instructions for all three setups, paired with a one-page companion PNG table.
+- What done looks like on Sunday night and the first 10 questions to ask your new Metro AI desk.</description>
+      <itunes:summary>The concrete blueprint to stand up your Metro AI desk in one week across All Local, Hybrid, and Cloud Only.
+- Ten foundational build rules: clean the master list and alias table first (resolving duplicates like Lenny's vs LENWICH), lock one canonical Operator ID, keep tables in SQL and text in RAG, mandate source citations, and maintain a 20-question eval set.
+- Day 1 through Day 7 step-by-step build plan with time estimates, end-of-day deliverables, and branching instructions for all three setups, paired with a one-page companion PNG table.
+- What done looks like on Sunday night and the first 10 questions to ask your new Metro AI desk.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-31-2026-12-31-metro-ai-business-p3.mp3" length="18982495" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-31-2026-12-31-metro-ai-business-p3</guid>
+      <pubDate>Thu, 31 Dec 2026 14:25:08 -0500</pubDate>
+      <itunes:duration>13:11</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Metro as Your Own AI Business, Part 2: All Local, Hybrid, or Cloud Only</title>
+      <description>A Zeno's-bar debate over where your Metro AI stack should live, bridging local open models and agent safety into a real business.
+- All Local on a 2026 Mac mini (M6 32 GB/512 GB at $1,499 or M5 Pro 64 GB/512 GB at $2,699) with Ollama, stock open models, local embeddings, and DuckDB versus Cloud Only (Gemini Notebook, ChatGPT and Claude Projects, Microsoft 365 Copilot) versus Hybrid (local database and vector store plus frontier API for hard reasoning).
+- Why abliterated, uncensored models are usually a downgrade for business work, backed by late 2026 accuracy and security benchmarks.
+- Four non-negotiable agent safety locks: read-only database credentials, zero root or open shell access, drafts-only outbound communication, and least-privilege folders with full query logs.</description>
+      <itunes:summary>A Zeno's-bar debate over where your Metro AI stack should live, bridging local open models and agent safety into a real business.
+- All Local on a 2026 Mac mini (M6 32 GB/512 GB at $1,499 or M5 Pro 64 GB/512 GB at $2,699) with Ollama, stock open models, local embeddings, and DuckDB versus Cloud Only (Gemini Notebook, ChatGPT and Claude Projects, Microsoft 365 Copilot) versus Hybrid (local database and vector store plus frontier API for hard reasoning).
+- Why abliterated, uncensored models are usually a downgrade for business work, backed by late 2026 accuracy and security benchmarks.
+- Four non-negotiable agent safety locks: read-only database credentials, zero root or open shell access, drafts-only outbound communication, and least-privilege folders with full query logs.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-31-2026-12-31-metro-ai-business-p2.mp3" length="23233767" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-31-2026-12-31-metro-ai-business-p2</guid>
+      <pubDate>Thu, 31 Dec 2026 14:25:08 -0500</pubDate>
+      <itunes:duration>16:08</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Metro as Your Own AI Business, Part 1: The Brain, the Numbers Engine, and the Agents</title>
+      <description>What it takes to run Anthony's 16,838-operator Metro foodservice book like an AI-native company, with zero corporate red tape.
+- Three machines working as one expo line: a company brain (RAG) for emails, PDFs, and notes, a real SQL numbers engine (DuckDB or SQLite) so counts and totals are exact, and scheduled agents that wake up before you do.
+- Five high-leverage loops for a solo territory: 6 AM morning brief, account-risk alerts on silent HDS buyers, Forge contract-expiry watches, GPO lookalike scoring across 8,548 accounts, and 30-second pre-call prep.
+- Real-world scoreboard: Sysco's AI360 and routing benchmarks versus overhyped autonomous agent stunts, plus where human judgment still rules.</description>
+      <itunes:summary>What it takes to run Anthony's 16,838-operator Metro foodservice book like an AI-native company, with zero corporate red tape.
+- Three machines working as one expo line: a company brain (RAG) for emails, PDFs, and notes, a real SQL numbers engine (DuckDB or SQLite) so counts and totals are exact, and scheduled agents that wake up before you do.
+- Five high-leverage loops for a solo territory: 6 AM morning brief, account-risk alerts on silent HDS buyers, Forge contract-expiry watches, GPO lookalike scoring across 8,548 accounts, and 30-second pre-call prep.
+- Real-world scoreboard: Sysco's AI360 and routing benchmarks versus overhyped autonomous agent stunts, plus where human judgment still rules.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-31-2026-12-31-metro-ai-business-p1.mp3" length="23595510" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-31-2026-12-31-metro-ai-business-p1</guid>
+      <pubDate>Thu, 31 Dec 2026 14:25:08 -0500</pubDate>
+      <itunes:duration>16:23</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Abliterated AI: Unlimited Deep Squeak, Cyber Defense, and the Root Password</title>
       <description>What abliteration is, why people run uncensored open models at home, and whether that helps defenders or attackers.

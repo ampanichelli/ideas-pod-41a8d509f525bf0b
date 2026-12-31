@@ -1,5 +1,32 @@
 [
   {
+    "title": "Metro as Your Own AI Business, Part 3: Best Practices and Your 7-Day Build Plan",
+    "description": "The concrete blueprint to stand up your Metro AI desk in one week across All Local, Hybrid, and Cloud Only.\n- Ten foundational build rules: clean the master list and alias table first (resolving duplicates like Lenny's vs LENWICH), lock one canonical Operator ID, keep tables in SQL and text in RAG, mandate source citations, and maintain a 20-question eval set.\n- Day 1 through Day 7 step-by-step build plan with time estimates, end-of-day deliverables, and branching instructions for all three setups, paired with a one-page companion PNG table.\n- What done looks like on Sunday night and the first 10 questions to ask your new Metro AI desk.",
+    "file": "2026-12-31-2026-12-31-metro-ai-business-p3.mp3",
+    "guid": "ideas-into-podcast-2026-12-31-2026-12-31-metro-ai-business-p3",
+    "bytes": 18982495,
+    "duration": 791,
+    "pubDate": "Thu, 31 Dec 2026 14:25:08 -0500"
+  },
+  {
+    "title": "Metro as Your Own AI Business, Part 2: All Local, Hybrid, or Cloud Only",
+    "description": "A Zeno's-bar debate over where your Metro AI stack should live, bridging local open models and agent safety into a real business.\n- All Local on a 2026 Mac mini (M6 32 GB/512 GB at $1,499 or M5 Pro 64 GB/512 GB at $2,699) with Ollama, stock open models, local embeddings, and DuckDB versus Cloud Only (Gemini Notebook, ChatGPT and Claude Projects, Microsoft 365 Copilot) versus Hybrid (local database and vector store plus frontier API for hard reasoning).\n- Why abliterated, uncensored models are usually a downgrade for business work, backed by late 2026 accuracy and security benchmarks.\n- Four non-negotiable agent safety locks: read-only database credentials, zero root or open shell access, drafts-only outbound communication, and least-privilege folders with full query logs.",
+    "file": "2026-12-31-2026-12-31-metro-ai-business-p2.mp3",
+    "guid": "ideas-into-podcast-2026-12-31-2026-12-31-metro-ai-business-p2",
+    "bytes": 23233767,
+    "duration": 968,
+    "pubDate": "Thu, 31 Dec 2026 14:25:08 -0500"
+  },
+  {
+    "title": "Metro as Your Own AI Business, Part 1: The Brain, the Numbers Engine, and the Agents",
+    "description": "What it takes to run Anthony's 16,838-operator Metro foodservice book like an AI-native company, with zero corporate red tape.\n- Three machines working as one expo line: a company brain (RAG) for emails, PDFs, and notes, a real SQL numbers engine (DuckDB or SQLite) so counts and totals are exact, and scheduled agents that wake up before you do.\n- Five high-leverage loops for a solo territory: 6 AM morning brief, account-risk alerts on silent HDS buyers, Forge contract-expiry watches, GPO lookalike scoring across 8,548 accounts, and 30-second pre-call prep.\n- Real-world scoreboard: Sysco's AI360 and routing benchmarks versus overhyped autonomous agent stunts, plus where human judgment still rules.",
+    "file": "2026-12-31-2026-12-31-metro-ai-business-p1.mp3",
+    "guid": "ideas-into-podcast-2026-12-31-2026-12-31-metro-ai-business-p1",
+    "bytes": 23595510,
+    "duration": 983,
+    "pubDate": "Thu, 31 Dec 2026 14:25:08 -0500"
+  },
+  {
     "title": "Abliterated AI: Unlimited Deep Squeak, Cyber Defense, and the Root Password",
     "description": "What abliteration is, why people run uncensored open models at home, and whether that helps defenders or attackers.\n- The 2024 finding that refusal rides on a single direction inside a model, and how abliteration edits the weights to remove it with no retraining.\n- Ramp's $1,000 security test was about cheap open models, not abliterated ones, and counted potential vulnerabilities; side-by-side tests found abliterated copies refused less but were not consistently better.\n- For Anthony: use a distilled size that fits your memory, keep it in a chat app, never give it shell or admin access, and try plain wording on a normal model before reaching for an uncensored one.",
     "file": "2026-12-31-2026-12-31-abliterated-open-models.mp3",
