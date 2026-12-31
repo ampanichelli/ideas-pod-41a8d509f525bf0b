@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 23:25:54 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 23:54:36 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,51 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>The Menu and The Signal, Part 3: Running the Method Live on 2026's Biggest Fights</title>
+      <description>Part 3 of 3. Running the full Zeno's menu method live on Israel and Iran, Cuba's drones, NYT vs Anthropic, and the Epstein files.
+- Gives a full fair hearing to both sides of the Israel/Gaza media selection debate (Intercept studies, leaked NYT memo, CNN/BBC revolts vs al-Ahli, Asserson, and Yale's 2026 Pinker study).
+- Applies one standard across every outlet and X: corroborate sources against each other and map every source's incentives.</description>
+      <itunes:summary>Part 3 of 3. Running the full Zeno's menu method live on Israel and Iran, Cuba's drones, NYT vs Anthropic, and the Epstein files.
+- Gives a full fair hearing to both sides of the Israel/Gaza media selection debate (Intercept studies, leaked NYT memo, CNN/BBC revolts vs al-Ahli, Asserson, and Yale's 2026 Pinker study).
+- Applies one standard across every outlet and X: corroborate sources against each other and map every source's incentives.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-30-menu-and-signal-part-3.mp3" length="17410132" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-30-menu-and-signal-part-3</guid>
+      <pubDate>Wed, 30 Dec 2026 23:54:36 -0500</pubDate>
+      <itunes:duration>12:05</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>The Menu and The Signal, Part 2: The Stress Test, Where Skepticism Breaks</title>
+      <description>Part 2 of 3. Where detective skepticism breaks into paranoia, and how Richards Heuer's competing hypotheses and Philip Tetlock's base rates keep it honest.
+- Stress-tests the omission trap on Sudan (33.7M needing aid vs thin late-December GDELT volume) without jumping to conspiracy.
+- Stress-tests numbers that travel on Iran's protest death toll (Tehran's 3,117 vs HRANA's 7,068 floor vs unsourced 30,000 estimates).</description>
+      <itunes:summary>Part 2 of 3. Where detective skepticism breaks into paranoia, and how Richards Heuer's competing hypotheses and Philip Tetlock's base rates keep it honest.
+- Stress-tests the omission trap on Sudan (33.7M needing aid vs thin late-December GDELT volume) without jumping to conspiracy.
+- Stress-tests numbers that travel on Iran's protest death toll (Tehran's 3,117 vs HRANA's 7,068 floor vs unsourced 30,000 estimates).</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-30-menu-and-signal-part-2.mp3" length="13522485" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-30-menu-and-signal-part-2</guid>
+      <pubDate>Wed, 30 Dec 2026 23:54:36 -0500</pubDate>
+      <itunes:duration>9:23</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>The Menu and The Signal, Part 1: How to Read the News Like an Intelligence Analyst</title>
+      <description>Part 1 of 3. How Nick Fuentes's NYT menu idea pairs with NATO's Admiralty code, Stanford lateral reading, foreign local press, and the two-audience leak rule.
+- Uses Zeno's three-layer menu (printed facts, specials board placement, walk-in fridge omissions) plus real Fuentes clips.
+- Applies the leak check live to the Dec 5 Vance and Bessent message to Iran, testing both strategic spin and boring explanations.</description>
+      <itunes:summary>Part 1 of 3. How Nick Fuentes's NYT menu idea pairs with NATO's Admiralty code, Stanford lateral reading, foreign local press, and the two-audience leak rule.
+- Uses Zeno's three-layer menu (printed facts, specials board placement, walk-in fridge omissions) plus real Fuentes clips.
+- Applies the leak check live to the Dec 5 Vance and Bessent message to Iran, testing both strategic spin and boring explanations.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-30-menu-and-signal-part-1.mp3" length="13849747" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-30-menu-and-signal-part-1</guid>
+      <pubDate>Wed, 30 Dec 2026 23:54:36 -0500</pubDate>
+      <itunes:duration>9:37</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>What to Build in 2027: Sell the Result, Not the App</title>
       <description>• AI makes the first version cheap; customers keep paying for someone who handles the exceptions and keeps the work running.
