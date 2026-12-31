@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 22:13:18 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 23:25:54 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,21 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>What to Build in 2027: Sell the Result, Not the App</title>
+      <description>• AI makes the first version cheap; customers keep paying for someone who handles the exceptions and keeps the work running.
+• Why the price gap behind quick AI side hustles closes, and how a narrow, repeatable service benefits when models get better.
+• A Monday move for Anthony: turn one of his own automations into a paid StraightWORK trial, kept separate from Hormel.</description>
+      <itunes:summary>• AI makes the first version cheap; customers keep paying for someone who handles the exceptions and keeps the work running.
+• Why the price gap behind quick AI side hustles closes, and how a narrow, repeatable service benefits when models get better.
+• A Monday move for Anthony: turn one of his own automations into a paid StraightWORK trial, kept separate from Hormel.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-30-2026-12-30-what-to-build-2027-sell-the-result.mp3" length="10667406" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-30-2026-12-30-what-to-build-2027-sell-the-result</guid>
+      <pubDate>Wed, 30 Dec 2026 23:25:54 -0500</pubDate>
+      <itunes:duration>7:24</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Kevin Bass, Rapid Fire: Editors, Epstein Files, USAID's Last Week, and the Missing Decimal</title>
       <description>Kevin Bass spent three weeks mining public records. Most of his numbers hold up, from 91 editors giving to Democrats versus 2 to Republicans, to USAID committing $1.46 billion in its last five days under Biden, to a lost decimal that turned an $18.8 million entry into $1.88 billion.
