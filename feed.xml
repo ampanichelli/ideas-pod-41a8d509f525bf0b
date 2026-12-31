@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 21:49:40 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 22:13:18 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,21 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>Kevin Bass, Rapid Fire: Editors, Epstein Files, USAID's Last Week, and the Missing Decimal</title>
+      <description>Kevin Bass spent three weeks mining public records. Most of his numbers hold up, from 91 editors giving to Democrats versus 2 to Republicans, to USAID committing $1.46 billion in its last five days under Biden, to a lost decimal that turned an $18.8 million entry into $1.88 billion.
+The records on Reid Hoffman and Epstein, USAID and social platforms, and men becoming a minority of new law, medical, and dental graduates, with a short Anthropic recap.
+Where his conclusions run past the records, like purchasing Congress, and where the defenses fall short.</description>
+      <itunes:summary>Kevin Bass spent three weeks mining public records. Most of his numbers hold up, from 91 editors giving to Democrats versus 2 to Republicans, to USAID committing $1.46 billion in its last five days under Biden, to a lost decimal that turned an $18.8 million entry into $1.88 billion.
+The records on Reid Hoffman and Epstein, USAID and social platforms, and men becoming a minority of new law, medical, and dental graduates, with a short Anthropic recap.
+Where his conclusions run past the records, like purchasing Congress, and where the defenses fall short.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-30-2026-12-30-kevin-bass-findings.mp3" length="15129329" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-30-2026-12-30-kevin-bass-findings</guid>
+      <pubDate>Wed, 30 Dec 2026 22:13:18 -0500</pubDate>
+      <itunes:duration>10:30</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>NSPM-7 in 2027: Stopping Funded Violence or Reaching Lawful Activism?</title>
       <description>• White House Chief of Staff Stephen Miller flagged NSPM-7 as a 2027 priority; signed Sept 25, 2025, it puts JTTFs in charge, tasks Treasury and the IRS with tracing funders, and was expanded by AG Bondi's Dec 4, 2025 memo.
