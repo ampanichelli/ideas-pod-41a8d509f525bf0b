@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 00:30:19 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 02:36:50 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,23 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>Abliterated AI: Unlimited Deep Squeak, Cyber Defense, and the Root Password</title>
+      <description>What abliteration is, why people run uncensored open models at home, and whether that helps defenders or attackers.
+- The 2024 finding that refusal rides on a single direction inside a model, and how abliteration edits the weights to remove it with no retraining.
+- Ramp's $1,000 security test was about cheap open models, not abliterated ones, and counted potential vulnerabilities; side-by-side tests found abliterated copies refused less but were not consistently better.
+- For Anthony: use a distilled size that fits your memory, keep it in a chat app, never give it shell or admin access, and try plain wording on a normal model before reaching for an uncensored one.</description>
+      <itunes:summary>What abliteration is, why people run uncensored open models at home, and whether that helps defenders or attackers.
+- The 2024 finding that refusal rides on a single direction inside a model, and how abliteration edits the weights to remove it with no retraining.
+- Ramp's $1,000 security test was about cheap open models, not abliterated ones, and counted potential vulnerabilities; side-by-side tests found abliterated copies refused less but were not consistently better.
+- For Anthony: use a distilled size that fits your memory, keep it in a chat app, never give it shell or admin access, and try plain wording on a normal model before reaching for an uncensored one.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-31-2026-12-31-abliterated-open-models.mp3" length="8516379" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-31-2026-12-31-abliterated-open-models</guid>
+      <pubDate>Thu, 31 Dec 2026 02:36:50 -0500</pubDate>
+      <itunes:duration>5:55</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Ask Your Own Data: A Private Q&amp;A Tool for Your Files, Without Training Anything</title>
       <description>How Anthony can ask plain-English questions across his Excel files, Forge and Power BI exports, Salesforce reports, emails, and PDFs.
