@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jan 2027 09:55:42 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 10:09:45 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,51 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>The Icebreaker Gap: Russia's Nuclear Fleet, China's Arctic Push, and America's Finnish Shortcut</title>
+      <description>- Russia runs 42 to 45 icebreakers (8 active nuclear), China deploys multiple polar research ships each summer, and the U.S. relies on 3 polar ships led by the 1970s-era Polar Star.
+- America's heavy Polar Security Cutter slipped to ~2033 and $6B+, exposing decades of lost heavy-icebreaker shipbuilding skill.
+- The realistic fix: up to 11 medium Arctic Security Cutters ($3.5B), with the first two built in Finland by Rauma starting around 2028 before U.S. yard production ramps.</description>
+      <itunes:summary>- Russia runs 42 to 45 icebreakers (8 active nuclear), China deploys multiple polar research ships each summer, and the U.S. relies on 3 polar ships led by the 1970s-era Polar Star.
+- America's heavy Polar Security Cutter slipped to ~2033 and $6B+, exposing decades of lost heavy-icebreaker shipbuilding skill.
+- The realistic fix: up to 11 medium Arctic Security Cutters ($3.5B), with the first two built in Finland by Rauma starting around 2028 before U.S. yard production ramps.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2027-01-01-arctic-icebreaker-gap.mp3" length="14179517" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2027-01-01-arctic-icebreaker-gap</guid>
+      <pubDate>Fri, 01 Jan 2027 10:09:45 -0500</pubDate>
+      <itunes:duration>9:51</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Burnt Miso Ramen: A Lineage Study From Postwar Japan to Oakland's Ramen Shop and Anchorage's Dark Horse</title>
+      <description>- 'Black ramen' is three distinct Japanese traditions: Toyama Black (late 1940s reduced soy and pepper), Kumamoto mayu (1950s black garlic oil), and kogashi burnt miso (created around 2000 by Ippudo founder Shigemi Kawahara at Gogyo).
+- Includes audio of Ramen Shop co-owner Rayneil De Guzman describing dropping miso into screaming-hot wok lard until it combusts.
+- Whisky &amp; Ramen's Dark Horse in Anchorage sits in that same burnt-miso technique family (with no proven direct lineage link to Oakland or Gogyo).</description>
+      <itunes:summary>- 'Black ramen' is three distinct Japanese traditions: Toyama Black (late 1940s reduced soy and pepper), Kumamoto mayu (1950s black garlic oil), and kogashi burnt miso (created around 2000 by Ippudo founder Shigemi Kawahara at Gogyo).
+- Includes audio of Ramen Shop co-owner Rayneil De Guzman describing dropping miso into screaming-hot wok lard until it combusts.
+- Whisky &amp; Ramen's Dark Horse in Anchorage sits in that same burnt-miso technique family (with no proven direct lineage link to Oakland or Gogyo).</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2027-01-01-burnt-miso-ramen-lineage.mp3" length="13789561" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2027-01-01-burnt-miso-ramen-lineage</guid>
+      <pubDate>Fri, 01 Jan 2027 10:09:45 -0500</pubDate>
+      <itunes:duration>9:35</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Cuba's Intelligence Service: Survival, Soviet Tradecraft, China's Listening Posts, and the Dec 28 Strike</title>
+      <description>- After the Dec 28, 2026 U.S. strike on a Havana shipyard, Secretary of State Rubio called Cuba an 'espionage superpower' while Cuba severed ties and denied U.S. drone claims.
+- Cuba's spy record (Aspillaga's 1987 double-agent reveal, Ana Montes, Kendall Myers, Victor Manuel Rocha, Wasp Network) came from KGB/Stasi training and total focus on the U.S., not China.
+- China's role is a disputed listening-post partnership (Bejucal's 32-antenna array), where CSIS notes no clear public proof of Chinese operation and all three countries deny foreign spy bases.</description>
+      <itunes:summary>- After the Dec 28, 2026 U.S. strike on a Havana shipyard, Secretary of State Rubio called Cuba an 'espionage superpower' while Cuba severed ties and denied U.S. drone claims.
+- Cuba's spy record (Aspillaga's 1987 double-agent reveal, Ana Montes, Kendall Myers, Victor Manuel Rocha, Wasp Network) came from KGB/Stasi training and total focus on the U.S., not China.
+- China's role is a disputed listening-post partnership (Bejucal's 32-antenna array), where CSIS notes no clear public proof of Chinese operation and all three countries deny foreign spy bases.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2027-01-01-cuba-intelligence-di.mp3" length="10417884" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2027-01-01-cuba-intelligence-di</guid>
+      <pubDate>Fri, 01 Jan 2027 10:09:44 -0500</pubDate>
+      <itunes:duration>7:14</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>The Protect College Sports Act: The Antitrust Shield, the One-Transfer Rule, and the Two-Year Spending Loophole</title>
       <description>- Senate Bill 4668 (Cruz-Cantwell, passed 71-27 Dec 20, 2026; Trump signing set for Jan 4) grants the NCAA a limited antitrust shield, overrides state NIL laws, and caps free transfers at one.
