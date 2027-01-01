@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jan 2027 10:29:48 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 10:42:00 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,50 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>Fuentes's Sources, Part 4: Pat Buchanan and The Death of the West</title>
+      <description>Testing Pat Buchanan's 2001 book The Death of the West and Nick Fuentes's use of it against 25 years of 2025 and 2026 fertility, assimilation, and migration data.</description>
+      <itunes:summary>Testing Pat Buchanan's 2001 book The Death of the West and Nick Fuentes's use of it against 25 years of 2025 and 2026 fertility, assimilation, and migration data.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2027-01-01-fuentes-sources-p4-buchanan-death-of-west.mp3" length="19808800" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2027-01-01-fuentes-sources-p4-buchanan-death-of-west</guid>
+      <pubDate>Fri, 01 Jan 2027 10:42:00 -0500</pubDate>
+      <itunes:duration>13:45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Fuentes's Sources, Part 3: Reading the Israeli Press</title>
+      <description>Why Nick Fuentes reads Times of Israel, Jerusalem Post, and Haaretz to track 120-seat Knesset coalition math and military investigations, tested both ways under one strict evidence standard.</description>
+      <itunes:summary>Why Nick Fuentes reads Times of Israel, Jerusalem Post, and Haaretz to track 120-seat Knesset coalition math and military investigations, tested both ways under one strict evidence standard.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2027-01-01-fuentes-sources-p3-israeli-press.mp3" length="20432604" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2027-01-01-fuentes-sources-p3-israeli-press</guid>
+      <pubDate>Fri, 01 Jan 2027 10:42:00 -0500</pubDate>
+      <itunes:duration>14:11</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Fuentes's Sources, Part 2: The Alternative News Diet</title>
+      <description>Inside Nick Fuentes's alternative news stack: Antiwar.com and his revealing left-wing slip, Information Liberation, his March 2026 whiplash on Whitney Webb, Telegram war feeds like Rerum Novarum, and X researchers Wendell, Bookcat, Chuck Johnson, and J. Arthur Bloom.</description>
+      <itunes:summary>Inside Nick Fuentes's alternative news stack: Antiwar.com and his revealing left-wing slip, Information Liberation, his March 2026 whiplash on Whitney Webb, Telegram war feeds like Rerum Novarum, and X researchers Wendell, Bookcat, Chuck Johnson, and J. Arthur Bloom.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2027-01-01-fuentes-sources-p2-alternative-diet.mp3" length="18670906" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2027-01-01-fuentes-sources-p2-alternative-diet</guid>
+      <pubDate>Fri, 01 Jan 2027 10:41:59 -0500</pubDate>
+      <itunes:duration>12:58</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Fuentes's Sources, Part 1: The Mainstream Papers and the Menu</title>
+      <description>Why Nick Fuentes starts every morning with the New York Times, Washington Post, Wall Street Journal, and Axios, how he reads the menu, and what his 2025 to 2026 flip on Barak Ravid reveals about access journalism.</description>
+      <itunes:summary>Why Nick Fuentes starts every morning with the New York Times, Washington Post, Wall Street Journal, and Axios, how he reads the menu, and what his 2025 to 2026 flip on Barak Ravid reveals about access journalism.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2027-01-01-fuentes-sources-p1-mainstream-menu.mp3" length="20888389" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2027-01-01-fuentes-sources-p1-mainstream-menu</guid>
+      <pubDate>Fri, 01 Jan 2027 10:41:59 -0500</pubDate>
+      <itunes:duration>14:30</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Inside SpaceX and Tesla's Next 20 Years: Cash Machines, Real Bets, and Sci-Fi Hype</title>
       <description>- SpaceX Q3 2026 revenue hit $14.58B: Starlink (~$5.2B, 13.6M subs), Starlink Mobile (22M monthly users + 800 MHz spectrum), and AI/xAI/Cursor (~$7B, though ~$5B reportedly from one customer).
