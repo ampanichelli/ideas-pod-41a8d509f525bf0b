@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jan 2027 11:31:27 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 11:59:29 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,50 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>Fuentes's Sources, Part 16: Reading to Argue, and Persuasion</title>
+      <description>Series finale: Leo Strauss, Karl Popper, Dale Carnegie, Saul Alinsky, the Bill O'Reilly joke, and a final 16-part verdict on what holds up and what fails in Nick Fuentes's reading stack.</description>
+      <itunes:summary>Series finale: Leo Strauss, Karl Popper, Dale Carnegie, Saul Alinsky, the Bill O'Reilly joke, and a final 16-part verdict on what holds up and what fails in Nick Fuentes's reading stack.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2027-01-01-fuentes-sources-p16-reading-to-argue-persuasion.mp3" length="17543043" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2027-01-01-fuentes-sources-p16-reading-to-argue-persuasion</guid>
+      <pubDate>Fri, 01 Jan 2027 11:59:28 -0500</pubDate>
+      <itunes:duration>12:11</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Fuentes's Sources, Part 15: The Religion and Ethnicity Shelf</title>
+      <description>Auditing Peter Schafer, Israel Shahak, Ariel Toaff's 2008 retraction, Kevin MacDonald's Culture of Critique, Belloc, Solzhenitsyn, and E. Michael Jones under one strict scholarly standard.</description>
+      <itunes:summary>Auditing Peter Schafer, Israel Shahak, Ariel Toaff's 2008 retraction, Kevin MacDonald's Culture of Critique, Belloc, Solzhenitsyn, and E. Michael Jones under one strict scholarly standard.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2027-01-01-fuentes-sources-p15-religion-ethnicity-shelf.mp3" length="18407592" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2027-01-01-fuentes-sources-p15-religion-ethnicity-shelf</guid>
+      <pubDate>Fri, 01 Jan 2027 11:59:28 -0500</pubDate>
+      <itunes:duration>12:47</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Fuentes's Sources, Part 14: Ron Unz and the WWII Shelf</title>
+      <description>Testing Ron Unz's American Pravda, Pat Buchanan's Unnecessary War, Viktor Suvorov's Icebreaker, and David Irving against primary Nazi, Soviet, and Allied historical archives.</description>
+      <itunes:summary>Testing Ron Unz's American Pravda, Pat Buchanan's Unnecessary War, Viktor Suvorov's Icebreaker, and David Irving against primary Nazi, Soviet, and Allied historical archives.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2027-01-01-fuentes-sources-p14-unz-wwii-shelf.mp3" length="18013874" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2027-01-01-fuentes-sources-p14-unz-wwii-shelf</guid>
+      <pubDate>Fri, 01 Jan 2027 11:59:28 -0500</pubDate>
+      <itunes:duration>12:31</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Fuentes's Sources, Part 13: The Catholic Shelf</title>
+      <description>From the Gospels and Archbishop Fulton Sheen to Joseph de Maistre and Carl Schmitt, and the collision between orthodox Catholic teaching and raw friend-enemy politics.</description>
+      <itunes:summary>From the Gospels and Archbishop Fulton Sheen to Joseph de Maistre and Carl Schmitt, and the collision between orthodox Catholic teaching and raw friend-enemy politics.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2027-01-01-fuentes-sources-p13-catholic-shelf.mp3" length="17420790" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2027-01-01-fuentes-sources-p13-catholic-shelf</guid>
+      <pubDate>Fri, 01 Jan 2027 11:59:28 -0500</pubDate>
+      <itunes:duration>12:06</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Fuentes's Sources, Part 12: Technology and the Machine</title>
       <description>Marshall McLuhan's Understanding Media, Jacques Ellul's La Technique, and Ted Kaczynski's 1995 essay, contrasted with Nick Fuentes's own livestream machine and December 2026 tech pivot.</description>
