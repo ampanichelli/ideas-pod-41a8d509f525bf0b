@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 22:35:58 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 23:14:27 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,21 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>JFK Files and Israel: What the FBI's SCOPE Documents Show, and What the Espionage Headline Adds</title>
+      <description>- Breaking Points and Chip Gibbons lay out FBI SCOPE files released under the JFK Records Act: Nixon-era monitoring of Israeli influence efforts aimed at Congress, with summaries going to Kissinger.
+- The documents, as reported, describe influence, not a proven espionage case, and most of the roughly 49,000-page SCOPE file remains unreleased.
+- Coverage check: the story ran in Responsible Statecraft and on Breaking Points; our searches did not find major papers picking up the SCOPE documents.</description>
+      <itunes:summary>- Breaking Points and Chip Gibbons lay out FBI SCOPE files released under the JFK Records Act: Nixon-era monitoring of Israeli influence efforts aimed at Congress, with summaries going to Kissinger.
+- The documents, as reported, describe influence, not a proven espionage case, and most of the roughly 49,000-page SCOPE file remains unreleased.
+- Coverage check: the story ran in Responsible Statecraft and on Breaking Points; our searches did not find major papers picking up the SCOPE documents.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-31-2026-12-31-jfk-files-israel-scope.mp3" length="9954576" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-31-2026-12-31-jfk-files-israel-scope</guid>
+      <pubDate>Thu, 31 Dec 2026 23:14:27 -0500</pubDate>
+      <itunes:duration>6:55</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>After the AI Flags It: Retracted Science Still on NIH's Scoreboard</title>
       <description>- NIH RePORTER still links some retracted papers to the grants they acknowledged. A listing records a historical funding link, not proof that later money paid for fraud.
