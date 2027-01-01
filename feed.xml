@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jan 2027 10:09:45 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 10:29:48 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,66 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>Inside SpaceX and Tesla's Next 20 Years: Cash Machines, Real Bets, and Sci-Fi Hype</title>
+      <description>- SpaceX Q3 2026 revenue hit $14.58B: Starlink (~$5.2B, 13.6M subs), Starlink Mobile (22M monthly users + 800 MHz spectrum), and AI/xAI/Cursor (~$7B, though ~$5B reportedly from one customer).
+- Proven cash machines: Starlink, direct-to-cell, and Tesla Megapack storage (36 GWh in 9M 2026). Promising but unproven at scale: Tesla Robotaxi (8 driverless metros vs Waymo's 15) and Optimus.
+- Speculative: orbital data centers (FCC 1M satellite order vs BCG's 2-3x cost penalty), point-to-point rocket travel, and government-anchored lunar industry.</description>
+      <itunes:summary>- SpaceX Q3 2026 revenue hit $14.58B: Starlink (~$5.2B, 13.6M subs), Starlink Mobile (22M monthly users + 800 MHz spectrum), and AI/xAI/Cursor (~$7B, though ~$5B reportedly from one customer).
+- Proven cash machines: Starlink, direct-to-cell, and Tesla Megapack storage (36 GWh in 9M 2026). Promising but unproven at scale: Tesla Robotaxi (8 driverless metros vs Waymo's 15) and Optimus.
+- Speculative: orbital data centers (FCC 1M satellite order vs BCG's 2-3x cost penalty), point-to-point rocket travel, and government-anchored lunar industry.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2027-01-01-spacex-tesla-businesses-primer.mp3" length="17276594" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2027-01-01-spacex-tesla-businesses-primer</guid>
+      <pubDate>Fri, 01 Jan 2027 10:29:48 -0500</pubDate>
+      <itunes:duration>12:00</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>The Market-Making Machine: Options Routing, Citadel vs. Jane Street, and Who Actually Pays When You Win</title>
+      <description>- Market makers spent nearly $3B on retail options flow in 9M 2026 (Citadel Securities $1B+ or roughly a third, IMC-Dash ~$790M, Jane Street surging to $461M / ~17%).
+- Options are created when a buyer and seller match and guaranteed by the OCC; market makers delta-hedge direction away and earn wide spreads plus the volatility risk premium.
+- Largest U.S. retail options study found retail made money before costs and lost $2.1B after paying the spread, making limit orders and liquid tickers the biggest edge you control.</description>
+      <itunes:summary>- Market makers spent nearly $3B on retail options flow in 9M 2026 (Citadel Securities $1B+ or roughly a third, IMC-Dash ~$790M, Jane Street surging to $461M / ~17%).
+- Options are created when a buyer and seller match and guaranteed by the OCC; market makers delta-hedge direction away and earn wide spreads plus the volatility risk premium.
+- Largest U.S. retail options study found retail made money before costs and lost $2.1B after paying the spread, making limit orders and liquid tickers the biggest edge you control.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2027-01-01-market-making-machine.mp3" length="16927390" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2027-01-01-market-making-machine</guid>
+      <pubDate>Fri, 01 Jan 2027 10:29:48 -0500</pubDate>
+      <itunes:duration>11:45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>American Shipbuilding: Hanwha Philly Shipyard, China's Order Book, and the Nuclear Submarine Bottleneck</title>
+      <description>- U.S. commercial shipbuilding sits at 0.04% of global output vs China's ~55% completions and ~65% order book, while Hanwha Philly Shipyard doubled headcount and cut steel Nov 17, 2026 on four Jones Act tankers.
+- Dec 2026 GAO report: Virginia-class submarines average 3 years late (up to 47 months) at ~1.1-1.2 boats/yr vs a 2/yr goal, and the lead Columbia-class boat is 18+ months behind.
+- Realistic optimism: Hanwha, Anduril, Saronic's $3B Texas yard, and AUKUS supplier funds are real, but mostly build surface/autonomous ships, not nuclear subs.</description>
+      <itunes:summary>- U.S. commercial shipbuilding sits at 0.04% of global output vs China's ~55% completions and ~65% order book, while Hanwha Philly Shipyard doubled headcount and cut steel Nov 17, 2026 on four Jones Act tankers.
+- Dec 2026 GAO report: Virginia-class submarines average 3 years late (up to 47 months) at ~1.1-1.2 boats/yr vs a 2/yr goal, and the lead Columbia-class boat is 18+ months behind.
+- Realistic optimism: Hanwha, Anduril, Saronic's $3B Texas yard, and AUKUS supplier funds are real, but mostly build surface/autonomous ships, not nuclear subs.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2027-01-01-shipbuilding-submarines.mp3" length="15651569" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2027-01-01-shipbuilding-submarines</guid>
+      <pubDate>Fri, 01 Jan 2027 10:29:48 -0500</pubDate>
+      <itunes:duration>10:52</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>PJM's 16-Gigawatt Power Crunch: AI Data Centers, the Price-Cap Trap, and Your Electric Bill</title>
+      <description>- PJM's Dec 22, 2026 auction came up 16,313 MW short (more than double the prior two gaps), with reserve margins falling to ~7-8% vs a 20.4% target and peak-day outage warnings as early as summer 2027.
+- The twist: the $337.83/MW-day price cap meant to protect ratepayers sits below private bilateral deals and new-build costs, driving existing plants off the shared auction.
+- Realistic optimism: ~47 GW already holds interconnection agreements, 2.1 GW of fast-track storage/gas cleared for mid-2029, and a backstop auction targets March 2027.</description>
+      <itunes:summary>- PJM's Dec 22, 2026 auction came up 16,313 MW short (more than double the prior two gaps), with reserve margins falling to ~7-8% vs a 20.4% target and peak-day outage warnings as early as summer 2027.
+- The twist: the $337.83/MW-day price cap meant to protect ratepayers sits below private bilateral deals and new-build costs, driving existing plants off the shared auction.
+- Realistic optimism: ~47 GW already holds interconnection agreements, 2.1 GW of fast-track storage/gas cleared for mid-2029, and a backstop auction targets March 2027.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2027-01-01-pjm-power-crunch.mp3" length="15991370" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2027-01-01-pjm-power-crunch</guid>
+      <pubDate>Fri, 01 Jan 2027 10:29:47 -0500</pubDate>
+      <itunes:duration>11:06</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>The Icebreaker Gap: Russia's Nuclear Fleet, China's Arctic Push, and America's Finnish Shortcut</title>
       <description>- Russia runs 42 to 45 icebreakers (8 active nuclear), China deploys multiple polar research ships each summer, and the U.S. relies on 3 polar ships led by the 1970s-era Polar Star.
