@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jan 2027 11:05:05 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 11:31:27 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,50 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>Fuentes's Sources, Part 12: Technology and the Machine</title>
+      <description>Marshall McLuhan's Understanding Media, Jacques Ellul's La Technique, and Ted Kaczynski's 1995 essay, contrasted with Nick Fuentes's own livestream machine and December 2026 tech pivot.</description>
+      <itunes:summary>Marshall McLuhan's Understanding Media, Jacques Ellul's La Technique, and Ted Kaczynski's 1995 essay, contrasted with Nick Fuentes's own livestream machine and December 2026 tech pivot.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2027-01-01-fuentes-sources-p12-technology-machine.mp3" length="17487246" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2027-01-01-fuentes-sources-p12-technology-machine</guid>
+      <pubDate>Fri, 01 Jan 2027 11:31:27 -0500</pubDate>
+      <itunes:duration>12:09</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Fuentes's Sources, Part 11: The Doom Shelf</title>
+      <description>Inside Oswald Spengler's Decline of the West, Francis Parker Yockey's Imperium, and Julius Evola's Ride the Tiger, and where biological fatalism collides with 100 years of history.</description>
+      <itunes:summary>Inside Oswald Spengler's Decline of the West, Francis Parker Yockey's Imperium, and Julius Evola's Ride the Tiger, and where biological fatalism collides with 100 years of history.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2027-01-01-fuentes-sources-p11-doom-shelf.mp3" length="18719808" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2027-01-01-fuentes-sources-p11-doom-shelf</guid>
+      <pubDate>Fri, 01 Jan 2027 11:31:27 -0500</pubDate>
+      <itunes:duration>13:00</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Fuentes's Sources, Part 10: Immigration and Social Trust</title>
+      <description>Testing George Borjas, Robert Putnam's E Pluribus Unum, Peter Brimelow, Ann Coulter, and Catechism Paragraph 2241 against labor economics, fiscal math, and social-trust data.</description>
+      <itunes:summary>Testing George Borjas, Robert Putnam's E Pluribus Unum, Peter Brimelow, Ann Coulter, and Catechism Paragraph 2241 against labor economics, fiscal math, and social-trust data.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2027-01-01-fuentes-sources-p10-immigration-social-trust.mp3" length="18029548" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2027-01-01-fuentes-sources-p10-immigration-social-trust</guid>
+      <pubDate>Fri, 01 Jan 2027 11:31:26 -0500</pubDate>
+      <itunes:duration>12:31</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Fuentes's Sources, Part 9: Sam Francis, Burnham, and Gottfried</title>
+      <description>How James Burnham's Managerial Revolution, Sam Francis's Middle American Radicals and anti-kookery rule, and Paul Gottfried's After Liberalism built Nick Fuentes's theory of domestic power.</description>
+      <itunes:summary>How James Burnham's Managerial Revolution, Sam Francis's Middle American Radicals and anti-kookery rule, and Paul Gottfried's After Liberalism built Nick Fuentes's theory of domestic power.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2027-01-01-fuentes-sources-p9-francis-burnham-gottfried.mp3" length="18341763" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2027-01-01-fuentes-sources-p9-francis-burnham-gottfried</guid>
+      <pubDate>Fri, 01 Jan 2027 11:31:26 -0500</pubDate>
+      <itunes:duration>12:44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Fuentes's Sources, Part 8: Spy Fail and Israeli Intelligence</title>
       <description>Checking James Bamford's 2023 book Spyfail against DOJ indictments, Senate Intelligence reports, and Nick Fuentes's on-air claim that 2016 was about Israel rather than Russia.</description>
