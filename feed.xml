@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 14:25:08 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 21:35:05 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,81 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>Security Roundup: The NSA's Post-Quantum Alarm and Email-Clicking Agents</title>
+      <description>- Five US agencies (ODNI, ONCD, NSA, CISA, NIST) urged accelerated post-quantum migration off DSA, deprecated DH groups, pairing crypto, P-256, and Ed25519, citing undisclosed math discoveries by US frontier SI labs.
+- Hacked-friend party-invite phishing and email-scanning agents: real prompt-injection risks (CrowdStrike CVSS 10.0 OpenClaw flaw, Ironscales Agentic Shield) separated from the exaggerated claim that bots like Grok Bot blindly enter credentials by default.
+- Practical moves: long-press links even from real friends, enforce strict no-auto-click rules on email agents, use passkeys/hardware keys, and track 2027 PQC vendor upgrades.</description>
+      <itunes:summary>- Five US agencies (ODNI, ONCD, NSA, CISA, NIST) urged accelerated post-quantum migration off DSA, deprecated DH groups, pairing crypto, P-256, and Ed25519, citing undisclosed math discoveries by US frontier SI labs.
+- Hacked-friend party-invite phishing and email-scanning agents: real prompt-injection risks (CrowdStrike CVSS 10.0 OpenClaw flaw, Ironscales Agentic Shield) separated from the exaggerated claim that bots like Grok Bot blindly enter credentials by default.
+- Practical moves: long-press links even from real friends, enforce strict no-auto-click rules on email agents, use passkeys/hardware keys, and track 2027 PQC vendor upgrades.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-31-2026-12-31-security-roundup-post-quantum-and-agent-phishing.mp3" length="8367794" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-31-2026-12-31-security-roundup-post-quantum-and-agent-phishing</guid>
+      <pubDate>Thu, 31 Dec 2026 21:35:05 -0500</pubDate>
+      <itunes:duration>5:49</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>The Agentic Engineering Playbook: Thirty-Day Resets and High-Conviction Prompts</title>
+      <description>- Matt Van Horn's December 2026 playbook (T3 Code mobile + Grok Bot always-on relay, Compound Engineering with cross-model plan review, background computer use with cua-driver and Ardia, Headroom credit tracking, and 1Password CLI over Touch ID) paired with Lauren's high-conviction prompt.
+- Contrarian check: 30-day tool resets can turn into productive procrastination, and dramatic stakes prompts work best as a pressure test paired with adversarial review.
+- Four moves for Anthony's Grok Bot fleet: pause noisy routines, turn recurring friction into skills immediately, use cross-model plan checks, and keep secrets behind Touch ID.</description>
+      <itunes:summary>- Matt Van Horn's December 2026 playbook (T3 Code mobile + Grok Bot always-on relay, Compound Engineering with cross-model plan review, background computer use with cua-driver and Ardia, Headroom credit tracking, and 1Password CLI over Touch ID) paired with Lauren's high-conviction prompt.
+- Contrarian check: 30-day tool resets can turn into productive procrastination, and dramatic stakes prompts work best as a pressure test paired with adversarial review.
+- Four moves for Anthony's Grok Bot fleet: pause noisy routines, turn recurring friction into skills immediately, use cross-model plan checks, and keep secrets behind Touch ID.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-31-2026-12-31-agentic-engineering-playbook-dec-2026.mp3" length="8308862" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-31-2026-12-31-agentic-engineering-playbook-dec-2026</guid>
+      <pubDate>Thu, 31 Dec 2026 21:35:05 -0500</pubDate>
+      <itunes:duration>5:46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Speed Is the Product: Six-Millisecond AI and Google's Quiet Comeback</title>
+      <description>- How 17-year-old Karsten Palmer hit 6ms perceived latency with on-device intent prefetch, and why Emmett Shear says Google Search AI (powered by Gemini Helium and custom TPUs) is winning on speed plus scale.
+- Contrarian check: speculative pre-generation burns inference tokens on backspaces and is unsafe for action-taking agents, while Google's real moat is vertical integration.
+- Practical move: split your daily workflow into an instant lane for quick lookups and a deep lane only when reasoning earns the wait.</description>
+      <itunes:summary>- How 17-year-old Karsten Palmer hit 6ms perceived latency with on-device intent prefetch, and why Emmett Shear says Google Search AI (powered by Gemini Helium and custom TPUs) is winning on speed plus scale.
+- Contrarian check: speculative pre-generation burns inference tokens on backspaces and is unsafe for action-taking agents, while Google's real moat is vertical integration.
+- Practical move: split your daily workflow into an instant lane for quick lookups and a deep lane only when reasoning earns the wait.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-31-2026-12-31-speed-is-the-product-6ms-ai-and-google.mp3" length="5895775" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-31-2026-12-31-speed-is-the-product-6ms-ai-and-google</guid>
+      <pubDate>Thu, 31 Dec 2026 21:35:05 -0500</pubDate>
+      <itunes:duration>4:06</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Anthropic's Trust Problem: Sift, Glistening Summit, and the Class Action</title>
+      <description>- What's new since Dec 30: Hall Attorneys filed a proposed class action over Umber Finch (Dec 15 to 27 accounts), Glistening Summit vanished from the Dec 30 build, and researchers found Sift Science's 79-field pixel running under s-cdn.anthropic.com.
+- Proven vs. alleged: Sift is a listed Anthropic fraud subprocessor (excluded from Claude for Government), while David Bellamy's Mac cache claim of plaintext health chat titles awaits Anthropic's response, and David Sacks's Orwellian framing reflects an interested rival's angle.
+- Practical move: keep personal health and sensitive files out of consumer cloud desktop apps; use local models or zero-data-retention APIs.</description>
+      <itunes:summary>- What's new since Dec 30: Hall Attorneys filed a proposed class action over Umber Finch (Dec 15 to 27 accounts), Glistening Summit vanished from the Dec 30 build, and researchers found Sift Science's 79-field pixel running under s-cdn.anthropic.com.
+- Proven vs. alleged: Sift is a listed Anthropic fraud subprocessor (excluded from Claude for Government), while David Bellamy's Mac cache claim of plaintext health chat titles awaits Anthropic's response, and David Sacks's Orwellian framing reflects an interested rival's angle.
+- Practical move: keep personal health and sensitive files out of consumer cloud desktop apps; use local models or zero-data-retention APIs.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-31-2026-12-31-anthropics-trust-problem-sift-and-class-action.mp3" length="8820444" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-31-2026-12-31-anthropics-trust-problem-sift-and-class-action</guid>
+      <pubDate>Thu, 31 Dec 2026 21:35:05 -0500</pubDate>
+      <itunes:duration>6:07</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Grok 5 and the Future of xAI: Frontier Rocket Fuel or Compute Utility?</title>
+      <description>- SpaceXSI's Grok 5 beta trained in 11 days on 220,000 GB300 GPUs, scoring 60 on Artificial Analysis (+25 over Grok 4.7) and #1 on AA-Briefcase (1,822 Elo), though still behind Opus 5.6 (65), Fable 5.2 (62), and GPT-6.3 Astra (61).
+- Why The Information's 2027 compute-pivot prediction misses the anchor-tenant logic behind SpaceX's 13 GW compute buildout.
+- Practical move: route by spike rather than marrying one model, and test Grok 5 on multi-file codebase audits and long-running agentic work.</description>
+      <itunes:summary>- SpaceXSI's Grok 5 beta trained in 11 days on 220,000 GB300 GPUs, scoring 60 on Artificial Analysis (+25 over Grok 4.7) and #1 on AA-Briefcase (1,822 Elo), though still behind Opus 5.6 (65), Fable 5.2 (62), and GPT-6.3 Astra (61).
+- Why The Information's 2027 compute-pivot prediction misses the anchor-tenant logic behind SpaceX's 13 GW compute buildout.
+- Practical move: route by spike rather than marrying one model, and test Grok 5 on multi-file codebase audits and long-running agentic work.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2026-12-31-2026-12-31-grok-5-and-the-future-of-xai.mp3" length="8511990" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2026-12-31-2026-12-31-grok-5-and-the-future-of-xai</guid>
+      <pubDate>Thu, 31 Dec 2026 21:35:04 -0500</pubDate>
+      <itunes:duration>5:55</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Metro as Your Own AI Business, Part 3: Best Practices and Your 7-Day Build Plan</title>
       <description>The concrete blueprint to stand up your Metro AI desk in one week across All Local, Hybrid, and Cloud Only.
