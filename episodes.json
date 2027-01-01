@@ -1,5 +1,14 @@
 [
   {
+    "title": "After the AI Flags It: Retracted Science Still on NIH's Scoreboard",
+    "description": "- NIH RePORTER still links some retracted papers to the grants they acknowledged. A listing records a historical funding link, not proof that later money paid for fraud.\n- How AI audits detect reused images, impossible statistics, and generated data, and why a flag still needs human review.\n- The FDA's 2022 Pfizer review for young children reported roughly 80 percent efficacy from 10 cases, but based its decision on antibody comparisons.",
+    "file": "2026-12-31-2026-12-31-ai-fraud-audit-sweep.mp3",
+    "guid": "ideas-into-podcast-2026-12-31-2026-12-31-ai-fraud-audit-sweep",
+    "bytes": 10956425,
+    "duration": 456,
+    "pubDate": "Thu, 31 Dec 2026 22:35:58 -0500"
+  },
+  {
     "title": "Security Roundup: The NSA's Post-Quantum Alarm and Email-Clicking Agents",
     "description": "- Five US agencies (ODNI, ONCD, NSA, CISA, NIST) urged accelerated post-quantum migration off DSA, deprecated DH groups, pairing crypto, P-256, and Ed25519, citing undisclosed math discoveries by US frontier SI labs.\n- Hacked-friend party-invite phishing and email-scanning agents: real prompt-injection risks (CrowdStrike CVSS 10.0 OpenClaw flaw, Ironscales Agentic Shield) separated from the exaggerated claim that bots like Grok Bot blindly enter credentials by default.\n- Practical moves: long-press links even from real friends, enforce strict no-auto-click rules on email agents, use passkeys/hardware keys, and track 2027 PQC vendor upgrades.",
     "file": "2026-12-31-2026-12-31-security-roundup-post-quantum-and-agent-phishing.mp3",
