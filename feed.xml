@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jan 2027 10:42:00 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 11:05:05 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,50 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>Fuentes's Sources, Part 8: Spy Fail and Israeli Intelligence</title>
+      <description>Checking James Bamford's 2023 book Spyfail against DOJ indictments, Senate Intelligence reports, and Nick Fuentes's on-air claim that 2016 was about Israel rather than Russia.</description>
+      <itunes:summary>Checking James Bamford's 2023 book Spyfail against DOJ indictments, Senate Intelligence reports, and Nick Fuentes's on-air claim that 2016 was about Israel rather than Russia.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2027-01-01-fuentes-sources-p8-spy-fail-intelligence.mp3" length="17640846" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2027-01-01-fuentes-sources-p8-spy-fail-intelligence</guid>
+      <pubDate>Fri, 01 Jan 2027 11:05:04 -0500</pubDate>
+      <itunes:duration>12:15</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Fuentes's Sources, Part 7: The Israel Lobby with Alison Weir</title>
+      <description>Testing John Mearsheimer and Stephen Walt's The Israel Lobby and Alison Weir's Against Our Better Judgment with evidence both ways, and showing where Nick Fuentes stretches past what the authors actually argue.</description>
+      <itunes:summary>Testing John Mearsheimer and Stephen Walt's The Israel Lobby and Alison Weir's Against Our Better Judgment with evidence both ways, and showing where Nick Fuentes stretches past what the authors actually argue.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2027-01-01-fuentes-sources-p7-israel-lobby-weir.mp3" length="18106034" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2027-01-01-fuentes-sources-p7-israel-lobby-weir</guid>
+      <pubDate>Fri, 01 Jan 2027 11:05:04 -0500</pubDate>
+      <itunes:duration>12:34</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Fuentes's Sources, Part 6: Grand Strategy</title>
+      <description>The Ivy League and Pentagon realists behind Nick Fuentes's foreign-policy monologues: Robert Kaplan, Henry Kissinger, Samuel Huntington, John Mearsheimer, and Stephen Kotkin, and where their theories collide.</description>
+      <itunes:summary>The Ivy League and Pentagon realists behind Nick Fuentes's foreign-policy monologues: Robert Kaplan, Henry Kissinger, Samuel Huntington, John Mearsheimer, and Stephen Kotkin, and where their theories collide.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2027-01-01-fuentes-sources-p6-grand-strategy.mp3" length="17361231" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2027-01-01-fuentes-sources-p6-grand-strategy</guid>
+      <pubDate>Fri, 01 Jan 2027 11:05:03 -0500</pubDate>
+      <itunes:duration>12:03</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Fuentes's Sources, Part 5: From Friedman to List</title>
+      <description>How Nick Fuentes pivoted from his teenage Milton Friedman and Thomas Sowell shelf to Ian Fletcher, Brooks Adams, Alfred Thayer Mahan, and Friedrich List, and where List's actual tariff rules break modern slogans.</description>
+      <itunes:summary>How Nick Fuentes pivoted from his teenage Milton Friedman and Thomas Sowell shelf to Ian Fletcher, Brooks Adams, Alfred Thayer Mahan, and Friedrich List, and where List's actual tariff rules break modern slogans.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2027-01-01-fuentes-sources-p5-friedman-to-list.mp3" length="18490975" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2027-01-01-fuentes-sources-p5-friedman-to-list</guid>
+      <pubDate>Fri, 01 Jan 2027 11:05:03 -0500</pubDate>
+      <itunes:duration>12:50</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Fuentes's Sources, Part 4: Pat Buchanan and The Death of the West</title>
       <description>Testing Pat Buchanan's 2001 book The Death of the West and Nick Fuentes's use of it against 25 years of 2025 and 2026 fertility, assimilation, and migration data.</description>
