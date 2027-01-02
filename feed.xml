@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jan 2027 11:59:29 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 21:41:47 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,94 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>Smoke Point: Two Texas BBQ Superstars Take Over Brooklyn</title>
+      <description>Inside Kirbee's in Greenpoint, where Jonny White (Goldee's) and Chuck Charnichart (Barbs B Q) blend Central Texas meat-market minimalism with Rio Grande Valley family flavors inside four half-size smoker ovens. What to order and what to steal for your own cooks.</description>
+      <itunes:summary>Inside Kirbee's in Greenpoint, where Jonny White (Goldee's) and Chuck Charnichart (Barbs B Q) blend Central Texas meat-market minimalism with Rio Grande Valley family flavors inside four half-size smoker ovens. What to order and what to steal for your own cooks.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2027-01-01-smoke-point-two-texas-bbq-superstars-take-over-brooklyn.mp3" length="5779164" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2027-01-01-smoke-point-two-texas-bbq-superstars-take-over-brooklyn</guid>
+      <pubDate>Fri, 01 Jan 2027 21:41:47 -0500</pubDate>
+      <itunes:duration>4:01</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>SpaceX's Starship Factory: A Rocket Every Six Days</title>
+      <description>SpaceX employee #1 Tom Mueller says Starbase is building a Starship upper stage roughly every six days, up 2.3x from November's 14-day pace. A Menu Check separating the secondhand number and booster bottlenecks from the factory-as-the-product moat.</description>
+      <itunes:summary>SpaceX employee #1 Tom Mueller says Starbase is building a Starship upper stage roughly every six days, up 2.3x from November's 14-day pace. A Menu Check separating the secondhand number and booster bottlenecks from the factory-as-the-product moat.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2027-01-01-spacexs-starship-factory-building-the-biggest-rocket-every-six-days.mp3" length="4772928" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2027-01-01-spacexs-starship-factory-building-the-biggest-rocket-every-six-days</guid>
+      <pubDate>Fri, 01 Jan 2027 21:41:47 -0500</pubDate>
+      <itunes:duration>3:19</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Bank of Utica: The Family Bank Trading at 41 Cents on the Dollar</title>
+      <description>One branch in Utica, 44 employees, ~$1.5B in assets, ~$397M in equity, and a ~$162M market cap. Why Bank of Utica ($BKUTK) is a textbook lesson in non-voting shares, illiquidity, and the difference between deep value and a catalyst-free value trap.</description>
+      <itunes:summary>One branch in Utica, 44 employees, ~$1.5B in assets, ~$397M in equity, and a ~$162M market cap. Why Bank of Utica ($BKUTK) is a textbook lesson in non-voting shares, illiquidity, and the difference between deep value and a catalyst-free value trap.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2027-01-01-bank-of-utica-100-year-old-family-bank-41-cents-on-the-dollar.mp3" length="4339713" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2027-01-01-bank-of-utica-100-year-old-family-bank-41-cents-on-the-dollar</guid>
+      <pubDate>Fri, 01 Jan 2027 21:41:47 -0500</pubDate>
+      <itunes:duration>3:01</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Building an Independent Audience Without Becoming an Influencer</title>
+      <description>Dan Koe's introvert personal-brand thesis and creative director Jason Murray's jump from agency life (PepsiCo, Coke, Amazon) to independent direct-to-brand work. Why distribution multiplies craft but never replaces it, plus the 3-priority daily filter.</description>
+      <itunes:summary>Dan Koe's introvert personal-brand thesis and creative director Jason Murray's jump from agency life (PepsiCo, Coke, Amazon) to independent direct-to-brand work. Why distribution multiplies craft but never replaces it, plus the 3-priority daily filter.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2027-01-01-building-an-independent-audience-without-becoming-an-influencer.mp3" length="4614939" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2027-01-01-building-an-independent-audience-without-becoming-an-influencer</guid>
+      <pubDate>Fri, 01 Jan 2027 21:41:47 -0500</pubDate>
+      <itunes:duration>3:12</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>The Business and Politics of the AI Race: CUDA, TPUs, and Anthropic</title>
+      <description>Why Musk stays on Nvidia CUDA while Google TPUs surge toward 9.5M shipments in 2027, what the DC Circuit ruling on the Pentagon's Anthropic supply-chain designation actually means, and why 2027 is the year of AI sovereignty.</description>
+      <itunes:summary>Why Musk stays on Nvidia CUDA while Google TPUs surge toward 9.5M shipments in 2027, what the DC Circuit ruling on the Pentagon's Anthropic supply-chain designation actually means, and why 2027 is the year of AI sovereignty.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2027-01-01-business-and-politics-of-the-ai-race-cuda-tpus-anthropic-sovereignty.mp3" length="5849381" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2027-01-01-business-and-politics-of-the-ai-race-cuda-tpus-anthropic-sovereignty</guid>
+      <pubDate>Fri, 01 Jan 2027 21:41:47 -0500</pubDate>
+      <itunes:duration>4:04</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>What AI Does Next: Self-Improvement, Robotics, and the 2027 Horizon</title>
+      <description>Joe Lonsdale's AI leaders compilation, Pantheon's robotics inflection claim, and 2027 forecasts on intelligence equalization. A Menu Check separating real RL and robot-benchmark gains from 2-year AGI hype, plus why human trust appreciates as raw intelligence gets cheap.</description>
+      <itunes:summary>Joe Lonsdale's AI leaders compilation, Pantheon's robotics inflection claim, and 2027 forecasts on intelligence equalization. A Menu Check separating real RL and robot-benchmark gains from 2-year AGI hype, plus why human trust appreciates as raw intelligence gets cheap.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2027-01-01-what-ai-does-next-self-improvement-robotics-2027-horizon.mp3" length="5624310" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2027-01-01-what-ai-does-next-self-improvement-robotics-2027-horizon</guid>
+      <pubDate>Fri, 01 Jan 2027 21:41:46 -0500</pubDate>
+      <itunes:duration>3:54</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Inside a 500-Hour Grok Bot Setup and Prompts That Move the Needle</title>
+      <description>Corey Ganim's 10 lessons from 500+ hours running 16 specialized Grok Bots paired with Lauren's hardware-limit performance prompts. Disposable bots, durable markdown skills, draft-only guardrails, and when pushing to the limits of physics is worth the tokens.</description>
+      <itunes:summary>Corey Ganim's 10 lessons from 500+ hours running 16 specialized Grok Bots paired with Lauren's hardware-limit performance prompts. Disposable bots, durable markdown skills, draft-only guardrails, and when pushing to the limits of physics is worth the tokens.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2027-01-01-inside-a-500-hour-grok-bot-setup-and-perf-prompts.mp3" length="5157241" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2027-01-01-inside-a-500-hour-grok-bot-setup-and-perf-prompts</guid>
+      <pubDate>Fri, 01 Jan 2027 21:41:46 -0500</pubDate>
+      <itunes:duration>3:35</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Grok 5 Arrives: Benchmarks, Agent Swarms, and the Compounding Pace</title>
+      <description>Grok 5 jumped 25 points on Artificial Analysis in an 11-day training run on 220,000 Nvidia GPUs, hitting #1 on AA-Briefcase at 57% lower cost per task. We separate the documented numbers from the 29,000-agent Manhattan demo hype and map what actually changes in Anthony's daily workflow.</description>
+      <itunes:summary>Grok 5 jumped 25 points on Artificial Analysis in an 11-day training run on 220,000 Nvidia GPUs, hitting #1 on AA-Briefcase at 57% lower cost per task. We separate the documented numbers from the 29,000-agent Manhattan demo hype and map what actually changes in Anthony's daily workflow.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2027-01-01-grok-5-arrives-benchmarks-agent-swarms-compounding-pace.mp3" length="5676346" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2027-01-01-grok-5-arrives-benchmarks-agent-swarms-compounding-pace</guid>
+      <pubDate>Fri, 01 Jan 2027 21:41:46 -0500</pubDate>
+      <itunes:duration>3:56</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Fuentes's Sources, Part 16: Reading to Argue, and Persuasion</title>
       <description>Series finale: Leo Strauss, Karl Popper, Dale Carnegie, Saul Alinsky, the Bill O'Reilly joke, and a final 16-part verdict on what holds up and what fails in Nick Fuentes's reading stack.</description>

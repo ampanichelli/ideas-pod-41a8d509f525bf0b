@@ -1,5 +1,77 @@
 [
   {
+    "title": "Smoke Point: Two Texas BBQ Superstars Take Over Brooklyn",
+    "description": "Inside Kirbee's in Greenpoint, where Jonny White (Goldee's) and Chuck Charnichart (Barbs B Q) blend Central Texas meat-market minimalism with Rio Grande Valley family flavors inside four half-size smoker ovens. What to order and what to steal for your own cooks.",
+    "file": "2027-01-01-smoke-point-two-texas-bbq-superstars-take-over-brooklyn.mp3",
+    "guid": "ideas-into-podcast-2027-01-01-smoke-point-two-texas-bbq-superstars-take-over-brooklyn",
+    "bytes": 5779164,
+    "duration": 241,
+    "pubDate": "Fri, 01 Jan 2027 21:41:47 -0500"
+  },
+  {
+    "title": "SpaceX's Starship Factory: A Rocket Every Six Days",
+    "description": "SpaceX employee #1 Tom Mueller says Starbase is building a Starship upper stage roughly every six days, up 2.3x from November's 14-day pace. A Menu Check separating the secondhand number and booster bottlenecks from the factory-as-the-product moat.",
+    "file": "2027-01-01-spacexs-starship-factory-building-the-biggest-rocket-every-six-days.mp3",
+    "guid": "ideas-into-podcast-2027-01-01-spacexs-starship-factory-building-the-biggest-rocket-every-six-days",
+    "bytes": 4772928,
+    "duration": 199,
+    "pubDate": "Fri, 01 Jan 2027 21:41:47 -0500"
+  },
+  {
+    "title": "Bank of Utica: The Family Bank Trading at 41 Cents on the Dollar",
+    "description": "One branch in Utica, 44 employees, ~$1.5B in assets, ~$397M in equity, and a ~$162M market cap. Why Bank of Utica ($BKUTK) is a textbook lesson in non-voting shares, illiquidity, and the difference between deep value and a catalyst-free value trap.",
+    "file": "2027-01-01-bank-of-utica-100-year-old-family-bank-41-cents-on-the-dollar.mp3",
+    "guid": "ideas-into-podcast-2027-01-01-bank-of-utica-100-year-old-family-bank-41-cents-on-the-dollar",
+    "bytes": 4339713,
+    "duration": 181,
+    "pubDate": "Fri, 01 Jan 2027 21:41:47 -0500"
+  },
+  {
+    "title": "Building an Independent Audience Without Becoming an Influencer",
+    "description": "Dan Koe's introvert personal-brand thesis and creative director Jason Murray's jump from agency life (PepsiCo, Coke, Amazon) to independent direct-to-brand work. Why distribution multiplies craft but never replaces it, plus the 3-priority daily filter.",
+    "file": "2027-01-01-building-an-independent-audience-without-becoming-an-influencer.mp3",
+    "guid": "ideas-into-podcast-2027-01-01-building-an-independent-audience-without-becoming-an-influencer",
+    "bytes": 4614939,
+    "duration": 192,
+    "pubDate": "Fri, 01 Jan 2027 21:41:47 -0500"
+  },
+  {
+    "title": "The Business and Politics of the AI Race: CUDA, TPUs, and Anthropic",
+    "description": "Why Musk stays on Nvidia CUDA while Google TPUs surge toward 9.5M shipments in 2027, what the DC Circuit ruling on the Pentagon's Anthropic supply-chain designation actually means, and why 2027 is the year of AI sovereignty.",
+    "file": "2027-01-01-business-and-politics-of-the-ai-race-cuda-tpus-anthropic-sovereignty.mp3",
+    "guid": "ideas-into-podcast-2027-01-01-business-and-politics-of-the-ai-race-cuda-tpus-anthropic-sovereignty",
+    "bytes": 5849381,
+    "duration": 244,
+    "pubDate": "Fri, 01 Jan 2027 21:41:47 -0500"
+  },
+  {
+    "title": "What AI Does Next: Self-Improvement, Robotics, and the 2027 Horizon",
+    "description": "Joe Lonsdale's AI leaders compilation, Pantheon's robotics inflection claim, and 2027 forecasts on intelligence equalization. A Menu Check separating real RL and robot-benchmark gains from 2-year AGI hype, plus why human trust appreciates as raw intelligence gets cheap.",
+    "file": "2027-01-01-what-ai-does-next-self-improvement-robotics-2027-horizon.mp3",
+    "guid": "ideas-into-podcast-2027-01-01-what-ai-does-next-self-improvement-robotics-2027-horizon",
+    "bytes": 5624310,
+    "duration": 234,
+    "pubDate": "Fri, 01 Jan 2027 21:41:46 -0500"
+  },
+  {
+    "title": "Inside a 500-Hour Grok Bot Setup and Prompts That Move the Needle",
+    "description": "Corey Ganim's 10 lessons from 500+ hours running 16 specialized Grok Bots paired with Lauren's hardware-limit performance prompts. Disposable bots, durable markdown skills, draft-only guardrails, and when pushing to the limits of physics is worth the tokens.",
+    "file": "2027-01-01-inside-a-500-hour-grok-bot-setup-and-perf-prompts.mp3",
+    "guid": "ideas-into-podcast-2027-01-01-inside-a-500-hour-grok-bot-setup-and-perf-prompts",
+    "bytes": 5157241,
+    "duration": 215,
+    "pubDate": "Fri, 01 Jan 2027 21:41:46 -0500"
+  },
+  {
+    "title": "Grok 5 Arrives: Benchmarks, Agent Swarms, and the Compounding Pace",
+    "description": "Grok 5 jumped 25 points on Artificial Analysis in an 11-day training run on 220,000 Nvidia GPUs, hitting #1 on AA-Briefcase at 57% lower cost per task. We separate the documented numbers from the 29,000-agent Manhattan demo hype and map what actually changes in Anthony's daily workflow.",
+    "file": "2027-01-01-grok-5-arrives-benchmarks-agent-swarms-compounding-pace.mp3",
+    "guid": "ideas-into-podcast-2027-01-01-grok-5-arrives-benchmarks-agent-swarms-compounding-pace",
+    "bytes": 5676346,
+    "duration": 236,
+    "pubDate": "Fri, 01 Jan 2027 21:41:46 -0500"
+  },
+  {
     "title": "Fuentes's Sources, Part 16: Reading to Argue, and Persuasion",
     "description": "Series finale: Leo Strauss, Karl Popper, Dale Carnegie, Saul Alinsky, the Bill O'Reilly joke, and a final 16-part verdict on what holds up and what fails in Nick Fuentes's reading stack.",
     "file": "2027-01-01-fuentes-sources-p16-reading-to-argue-persuasion.mp3",
