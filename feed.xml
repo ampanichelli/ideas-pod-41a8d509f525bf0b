@@ -6,7 +6,7 @@
     <atom:link href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, fact-checked audio briefings for AP, written in a plain, first-principles style.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jan 2027 21:41:47 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 22:38:07 -0500</lastBuildDate>
     <itunes:author>AP</itunes:author>
     <itunes:owner><itunes:name>AP</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,21 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png"/>
     <image><url>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/cover.png</url><title>Ideas into Podcast</title><link>https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/</link></image>
+    <item>
+      <title>Who Audits the Audited? AI and Data Sweeps Hit Cancer Labs and Medicaid</title>
+      <description>- Universities run the first misconduct inquiries into their own NIH-funded research. The federal integrity office logged 446 allegations and made two findings of its own in 2025, while institutions found misconduct in 82 other cases.
+- The Wall Street Journal found Miami-Dade had 9.2 percent of Medicaid autism therapy patients in 2024; Florida's move to managed care in February 2025 is real, but it does not erase the billing questions.
+- Harvard attributed its Dataverse shutdown to cybersecurity precautions, and no report links the December 31 roof fire to research fraud allegations.</description>
+      <itunes:summary>- Universities run the first misconduct inquiries into their own NIH-funded research. The federal integrity office logged 446 allegations and made two findings of its own in 2025, while institutions found misconduct in 82 other cases.
+- The Wall Street Journal found Miami-Dade had 9.2 percent of Medicaid autism therapy patients in 2024; Florida's move to managed care in February 2025 is real, but it does not erase the billing questions.
+- Harvard attributed its Dataverse shutdown to cybersecurity precautions, and no report links the December 31 roof fire to research fraud allegations.</itunes:summary>
+      <enclosure url="https://ampanichelli.github.io/ideas-pod-41a8d509f525bf0b/episodes/2027-01-01-2027-01-01-ai-fraud-audit-sweep.mp3" length="11011595" type="audio/mpeg"/>
+      <guid isPermaLink="false">ideas-into-podcast-2027-01-01-2027-01-01-ai-fraud-audit-sweep</guid>
+      <pubDate>Fri, 01 Jan 2027 22:38:07 -0500</pubDate>
+      <itunes:duration>7:39</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Smoke Point: Two Texas BBQ Superstars Take Over Brooklyn</title>
       <description>Inside Kirbee's in Greenpoint, where Jonny White (Goldee's) and Chuck Charnichart (Barbs B Q) blend Central Texas meat-market minimalism with Rio Grande Valley family flavors inside four half-size smoker ovens. What to order and what to steal for your own cooks.</description>
